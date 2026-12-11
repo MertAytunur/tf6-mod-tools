@@ -1,0 +1,51 @@
+# RCP391 - Sparkling Friends 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7171 Rainbow Dragon
+7171 Rainbow Dragon
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+6784 Elemental Hero Stratos
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+6672 E - Emergency Call
+6672 E - Emergency Call
+5328 Reinforcement of the Army
+7390 Crystal Release
+7390 Crystal Release
+7124 Crystal Promise
+7124 Crystal Promise
+7123 Crystal Abundance
+7123 Crystal Abundance
+7123 Crystal Abundance
+7073 Crystal Beacon
+7073 Crystal Beacon
+7073 Crystal Beacon
+6782 Future Fusion
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+7462 Rainbow Path
+7462 Rainbow Path
+7462 Rainbow Path
+
+[extra]  # 3 cards
+7443 Rainbow Neos
+7443 Rainbow Neos
+7443 Rainbow Neos
+
+[side]  # 0 cards

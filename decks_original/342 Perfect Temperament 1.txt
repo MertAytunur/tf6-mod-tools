@@ -1,0 +1,48 @@
+# RCP342 - Perfect Temperament 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7718 Psychic Commander
+7718 Psychic Commander
+8563 Jurrac Dino
+8563 Jurrac Dino
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7535 Flamvell Guard
+7535 Flamvell Guard
+7742 Battle Tuned
+7742 Battle Tuned
+7742 Battle Tuned
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4342 Dark Hole
+7400 Dimensional Prison
+4887 Mirror Force
+8583 Tuner's Barrier
+8583 Tuner's Barrier
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

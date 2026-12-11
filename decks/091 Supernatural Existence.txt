@@ -1,0 +1,63 @@
+# RCP091 - Supernatural Existence
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8184 Gigastone Omega
+8184 Gigastone Omega
+9652 Ghost Ship
+9652 Ghost Ship
+8630 Oracle of the Sun
+8630 Oracle of the Sun
+8630 Oracle of the Sun
+8633 Apocatequil
+8633 Apocatequil
+8633 Apocatequil
+4915 Giant Rat
+4915 Giant Rat
+8631 Fire Ant Ascator
+8631 Fire Ant Ascator
+8631 Fire Ant Ascator
+4054 Sangan
+8634 Supay
+8634 Supay
+8634 Supay
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+4910 Giant Trunade
+9769 Photon Lead
+9769 Photon Lead
+4342 Dark Hole
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5114 Torrential Tribute
+8681 Call of the Reaper
+8681 Call of the Reaper
+4887 Mirror Force
+8680 Destruct Potion
+8680 Destruct Potion
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8653 Sun Dragon Inti
+8653 Sun Dragon Inti
+8653 Sun Dragon Inti
+9202 Scrap Archfiend
+8578 Naturia Landoise
+8654 Moon Dragon Quilla
+8654 Moon Dragon Quilla
+8654 Moon Dragon Quilla
+8260 Naturia Barkion
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+7737 Magical Android
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP322 - Hyper GoGo!! Tenjin 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5964 Blowback Dragon
+5964 Blowback Dragon
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+4373 Jirai Gumo
+4373 Jirai Gumo
+4373 Jirai Gumo
+6879 Snipe Hunter
+6879 Snipe Hunter
+7675 Twin-Barrel Dragon
+7675 Twin-Barrel Dragon
+5599 Roulette Barrel
+5599 Roulette Barrel
+7296 Gambler of Legend
+6031 Sand Gambler
+5424 Dice Jar
+5424 Dice Jar
+4022 Time Wizard
+4022 Time Wizard
+7623 Cup of Ace
+7623 Cup of Ace
+7623 Cup of Ace
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+3734 Suit of Sword X
+3734 Suit of Sword X
+5391 Second Coin Toss
+5391 Second Coin Toss
+5391 Second Coin Toss
+6809 The Paths of Destiny
+6809 The Paths of Destiny
+8357 Imperial Custom
+8357 Imperial Custom
+4887 Mirror Force
+7349 Dark Bribe
+7349 Dark Bribe
+5113 Fairy Box
+5113 Fairy Box
+5797 Dice Re-Roll
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

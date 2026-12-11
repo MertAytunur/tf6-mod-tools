@@ -1,0 +1,63 @@
+# RCP073 - Twilight of the Gods
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9306 Svartalf of the Nordic Alfar
+9303 Garmr of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+9310 Tyr of the Nordic Champions
+9450 Vanadis of the Nordic Ascendant
+9450 Vanadis of the Nordic Ascendant
+9450 Vanadis of the Nordic Ascendant
+9305 Ljosalf of the Nordic Alfar
+9305 Ljosalf of the Nordic Alfar
+9304 Tanngnjostr of the Nordic Beasts
+9304 Tanngnjostr of the Nordic Beasts
+9304 Tanngnjostr of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+9308 Valkyrie of the Nordic Ascendan
+9308 Valkyrie of the Nordic Ascendan
+9309 Mimir of the Nordic Ascendant
+9307 Dverg of the Nordic Alfar
+9336 Nordic Relic Draupnir
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+9008 Solemn Warning
+9008 Solemn Warning
+9364 Gleipnir, the Fetters of Fenrir
+9364 Gleipnir, the Fetters of Fenrir
+4861 Solemn Judgment
+9361 Nordic Relic Gungnir
+9359 Nordic Relic Brisingamen
+9457 Nordic Relic Megingjord
+9360 Nordic Relic Laevateinn
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9329 Thor, Lord of the Aesir
+9330 Loki, Lord of the Aesir
+9331 Odin, Father of the Aesir
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

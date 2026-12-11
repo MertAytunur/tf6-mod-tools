@@ -1,0 +1,48 @@
+# RCP312 - Red Thread of Destiny 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+7096 Destiny HERO - Plasma
+7096 Destiny HERO - Plasma
+7096 Destiny HERO - Plasma
+4758 Jinzo
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6784 Elemental Hero Stratos
+6784 Elemental Hero Stratos
+5932 D.D. Assailant
+5932 D.D. Assailant
+5932 D.D. Assailant
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6672 E - Emergency Call
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+6458 Divine Sword - Phoenix Blade
+6458 Divine Sword - Phoenix Blade
+6458 Divine Sword - Phoenix Blade
+4818 Scapegoat
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+6950 Destiny Draw
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+4342 Dark Hole
+5530 Reasoning
+5530 Reasoning
+5980 Monster Gate
+5980 Monster Gate
+7570 Allure of Darkness
+5217 Lightning Vortex
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

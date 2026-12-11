@@ -1,0 +1,54 @@
+# RCP276 - Shiny Cool Men 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+8630 Oracle of the Sun
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+8907 Vylon Cube
+8907 Vylon Cube
+8907 Vylon Cube
+9377 Vylon Stella
+9376 Vylon Tetrah
+9376 Vylon Tetrah
+9376 Vylon Tetrah
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+4343 Raigeki
+4343 Raigeki
+4842 Monster Reborn
+3742 White Veil
+3742 White Veil
+5729 Twin Swords of Flashing Light - Tryce
+5729 Twin Swords of Flashing Light - Tryce
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+5213 Mage Power
+5213 Mage Power
+5213 Mage Power
+5675 My Body as a Shield
+5675 My Body as a Shield
+6217 Divine Wrath
+6217 Divine Wrath
+8223 Trap Stun
+8223 Trap Stun
+
+[extra]  # 6 cards
+7179 Ojama Knight
+7179 Ojama Knight
+7179 Ojama Knight
+8916 Vylon Sigma
+8916 Vylon Sigma
+8916 Vylon Sigma
+
+[side]  # 0 cards

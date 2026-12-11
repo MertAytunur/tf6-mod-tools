@@ -1,0 +1,51 @@
+# RCP152 - Dubious Scales
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8459 Earthbound Immortal Ccarayhua
+8629 Reptilianne Vaskii
+8456 Reptilianne Medusa
+8627 Reptilianne Gardna
+8627 Reptilianne Gardna
+8627 Reptilianne Gardna
+8457 Reptilianne Scylla
+8457 Reptilianne Scylla
+8457 Reptilianne Scylla
+8455 Reptilianne Gorgon
+8455 Reptilianne Gorgon
+8458 Reptilianne Viper
+8458 Reptilianne Viper
+8458 Reptilianne Viper
+8626 Reptilianne Servant
+8628 Reptilianne Naga
+8628 Reptilianne Naga
+8628 Reptilianne Naga
+8483 Attack Pheromones
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+8482 Savage Colosseum
+8482 Savage Colosseum
+4842 Monster Reborn
+7454 Fires of Doomsday
+4910 Giant Trunade
+8484 Molting Escape
+8658 Reptilianne Rage
+8485 Reptilianne Spawn
+8485 Reptilianne Spawn
+8601 Reptilianne Poison
+5738 Ojama Trio
+5738 Ojama Trio
+5114 Torrential Tribute
+8677 Serpent Suppression
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+8477 Reptilianne Hydra
+8477 Reptilianne Hydra
+8477 Reptilianne Hydra
+
+[side]  # 0 cards

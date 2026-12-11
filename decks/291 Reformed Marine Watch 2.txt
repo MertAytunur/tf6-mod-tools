@@ -1,0 +1,63 @@
+# RCP291 - Reformed Marine Watch 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5927 Abyss Soldier
+5927 Abyss Soldier
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+9638 Airorca
+9638 Airorca
+8188 Mermaid Archer
+8188 Mermaid Archer
+8188 Mermaid Archer
+9624 Drill Barnacle
+9624 Drill Barnacle
+8186 Spined Gillman
+8186 Spined Gillman
+8186 Spined Gillman
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+7812 Reese the Ice Mistress
+7812 Reese the Ice Mistress
+9665 Aqua Jet
+8493 Moray of Greed
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+4842 Monster Reborn
+4910 Giant Trunade
+9666 Surface
+9666 Surface
+9666 Surface
+6054 Level Limit - Area B
+9797 Eisbahn
+9797 Eisbahn
+8366 Aegis of the Ocean Dragon Lord
+4861 Solemn Judgment
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+8196 Sea Dragon Lord Gishilnodon
+8196 Sea Dragon Lord Gishilnodon
+8196 Sea Dragon Lord Gishilnodon
+
+[side]  # 0 cards

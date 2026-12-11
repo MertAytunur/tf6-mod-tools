@@ -1,0 +1,63 @@
+# RCP032 - Ancient Nobleness
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3598 Armored White Bear
+3598 Armored White Bear
+3598 Armored White Bear
+8294 Sunlight Unicorn
+8294 Sunlight Unicorn
+8294 Sunlight Unicorn
+8442 Regulus
+8442 Regulus
+8442 Regulus
+8794 Bird of Roses
+8796 Fairy Archer
+8796 Fairy Archer
+8796 Fairy Archer
+7667 Nettles
+8292 Kuribon
+8292 Kuribon
+8293 Sunny Pixie
+8293 Sunny Pixie
+8795 Spore
+8795 Spore
+4320 Horn of The Unicorn
+8338 Ancient Forest
+8338 Ancient Forest
+4842 Monster Reborn
+5537 Terraforming
+3637 Double Ripple
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+8355 Pixie Ring
+4993 Mirror Wall
+4993 Mirror Wall
+4887 Mirror Force
+5990 Wall of Revealing Light
+5113 Fairy Box
+5113 Fairy Box
+4989 Call of the Haunted
+4886 Waboku
+4886 Waboku
+
+[extra]  # 15 cards
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+7372 Light End Dragon
+7372 Light End Dragon
+7372 Light End Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8137 Power Tool Dragon
+7737 Magical Android
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

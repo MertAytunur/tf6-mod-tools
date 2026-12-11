@@ -1,0 +1,48 @@
+# RCP420 - Holy Force 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+5880 Dark Magician of Chaos
+7386 Grinder Golem
+7386 Grinder Golem
+7386 Grinder Golem
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+5906 Dimension Fusion
+4842 Monster Reborn
+6458 Divine Sword - Phoenix Blade
+6458 Divine Sword - Phoenix Blade
+7389 Hand Destruction
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4812 Graceful Charity
+4812 Graceful Charity
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4966 Premature Burial
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+6051 Spell Economics
+6051 Spell Economics
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

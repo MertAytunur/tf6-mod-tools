@@ -1,0 +1,65 @@
+# RCP106 - Kingdom of Animals
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+3598 Armored White Bear
+3598 Armored White Bear
+3598 Armored White Bear
+9302 Guldfaxe of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+8950 Scrap Chimera
+8950 Scrap Chimera
+8952 Scrap Beast
+8952 Scrap Beast
+8952 Scrap Beast
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+9111 Chain Dog
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+9304 Tanngnjostr of the Nordic Beasts
+9304 Tanngnjostr of the Nordic Beasts
+9304 Tanngnjostr of the Nordic Beasts
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8585 Closed Forest
+8585 Closed Forest
+8585 Closed Forest
+4842 Monster Reborn
+6511 Pot of Avarice
+6511 Pot of Avarice
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+9364 Gleipnir, the Fetters of Fenrir
+9364 Gleipnir, the Fetters of Fenrir
+9364 Gleipnir, the Fetters of Fenrir
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+8586 Roaring Earth
+8586 Roaring Earth
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9121 Scrap Twin Dragon
+8974 Scrap Dragon
+8974 Scrap Dragon
+8974 Scrap Dragon
+8973 Lightning Tricorn
+8973 Lightning Tricorn
+8973 Lightning Tricorn
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+8035 Dark Strike Fighter
+8972 Voltic Bicorn
+8972 Voltic Bicorn
+8972 Voltic Bicorn
+7736 Goyo Guardian
+
+[side]  # 0 cards

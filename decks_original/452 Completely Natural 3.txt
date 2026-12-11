@@ -1,0 +1,57 @@
+# RCP452 - Completely Natural 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+8244 Naturia Cliff
+8244 Naturia Cliff
+8244 Naturia Cliff
+8721 Naturia Mantis
+8721 Naturia Mantis
+4054 Sangan
+8567 Naturia Butterfly
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+9440 Naturia Eggplant
+8103 Naturia Cosmobeet
+8103 Naturia Cosmobeet
+9095 Glow-Up Bulb
+9107 Naturia Cherries
+9107 Naturia Cherries
+9107 Naturia Cherries
+9352 Forbidden Lance
+4842 Monster Reborn
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+9008 Solemn Warning
+9008 Solemn Warning
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+8675 Fiendish Chain
+8675 Fiendish Chain
+8675 Fiendish Chain
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 9 cards
+8578 Naturia Landoise
+8578 Naturia Landoise
+8578 Naturia Landoise
+8260 Naturia Barkion
+8260 Naturia Barkion
+8260 Naturia Barkion
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

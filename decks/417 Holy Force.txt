@@ -1,0 +1,48 @@
+# RCP417 - Holy Force
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8283 Archlord Kristya
+6689 Majestic Mech - Goryu
+6689 Majestic Mech - Goryu
+7571 Athena
+7587 Arcana Force XIV - Temperance
+7587 Arcana Force XIV - Temperance
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+7052 Gellenduo
+7052 Gellenduo
+4924 Shining Angel
+4924 Shining Angel
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7049 Freya, Spirit of Victory
+7049 Freya, Spirit of Victory
+8344 Solidarity
+8344 Solidarity
+7573 Valhalla, Hall of the Fallen
+5162 Creature Swap
+5162 Creature Swap
+8993 Pot of Duality
+8993 Pot of Duality
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5168 Mystic Box
+5168 Mystic Box
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5114 Torrential Tribute
+7934 Gozen Match
+7934 Gozen Match
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP238 - Destiny of Endymion 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+4529 The Bistro Butcher
+5661 Des Koala
+5661 Des Koala
+4617 Hiro's Shadow Scout
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+7752 Book of Eclipse
+7752 Book of Eclipse
+7389 Hand Destruction
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5688 Magical Stone Excavation
+7520 By Order of the Emperor
+7520 By Order of the Emperor
+5546 Disturbance Strategy
+5546 Disturbance Strategy
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+6146 Greed
+6146 Greed
+6146 Greed
+6145 Heavy Slump
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

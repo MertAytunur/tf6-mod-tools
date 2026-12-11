@@ -1,0 +1,48 @@
+# RCP225 - Harmless Wing
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4069 Harpie Lady sisters
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5021 Birdface
+5021 Birdface
+7111 Harpie Queen
+7111 Harpie Queen
+7111 Harpie Queen
+6686 Harpie's Pet Baby Dragon
+6188 Harpie Lady 3
+6187 Harpie Lady 2
+6186 Harpie Lady 1
+7038 Hunter Owl
+8371 Battlestorm
+8371 Battlestorm
+8391 Dragunity Darkspear
+8391 Dragunity Darkspear
+6615 Symbol of Heritage
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7222 Phalanx Pike
+8378 Swallow's Nest
+8378 Swallow's Nest
+5537 Terraforming
+6207 Harpies' Hunting Ground
+6207 Harpies' Hunting Ground
+6207 Harpies' Hunting Ground
+4324 Elegant Egotist
+9692 United Front
+6709 Icarus Attack
+6709 Icarus Attack
+9690 Treaty of Uniform Nomenclature
+9690 Treaty of Uniform Nomenclature
+6722 Hysteric Party
+6722 Hysteric Party
+6442 Spiritual Wind Art – Miyabi
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

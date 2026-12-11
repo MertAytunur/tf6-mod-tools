@@ -1,0 +1,63 @@
+# RCP373 - Scholarship of Fire
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8906 Laval Judgment Lord
+9442 Laval Lancelord
+9442 Laval Lancelord
+8905 Laval Burner
+8905 Laval Burner
+8901 Laval Warrior
+9587 Laval Gunner
+9587 Laval Gunner
+9374 Laval Cannoneer
+9374 Laval Cannoneer
+9374 Laval Cannoneer
+9643 Laval Magma Cannoneer
+9585 Laval Lady of The Burning Lake
+9585 Laval Lady of The Burning Lake
+9585 Laval Lady of The Burning Lake
+8899 Laval Miller
+8899 Laval Miller
+8899 Laval Miller
+8903 Laval Forest Sprite
+9586 Laval Coatl
+9586 Laval Coatl
+9373 Tender of The Laval Volcano
+9373 Tender of The Laval Volcano
+9373 Tender of The Laval Volcano
+5236 Foolish Burial
+8919 Searing Fire Wall
+6615 Symbol of Heritage
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4910 Giant Trunade
+6078 Return from the Different Dimension
+9689 Burgeoning Whirlflame
+9689 Burgeoning Whirlflame
+9609 Blazing Dust Explosion
+9609 Blazing Dust Explosion
+8922 Molten Whirlwind Wall
+6441 Spiritual Fire Art – Kurenai
+6441 Spiritual Fire Art – Kurenai
+
+[extra]  # 15 cards
+9392 Laval Stannon
+9392 Laval Stannon
+9392 Laval Stannon
+8915 Laval the Greater
+8915 Laval the Greater
+9599 Lavalval Dragoon
+9599 Lavalval Dragoon
+9599 Lavalval Dragoon
+9214 Laval Twin Slayer
+9214 Laval Twin Slayer
+9214 Laval Twin Slayer
+8914 Lavalval Dragon
+8914 Lavalval Dragon
+9602 Lavalval Ignis
+9602 Lavalval Ignis
+
+[side]  # 0 cards

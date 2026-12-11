@@ -1,0 +1,54 @@
+# RCP281 - Evolution Saurus
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7802 Super-Ancient Dinobeast
+9737 Evolsaur Vulcano
+9737 Evolsaur Vulcano
+9737 Evolsaur Vulcano
+9738 Evolsaur Cerato
+9738 Evolsaur Cerato
+9738 Evolsaur Cerato
+9739 Evolsaur Diplo
+9739 Evolsaur Diplo
+9739 Evolsaur Diplo
+9735 Evoltile Westlo
+9735 Evoltile Westlo
+9735 Evoltile Westlo
+8471 Oshaleon
+8471 Oshaleon
+9736 Evoltile Odonto
+9736 Evoltile Odonto
+9736 Evoltile Odonto
+9734 Evoltile Gephyro
+9734 Evoltile Gephyro
+9734 Evoltile Gephyro
+8352 Fossil Dig
+8352 Fossil Dig
+4842 Monster Reborn
+9772 Evo-Miracle
+9772 Evo-Miracle
+9772 Evo-Miracle
+9771 Evo-Karma
+9771 Evo-Karma
+5909 Ultra Evolution Pill
+4934 Molten Destruction
+4934 Molten Destruction
+4861 Solemn Judgment
+5114 Torrential Tribute
+9789 Evolutionary Bridge
+9789 Evolutionary Bridge
+4887 Mirror Force
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+9761 Evolzar Laggia
+9761 Evolzar Laggia
+9761 Evolzar Laggia
+9577 Grenosaurus
+9577 Grenosaurus
+9577 Grenosaurus
+
+[side]  # 0 cards

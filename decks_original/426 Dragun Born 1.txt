@@ -1,0 +1,63 @@
+# RCP426 - Dragun Born 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9047 Dragunity Arma Mystletainn
+9047 Dragunity Arma Mystletainn
+8560 Dragunity Primus Pilus
+8560 Dragunity Primus Pilus
+9566 Speed Bird
+9566 Speed Bird
+8388 Dragunity Dux
+8388 Dragunity Dux
+8388 Dragunity Dux
+8559 Dragunity Militum
+8718 Dragunity Pilum
+8389 Dragunity Legionnaire
+8389 Dragunity Legionnaire
+9048 Dragunity Aklys
+9048 Dragunity Aklys
+8392 Dragunity Phalanx
+8392 Dragunity Phalanx
+8392 Dragunity Phalanx
+8390 Dragunity Tribus
+8561 Dragunity Brandistock
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8656 Cards of Consonance
+8656 Cards of Consonance
+8656 Cards of Consonance
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+9346 Stardust Shimmer
+9346 Stardust Shimmer
+9049 Dragon Ravine
+9049 Dragon Ravine
+9049 Dragon Ravine
+7934 Gozen Match
+7934 Gozen Match
+7934 Gozen Match
+6709 Icarus Attack
+6709 Icarus Attack
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8731 Dragunity Knight - Barcha
+8576 Dragunity Knight - Trident
+8576 Dragunity Knight - Trident
+8427 Dragunity Knight - Gae Dearg
+8427 Dragunity Knight - Gae Dearg
+8414 Dragunity Knight - Gae Bulg
+8414 Dragunity Knight - Gae Bulg
+8548 Dragunity Knight - Vajrayana
+8548 Dragunity Knight - Vajrayana
+8548 Dragunity Knight - Vajrayana
+9449 Vortex the Whirlwind
+9449 Vortex the Whirlwind
+9660 Leviaair the Sea Dragon
+9605 Daigusto Phoenix
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

@@ -1,0 +1,51 @@
+# RCP072 - One-Eyed War God
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3488 Fenrir the Nordic Wolf
+3487 Jormungardr the Nordic Serpent
+9303 Garmr of the Nordic Beasts
+9303 Garmr of the Nordic Beasts
+9310 Tyr of the Nordic Champions
+9310 Tyr of the Nordic Champions
+9310 Tyr of the Nordic Champions
+9450 Vanadis of the Nordic Ascendant
+9450 Vanadis of the Nordic Ascendant
+9450 Vanadis of the Nordic Ascendant
+9305 Ljosalf of the Nordic Alfar
+9305 Ljosalf of the Nordic Alfar
+9305 Ljosalf of the Nordic Alfar
+9308 Valkyrie of the Nordic Ascendan
+9308 Valkyrie of the Nordic Ascendan
+9308 Valkyrie of the Nordic Ascendan
+9309 Mimir of the Nordic Ascendant
+9309 Mimir of the Nordic Ascendant
+9456 The Nordic Lights
+9456 The Nordic Lights
+9336 Nordic Relic Draupnir
+9336 Nordic Relic Draupnir
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+5537 Terraforming
+4910 Giant Trunade
+9363 Odin's Eye
+9358 Solemn Authority
+9008 Solemn Warning
+9008 Solemn Warning
+9364 Gleipnir, the Fetters of Fenrir
+9364 Gleipnir, the Fetters of Fenrir
+4861 Solemn Judgment
+3489 Gjallarhorn
+9361 Nordic Relic Gungnir
+9361 Nordic Relic Gungnir
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+9331 Odin, Father of the Aesir
+9331 Odin, Father of the Aesir
+9331 Odin, Father of the Aesir
+
+[side]  # 0 cards

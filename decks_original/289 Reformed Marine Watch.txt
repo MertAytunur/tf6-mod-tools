@@ -1,0 +1,63 @@
+# RCP289 - Reformed Marine Watch
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4926 Mother Grizzly
+4926 Mother Grizzly
+8643 Codarus
+8643 Codarus
+8643 Codarus
+9635 Spearfish Soldier
+9639 Wingtortoise
+9639 Wingtortoise
+9638 Airorca
+9638 Airorca
+9637 Skystarray
+9637 Skystarray
+8186 Spined Gillman
+8186 Spined Gillman
+9622 Big Jaws
+9622 Big Jaws
+9636 Flyfang
+9636 Flyfang
+8187 Deep Sea Diva
+7812 Reese the Ice Mistress
+7812 Reese the Ice Mistress
+4340 Umi
+4340 Umi
+4340 Umi
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5537 Terraforming
+4910 Giant Trunade
+9672 Fish and Kicks
+9666 Surface
+9666 Surface
+6078 Return from the Different Dimension
+9686 Oh F!sh!
+9686 Oh F!sh!
+5114 Torrential Tribute
+9786 Fish Rain
+8687 Forgotten Temple of the Deep
+8687 Forgotten Temple of the Deep
+8687 Forgotten Temple of the Deep
+9685 Underworld Egg Clutch
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+8262 Gungnir, Dragon of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+8196 Sea Dragon Lord Gishilnodon
+9660 Leviaair the Sea Dragon
+9660 Leviaair the Sea Dragon
+9657 Submersible Carrier Aeroshark
+9657 Submersible Carrier Aeroshark
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+
+[side]  # 0 cards

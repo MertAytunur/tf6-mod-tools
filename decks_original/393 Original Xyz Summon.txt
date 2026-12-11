@@ -1,0 +1,60 @@
+# RCP393 - Original Xyz Summon
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5504 X-Head Cannon
+5504 X-Head Cannon
+5504 X-Head Cannon
+6471 V-Tiger Jet
+6471 V-Tiger Jet
+6471 V-Tiger Jet
+7843 Jade Knight
+7843 Jade Knight
+5555 Z-Metal Tank
+5555 Z-Metal Tank
+5555 Z-Metal Tank
+5552 Y-Dragon Head
+5552 Y-Dragon Head
+5552 Y-Dragon Head
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+8344 Solidarity
+8344 Solidarity
+5604 Combination Attack
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4936 Luminous Spark
+4936 Luminous Spark
+5602 Frontline Base
+4910 Giant Trunade
+9769 Photon Lead
+9769 Photon Lead
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+5129 Limiter Removal
+6078 Return from the Different Dimension
+6521 Roll Out!
+6521 Roll Out!
+4887 Mirror Force
+9788 Lumenize
+9788 Lumenize
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+5556 XYZ-Dragon Cannon
+5556 XYZ-Dragon Cannon
+6484 VWXYZ-Dragon Catapult Cannon
+6484 VWXYZ-Dragon Catapult Cannon
+5625 XZ-Tank Cannon
+5625 XZ-Tank Cannon
+5553 XY-Dragon Cannon
+5553 XY-Dragon Cannon
+6483 VW-Tiger Catapult
+6483 VW-Tiger Catapult
+5626 YZ-Tank Dragon
+5626 YZ-Tank Dragon
+
+[side]  # 0 cards

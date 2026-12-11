@@ -1,0 +1,63 @@
+# RCP220 - Enthusiastic Generation 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
+7285 Gladiator Beast Bestiari
+7285 Gladiator Beast Bestiari
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+6400 Summoner Monk
+6400 Summoner Monk
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+7284 Gladiator Beast Murmillo
+4054 Sangan
+7482 Test Tiger
+7290 Test Ape
+7290 Test Ape
+5505 Enemy Controller
+9352 Forbidden Lance
+8213 Forbidden Chalice
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+8051 Indomitable Gladiator Beast
+4909 Mystical Space Typhoon
+5432 Book of Moon
+6511 Pot of Avarice
+6511 Pot of Avarice
+4861 Solemn Judgment
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8038 Arcanite Magician
+8038 Arcanite Magician
+8578 Naturia Landoise
+7736 Goyo Guardian
+8260 Naturia Barkion
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

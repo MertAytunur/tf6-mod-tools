@@ -1,0 +1,51 @@
+# RCP331 - Ritual Mistress 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+9720 Rabidragon
+9720 Rabidragon
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+5782 Dark Master - Zorc
+5782 Dark Master - Zorc
+5782 Dark Master - Zorc
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+4929 Sonic Bird
+7351 Phantom of Chaos
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+7256 Swing of Memories
+7256 Swing of Memories
+7256 Swing of Memories
+6272 Fulfillment of the Contract
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7220 Summoner's Art
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+5784 Contract with the Abyss
+5784 Contract with the Abyss
+5784 Contract with the Abyss
+4910 Giant Trunade
+5367 Silent Doom
+5675 My Body as a Shield
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+9762 Thunder End Dragon
+9762 Thunder End Dragon
+9762 Thunder End Dragon
+
+[side]  # 0 cards

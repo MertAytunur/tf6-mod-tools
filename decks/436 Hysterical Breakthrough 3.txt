@@ -1,0 +1,48 @@
+# RCP436 - Hysterical Breakthrough 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7386 Grinder Golem
+7386 Grinder Golem
+7386 Grinder Golem
+6075 Necroface
+6075 Necroface
+6075 Necroface
+5526 Spirit Reaper
+5526 Spirit Reaper
+6000 Marshmallon
+4568 Needle Worm
+4568 Needle Worm
+4568 Needle Worm
+4597 Morphing Jar
+4597 Morphing Jar
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4812 Graceful Charity
+4812 Graceful Charity
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4910 Giant Trunade
+4342 Dark Hole
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6090 Inferno Tempest
+6090 Inferno Tempest
+6090 Inferno Tempest
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

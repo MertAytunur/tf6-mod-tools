@@ -1,0 +1,48 @@
+# RCP377 - Tri-Color Electronics
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6387 Drillroid
+6387 Drillroid
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+6155 Red Gedget
+6155 Red Gedget
+6155 Red Gedget
+6770 Neo-Spacian Grand Mole
+5505 Enemy Controller
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+5432 Book of Moon
+6511 Pot of Avarice
+4342 Dark Hole
+4963 Nobleman of Crossout
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

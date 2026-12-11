@@ -1,0 +1,60 @@
+# RCP000 - Starting Deck 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6150 The Tricky
+9652 Ghost Ship
+9723 Kagetokage
+9723 Kagetokage
+9621 Goblindbergh
+9621 Goblindbergh
+9651 Blue-Blooded Oni
+9651 Blue-Blooded Oni
+7215 Zombie Master
+7856 Paladin of the Cursed Dragon
+7359 Mezuki
+9755 Rescue Rabbit
+9755 Rescue Rabbit
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+5256 Gilasaurus
+4104 Clown Zombie
+4104 Clown Zombie
+4104 Clown Zombie
+9567 Key Man The Key Warrior
+8497 Faustian Bargain
+9572 Xyz Energy
+7256 Swing of Memories
+9677 Oni-Gami Combo
+8991 Wiseman's Chalice
+4909 Mystical Space Typhoon
+9676 Star Changer
+7223 Symbols of Duty
+6511 Pot of Avarice
+5217 Lightning Vortex
+9574 Xyz Effect
+4836 Trap Hole
+9008 Solemn Warning
+7400 Dimensional Prison
+4851 Ultimate Offering
+8223 Trap Stun
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+5799 Sakuretsu Armor
+
+[extra]  # 10 cards
+9661 Tiras, Keeper of Genesis
+9604 Evigishki Merrowgeist
+9612 Steelswarm Roach
+9839 Kachi Kochi Dragon
+9601 Gem-Knight Pearl
+9577 Grenosaurus
+9660 Leviaair the Sea Dragon
+9602 Lavalval Ignis
+9576 Gachi Gachi Gantetsu
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

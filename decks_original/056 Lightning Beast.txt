@@ -1,0 +1,65 @@
+# RCP056 - Lightning Beast
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+8946 Trident Warrior
+8946 Trident Warrior
+8946 Trident Warrior
+8944 Bicorn Re'em
+8944 Bicorn Re'em
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8945 Mine Mole
+8945 Mine Mole
+8945 Mine Mole
+8965 Elephun
+8965 Elephun
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+8812 Key Mouse
+8812 Key Mouse
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+5114 Torrential Tribute
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+4887 Mirror Force
+3495 Tuning Collapse
+3496 Destruction Trigger
+3496 Destruction Trigger
+3496 Destruction Trigger
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+8973 Lightning Tricorn
+8973 Lightning Tricorn
+8973 Lightning Tricorn
+8578 Naturia Landoise
+8578 Naturia Landoise
+8972 Voltic Bicorn
+8972 Voltic Bicorn
+8972 Voltic Bicorn
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+8260 Naturia Barkion
+8260 Naturia Barkion
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP250 - Wolf Fang Fist 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4088 Red Eyes B. Dragon
+4088 Red Eyes B. Dragon
+4088 Red Eyes B. Dragon
+4028 Summoned Skull
+4028 Summoned Skull
+4028 Summoned Skull
+4718 Meteor Dragon
+4718 Meteor Dragon
+4718 Meteor Dragon
+4016 Blackland Fire Dragon
+4016 Blackland Fire Dragon
+4016 Blackland Fire Dragon
+4087 Crawling Dragon #2
+4087 Crawling Dragon #2
+4087 Crawling Dragon #2
+4038 Two-Headed King Rex
+4038 Two-Headed King Rex
+4038 Two-Headed King Rex
+4042 The Snake Hair
+4042 The Snake Hair
+4042 The Snake Hair
+4103 Dragon Zombie
+4103 Dragon Zombie
+4103 Dragon Zombie
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+5276 Fusion Gate
+5276 Fusion Gate
+5276 Fusion Gate
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5849 Reload
+5849 Reload
+8223 Trap Stun
+8223 Trap Stun
+7228 Common Charity
+7228 Common Charity
+7471 Escape from the Dark Dimension
+
+[extra]  # 15 cards
+4223 B. Skull Dragon
+4223 B. Skull Dragon
+4223 B. Skull Dragon
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+4570 Great Mammoth of Goldfine
+4570 Great Mammoth of Goldfine
+4570 Great Mammoth of Goldfine
+4551 Skelgon
+4551 Skelgon
+4551 Skelgon
+4515 Bracchio-raidus
+4515 Bracchio-raidus
+4515 Bracchio-raidus
+
+[side]  # 0 cards

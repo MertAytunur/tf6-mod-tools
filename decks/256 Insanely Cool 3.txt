@@ -1,0 +1,48 @@
+# RCP256 - Insanely Cool 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+6558 Gorz the Emissary of Darkness
+6558 Gorz the Emissary of Darkness
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+6784 Elemental Hero Stratos
+6784 Elemental Hero Stratos
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+5932 D.D. Assailant
+5932 D.D. Assailant
+5932 D.D. Assailant
+5655 Breaker the Magical Warrior
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+5526 Spirit Reaper
+6770 Neo-Spacian Grand Mole
+6770 Neo-Spacian Grand Mole
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+5355 Shrink
+5328 Reinforcement of the Army
+5432 Book of Moon
+4342 Dark Hole
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

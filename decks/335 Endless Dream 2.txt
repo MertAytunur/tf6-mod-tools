@@ -1,0 +1,48 @@
+# RCP335 - Endless Dream 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6100 Horus the Black Flame Dragon LV8
+6073 The End of Anubis
+6073 The End of Anubis
+7782 Alector, Sovereign of Birds
+7782 Alector, Sovereign of Birds
+4758 Jinzo
+4758 Jinzo
+6881 Vanity's Fiend
+6881 Vanity's Fiend
+6099 Horus the Black Flame Dragon LV6
+7567 Prime Material Dragon
+7567 Prime Material Dragon
+5301 Dark Ruler Ha Des
+5301 Dark Ruler Ha Des
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+7570 Allure of Darkness
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

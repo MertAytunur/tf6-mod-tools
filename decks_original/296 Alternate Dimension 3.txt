@@ -1,0 +1,48 @@
+# RCP296 - Alternate Dimension 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5719 D.D. Warrior Lady
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+7423 Armageddon Knight
+7423 Armageddon Knight
+5323 Exiled Force
+5323 Exiled Force
+4027 Exodia the Forbidden One
+7430 The Immortal Bushi
+7430 The Immortal Bushi
+7430 The Immortal Bushi
+7417 Destiny Hero - Departed
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+5225 The Dark Door
+5225 The Dark Door
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+4844 Pot of Greed
+4844 Pot of Greed
+5168 Mystic Box
+5168 Mystic Box
+5168 Mystic Box
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+7453 Dark Eruption
+4354 Swords of Revealing Light
+7988 Give and Take
+7988 Give and Take
+8582 Scrubbed Raid
+8582 Scrubbed Raid
+8582 Scrubbed Raid
+5114 Torrential Tribute
+7349 Dark Bribe
+3764 Rebirth Judgment
+3764 Rebirth Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

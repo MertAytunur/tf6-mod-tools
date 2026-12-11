@@ -1,0 +1,48 @@
+# RCP302 - Dark God Bird 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7770 Dark Simorgh
+7770 Dark Simorgh
+7770 Dark Simorgh
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5817 Strike Ninja
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+7115 Goe Goe the Gallant Ninja
+7115 Goe Goe the Gallant Ninja
+7115 Goe Goe the Gallant Ninja
+6111 Ninja Grandmaster Sasuke
+6111 Ninja Grandmaster Sasuke
+6111 Ninja Grandmaster Sasuke
+5972 Lady Ninja Yae
+5972 Lady Ninja Yae
+5972 Lady Ninja Yae
+4054 Sangan
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+4910 Giant Trunade
+5675 My Body as a Shield
+5114 Torrential Tribute
+4988 Dust Tornado
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6143 Ninjitsu Art of Decoy
+5992 Ninjitsu Art of Transformation
+5992 Ninjitsu Art of Transformation
+5992 Ninjitsu Art of Transformation
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

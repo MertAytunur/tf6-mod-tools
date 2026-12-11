@@ -1,0 +1,48 @@
+# RCP354 - Burn Victim 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+5526 Spirit Reaper
+5526 Spirit Reaper
+6000 Marshmallon
+7581 Arcana Force 0 - The Fool
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+4871 Restructer Revolution
+4871 Restructer Revolution
+9664 Thunder Short
+9664 Thunder Short
+9664 Thunder Short
+4352 Ookazi
+4352 Ookazi
+4352 Ookazi
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5985 Goblin Thief
+5985 Goblin Thief
+5985 Goblin Thief
+4910 Giant Trunade
+4351 Final Flame
+4351 Final Flame
+4351 Final Flame
+4354 Swords of Revealing Light
+6532 Magical Blast
+6669 Misfortune
+6669 Misfortune
+6669 Misfortune
+4887 Mirror Force
+5124 Magic Cylinder
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

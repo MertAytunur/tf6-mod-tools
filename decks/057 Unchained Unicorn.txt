@@ -1,0 +1,63 @@
+# RCP057 - Unchained Unicorn
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+8946 Trident Warrior
+8946 Trident Warrior
+8946 Trident Warrior
+8948 Rhinotaurus
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8947 Delta Flyer
+8965 Elephun
+8965 Elephun
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+8812 Key Mouse
+8812 Key Mouse
+8812 Key Mouse
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8494 Spiritual Forest
+8494 Spiritual Forest
+8494 Spiritual Forest
+4910 Giant Trunade
+4342 Dark Hole
+9008 Solemn Warning
+9008 Solemn Warning
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+3497 Thousand Crisscross
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+3498 Superficial Peace
+3498 Superficial Peace
+3498 Superficial Peace
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+8973 Lightning Tricorn
+8973 Lightning Tricorn
+8578 Naturia Landoise
+8972 Voltic Bicorn
+8972 Voltic Bicorn
+7899 Iron Chain Dragon
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+8971 Thunder Unicorn
+8971 Thunder Unicorn
+7969 Naturia Beast
+
+[side]  # 0 cards

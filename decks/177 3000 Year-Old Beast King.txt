@@ -1,0 +1,63 @@
+# RCP177 - 3,000 Year-Old Beast King
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8377 King of the Beasts
+8377 King of the Beasts
+9111 Chain Dog
+9111 Chain Dog
+8376 Beast Striker
+8376 Beast Striker
+8376 Beast Striker
+8584 Ape Fighter
+8584 Ape Fighter
+8964 Lock Cat
+8964 Lock Cat
+8964 Lock Cat
+7849 Plaguespreader Zombie
+7728 Kinka-byo
+7728 Kinka-byo
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+8375 Moja
+8375 Moja
+8375 Moja
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+8197 One for One
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5114 Torrential Tribute
+3650 Cursed Prison
+3650 Cursed Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+8586 Roaring Earth
+8586 Roaring Earth
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+8605 Zeman the Ape King
+9202 Scrap Archfiend
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+
+[side]  # 0 cards

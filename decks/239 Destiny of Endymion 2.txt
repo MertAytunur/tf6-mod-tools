@@ -1,0 +1,48 @@
+# RCP239 - Destiny of Endymion 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+6166 Silent Swordsman LV7
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+5719 D.D. Warrior Lady
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+7397 Thunder King Rai-Oh
+4054 Sangan
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+7001 Card Trader
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4835 Fissure
+4835 Fissure
+5432 Book of Moon
+6511 Pot of Avarice
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+4963 Nobleman of Crossout
+4963 Nobleman of Crossout
+6135 The Graveyard in the Fourth Dimension
+5217 Lightning Vortex
+6133 Level Up!
+6133 Level Up!
+6133 Level Up!
+6468 Level Modulation
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

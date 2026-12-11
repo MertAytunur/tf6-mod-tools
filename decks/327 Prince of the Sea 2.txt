@@ -1,0 +1,63 @@
+# RCP327 - Prince of the Sea 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7566 Golden Flying Fish
+7566 Golden Flying Fish
+7566 Golden Flying Fish
+7663 Oyster Meister
+7663 Oyster Meister
+7663 Oyster Meister
+9726 Killer Frilled Shark
+9726 Killer Frilled Shark
+9726 Killer Frilled Shark
+9727 Shark Sucker
+9727 Shark Sucker
+9727 Shark Sucker
+9728 Spiked Sunfish
+9728 Spiked Sunfish
+9728 Spiked Sunfish
+9038 Nimble Sunfish
+9038 Nimble Sunfish
+9038 Nimble Sunfish
+8318 Fishborg Blaster
+8318 Fishborg Blaster
+3630 Ice Mirror
+3630 Ice Mirror
+3630 Ice Mirror
+8493 Moray of Greed
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+9666 Surface
+9666 Surface
+9666 Surface
+4861 Solemn Judgment
+6440 Spiritual Water Art – Aoi
+6440 Spiritual Water Art – Aoi
+7768 Fish Depth Charge
+7768 Fish Depth Charge
+7768 Fish Depth Charge
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8974 Scrap Dragon
+7738 Thought Ruler Archfiend
+8262 Gungnir, Dragon of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+9657 Submersible Carrier Aeroshark
+9657 Submersible Carrier Aeroshark
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+9758 Black Ray Lancer
+9758 Black Ray Lancer
+
+[side]  # 0 cards

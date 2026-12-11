@@ -1,0 +1,55 @@
+# RCP424 - Cyclone of Mist Valley 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9168 Caam, Serenity of Gusto
+9168 Caam, Serenity of Gusto
+9168 Caam, Serenity of Gusto
+7721 Destructotron
+7721 Destructotron
+9167 Winda, Priestess of Gusto
+9167 Winda, Priestess of Gusto
+9167 Winda, Priestess of Gusto
+7716 Krebons
+7716 Krebons
+7715 Doctor Cranium
+7715 Doctor Cranium
+7715 Doctor Cranium
+7714 Mind Master
+7714 Mind Master
+6901 Instant Fusion
+6901 Instant Fusion
+7747 Emergency Teleport
+7747 Emergency Teleport
+4844 Pot of Greed
+4844 Pot of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+7389 Hand Destruction
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+4812 Graceful Charity
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+8050 Telekinetic Power Well
+8347 Brain Research Lab
+8347 Brain Research Lab
+8347 Brain Research Lab
+4910 Giant Trunade
+8197 One for One
+
+[extra]  # 7 cards
+4501 Musician King
+4501 Musician King
+4501 Musician King
+7548 Brionac, Dragon of the Ice Barrier
+8085 Tempest Magician
+8085 Tempest Magician
+8085 Tempest Magician
+
+[side]  # 0 cards

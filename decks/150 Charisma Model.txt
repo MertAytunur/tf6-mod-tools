@@ -1,0 +1,48 @@
+# RCP150 - Charisma Model
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9084 Power Giant
+9084 Power Giant
+9084 Power Giant
+6150 The Tricky
+6150 The Tricky
+6150 The Tricky
+6879 Snipe Hunter
+6879 Snipe Hunter
+6879 Snipe Hunter
+9731 Light Serpent
+9731 Light Serpent
+9731 Light Serpent
+4481 Sinister Serpent
+4481 Sinister Serpent
+4481 Sinister Serpent
+4911 Painful Choice
+4911 Painful Choice
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7166 Snake Rain
+7166 Snake Rain
+7166 Snake Rain
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4910 Giant Trunade
+4342 Dark Hole
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+9798 Sealing Ceremony of Suiton
+9798 Sealing Ceremony of Suiton
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

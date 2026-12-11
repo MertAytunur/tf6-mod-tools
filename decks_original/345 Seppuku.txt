@@ -1,0 +1,51 @@
+# RCP345 - Seppuku
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6969 Great Shogun Shien
+6969 Great Shogun Shien
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+9312 Legendary Six Samurai - Enishi
+9312 Legendary Six Samurai - Enishi
+9311 Legendary Six Samurai - Kizan
+9311 Legendary Six Samurai - Kizan
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+4582 Giant Scorpion of the Tundra
+9313 Legendary Six Samurai - Kageki
+9313 Legendary Six Samurai - Kageki
+9313 Legendary Six Samurai - Kageki
+7853 Hand of the Six Samurai
+7298 Spirit of the Six Samurai
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+9317 Shien's Squire
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+7003 Shien's Castle of Mist
+9528 Shien's Dojo
+9339 Shien's Smoke Signal
+9339 Shien's Smoke Signal
+4842 Monster Reborn
+5328 Reinforcement of the Army
+9342 Temple of the Six
+9340 Six Strike - Triple Impact
+9341 Asceticism of the Six Samurai
+9341 Asceticism of the Six Samurai
+7458 Six Samurai United
+7458 Six Samurai United
+9365 Musakani Magatama
+9365 Musakani Magatama
+7007 Return of the Six Samurai
+9544 Six Style - Dual Wield
+9544 Six Style - Dual Wield
+
+[extra]  # 3 cards
+9332 Legendary Six Samurai - Shi En
+9332 Legendary Six Samurai - Shi En
+9332 Legendary Six Samurai - Shi En
+
+[side]  # 0 cards

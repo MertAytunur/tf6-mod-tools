@@ -1,0 +1,48 @@
+# RCP127 - Hunting of the Gods
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9485 Machine Imperial Soldier Granel Ein
+9485 Machine Imperial Soldier Granel Ein
+9485 Machine Imperial Soldier Granel Ein
+8174 Koa'ki Meiru Powerhand
+6939 Card Trooper
+6939 Card Trooper
+5034 Kinetic Soldier
+8695 Scrap Recycler
+8695 Scrap Recycler
+3670 Machine Emperor Granel ∞
+9265 Machine Emperor Granel ∞
+9265 Machine Emperor Granel ∞
+3672 Grannel Attack
+3673 Grannel Guard
+3674 Grannel Carrier
+3671 Grannel Top
+3659 Grand Core
+3659 Grand Core
+3659 Grand Core
+8344 Solidarity
+8344 Solidarity
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+5129 Limiter Removal
+8197 One for One
+5114 Torrential Tribute
+3701 Convert Ghost
+3701 Convert Ghost
+8230 Grave of the Super Ancient Organism
+8230 Grave of the Super Ancient Organism
+3695 Twin Vortex
+3695 Twin Vortex
+3699 Divergence
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

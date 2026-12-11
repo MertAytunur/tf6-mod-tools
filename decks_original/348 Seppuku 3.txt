@@ -1,0 +1,64 @@
+# RCP348 - Seppuku 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+9311 Legendary Six Samurai - Kizan
+9311 Legendary Six Samurai - Kizan
+9311 Legendary Six Samurai - Kizan
+9313 Legendary Six Samurai - Kageki
+9313 Legendary Six Samurai - Kageki
+9313 Legendary Six Samurai - Kageki
+7853 Hand of the Six Samurai
+9316 Kagemusha of the Six Samurai
+9316 Kagemusha of the Six Samurai
+9316 Kagemusha of the Six Samurai
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+9339 Shien's Smoke Signal
+9339 Shien's Smoke Signal
+9339 Shien's Smoke Signal
+4842 Monster Reborn
+5328 Reinforcement of the Army
+5432 Book of Moon
+4895 Upstart Goblin
+4895 Upstart Goblin
+4678 Harpie's Feather Duster
+4910 Giant Trunade
+5671 Mass Driver
+7458 Six Samurai United
+7458 Six Samurai United
+7458 Six Samurai United
+8602 Gateway of the Six
+8602 Gateway of the Six
+8602 Gateway of the Six
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5914 Compulsory Evacuation Device
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+9365 Musakani Magatama
+9365 Musakani Magatama
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+7734 Stardust Dragon
+9202 Scrap Archfiend
+8578 Naturia Landoise
+7898 Black Rose Dragon
+8260 Naturia Barkion
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+9332 Legendary Six Samurai - Shi En
+9332 Legendary Six Samurai - Shi En
+9332 Legendary Six Samurai - Shi En
+9554 T.G. Hyper Librarian
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 1 cards
+4582 Giant Scorpion of the Tundra

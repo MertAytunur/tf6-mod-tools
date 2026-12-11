@@ -1,0 +1,498 @@
+id	name	main/extra/side	first cards
+000	Starting Deck 1	42/10/0	Chaos Sorcerer, Cyber Dragon, The Tricky, Ghost Ship, Kagetokage
+001	Starting Deck 2	40/10/0	Scrap Breaker, Scrap Golem, Scrap Soldier, Summoner Monk, Scrap Orthros, Scrap Chimera
+002	Starting Deck 3	40/0/0	Beast King Barbaros, Koa'ki Meiru Rooklord, D.D. Warrior Lady, Gigantes, Chiron the Mage, Koa'ki Meiru Wall
+003	Clustering Wishes	40/15/0	Stardust Dragon/Assault Mode, Quickdraw Synchron, Debris Dragon, Junk Synchron
+004	Bonded Fighting Spirit	40/15/0	Quickdraw Synchron, Salvage Warrior, Turret Warrior, Stronghold Guardian, Junk Servant, Star Bright Dragon
+005	Clustering Crystal Wishes	40/15/0	Quickdraw Synchron, Debris Dragon, Junk Synchron
+006	New Bond	40/15/0	Black Luster Soldier - Envoy of the Beginning, Dark Armed Dragon, Debris Dragon, Card Trooper
+007	Burning Soul	40/15/0	Red Demon's Dragon/Assault Mode, Vice Dragon, Assault Beast
+008	King's Soul	40/15/0	Power Invader, Big Piece Golem, Archfiend Interceptor, Dust Lord Ash Gash, Power Breaker
+009	Sundered Polished Light	40/15/0	Vice Dragon, Endless Decay
+010	Crimson Devil	40/15/0	Chaos Emperor Dragon - Envoy of the End, Gorz the Emissary of Darkness, Cyber Dragon
+011	Black Gale	40/15/0	Blackwing - Sirocco the Dawn, Blackwing - Hillen the Tengu-wind, Blackwing - Bora the Spear
+012	Dark Storm	40/15/0	Blackwing - Aurora the Northern Lights, Blackwing - Abrolhos the Megaquake, Blackwing - Kogarashi the Wanderer, Blackwing - Elphin the Raven, Blackwing - Brisote the Tailwind, Blackwing - Boreas the Sharp
+013	Raging Storm	40/15/0	Blackwing - Sirocco the Dawn, Blackwing - Bora the Spear, Blackwing - Shura the Blue Flame
+014	Pitch-Black Power	40/15/0	Dark Armed Dragon, Blackwing - Sirocco the Dawn, Blackwing - Bora the Spear, Blackwing - Zephyros the Elite
+015	Black Rose Residency	40/15/0	Gigaplant, Witch of the Black Rose, Botanical Lion
+016	Black Rose Internship	40/15/0	Phoenixian Cluster Amaryllis, Fallen Angel of Roses, Queen Angel of Roses
+017	Fellowship of the Black Rose	40/15/0	Tytannial, Princess of Camellias, Gigaplant, Gigantic Cephalotus
+018	Black Rose Specialists	40/15/0	Tytannial, Princess of Camellias, Witch of the Black Forest, Debris Dragon, Rescue Cat
+019	Melancholy of the Student Council	40/15/0	Master Gig, Overdrive Teleporter, Space-Time Police, Reinforced Human Psychic Borg, Psi-Blocker
+020	Early Sigh of the Student Council	40/15/0	Hyper Psychic Blaster/Assault Mode, Armored Axon Kicker, Storm Caller, Final Psychic Ogre, Grapple Blocker, Psychic Snail
+021	Chairman of the Bored Student Council	40/15/0	Psychic Emperor, Overdrive Teleporter, Psychic Snail, Silent Psychic Wizard
+022	President of the Runaway Student Council	40/15/0	Psychic Emperor, Destructotron, Hushed Psychic Cleric, Psychic Commander
+023	Deformer Apprentice	40/15/0	Morphtronic Staplen, Morphtronic Videon
+024	Deformer Advanced	40/15/0	Gadget Hauler, Morphtronic Staplen, Morphtronic Slingen, Morphtronic Videon
+025	Deformer Master	40/15/0	Morphtronic Staplen, Morphtronic Radion
+026	Future Champion	40/15/0	Morphtronic Slingen, Morphtronic Radion, Morphtronic Boomboxen
+027	Rua's Feelings	40/15/0	Wattpheasant, Wattgiraffe
+028	Rua's Desire	40/15/0	Wattpheasant, Wattgiraffe, Watt King Cobra, Wattkid, Wattkiwi
+029	Rua's Wishes	40/15/0	Wattgiraffe, Watt King Cobra
+030	Rua's Prayer	40/15/0	Tragoedia, Gorz the Emissary of Darkness, Chaos Sorcerer, Wattgiraffe
+031	Ancient Holiness	40/15/0	Armored White Bear, Speed Bird
+032	Ancient Nobleness	40/15/0	Armored White Bear, Sunlight Unicorn
+033	Ancient Majesty	40/15/0	Armored White Bear, Dancing Fairy, Fire Princess
+034	Ancient Dignity	40/0/0	Temporal Machine God Michion, Mystic Tomato
+035	Ruka's Feelings	40/15/0	Batteryman Industrial Strength, Batteryman Fuel Cell, Batteryman Charger, Honest
+036	Ruka's Desire	40/15/0	Batteryman Industrial Strength, Batteryman Fuel Cell, Batteryman Charger
+037	Ruka's Wishes	40/15/0	Batteryman Fuel Cell, Batteryman Charger, Honest
+038	Ruka's Prayer	40/15/0	Tragoedia, Gorz the Emissary of Darkness, Chaos Sorcerer, Wattgiraffe
+039	Newbie Mechanic	40/15/0	Machina Force, Machina Cannon, Machina Fortress, Commander Covington
+040	Remarkable Mechanic	40/0/0	Machina Force, Perfect Machine King, Machina Cannon, Machine King, Commander Covington
+041	Veteran Mechanic	40/15/0	Ancient Gear Gadjiltron Dragon, Machina Fortress, Yellow Gadget
+042	Grande Maestro	40/6/0	Orichalcos Shunoros, Malefic Cyber End Dragon
+043	Advanced Technology	40/15/0	Yellow Gadget, Green Gadget, T.G. Rush Rhino
+044	Beginner's Technology	40/15/0	T.G. Rush Rhino, T.G. Jet Falcon, T.G. Warwolf
+045	Future Technology	40/15/0	Yellow Gadget, Green Gadget, T.G. Rush Rhino
+046	Forbidden Technology	40/6/0	Orichalcos Shunoros, Malefic Cyber End Dragon
+047	Horror of Overtechnology	40/15/0	Chaos Sorcerer, Cyber Dragon, T.G. Rush Rhino
+048	Horror of Overtechnology	40/15/0	Chaos Sorcerer, Cyber Dragon, T.G. Rush Rhino
+049	Horror of Overtechnology	40/15/0	Chaos Sorcerer, Cyber Dragon, T.G. Rush Rhino
+050	Horror of Overtechnology	40/15/0	Chaos Sorcerer, Cyber Dragon, T.G. Rush Rhino
+051	Alibi Break!	40/15/0	Montage Dragon, Handcuffs Dragon, Chaosrider Gustaph, Diskblade Rider
+052	Questioning!	40/15/0	Stone Statue of the Aztecs, Gate Defender
+053	Breaking and Entering!	40/15/0	Assault Dog, Search Striker
+054	Emergency Arrest!	40/15/0	Kuraz the Light Monarch, Destiny Hero - Dasher, Destiny Hero - Malicious
+055	Horn of Thunder	40/15/0	Egotistical Ape, Chain Dog, Trident Warrior
+056	Lightning Beast	42/15/0	Giant Rat, Trident Warrior
+057	Unchained Unicorn	40/15/0	Enraged Battle Ox, Trident Warrior
+058	Wrath of God	40/0/0	Stone Statue of the Aztecs, Obsidian Dragon
+059	Sun Also Rises 	40/0/0	Sleeping Giant Thud, Holding-Hands Majin, Sangan
+060	Dawn of Hope	40/0/0	Sleeping Giant Thud, Holding-Hands Majin
+061	Sun Never Sets	40/15/0	Honest, Cloudian - Turbulence, Nova Summoner, Shining Angel
+062	Darnkess From a Total Eclipse	40/15/0	Renge, Gatekeeper of Dark World, Mad Dog of Darkness
+063	The Mighty Hammer of Thor	40/15/0	Guldfaxe of the Nordic Beasts, Tyr of the Nordic Champions, Vanadis of the Nordic Ascendant
+064	The Beasts of the Thunder God	40/3/0	Garmr of the Nordic Beasts, Guldfaxe of the Nordic Beasts, Giant Rat
+065	Final Battle of the Gods	40/15/0	Svartalf of the Nordic Alfar, Garmr of the Nordic Beasts, Guldfaxe of the Nordic Beasts, Tyr of the Nordic Champions, Vanadis of the Nordic Ascendant
+066	Thor's Power	40/9/0	Svartalf of the Nordic Alfar, Guldfaxe of the Nordic Beasts
+067	Mischievous God	40/15/0	Svartalf of the Nordic Alfar, Tyr of the Nordic Champions, Vanadis of the Nordic Ascendant
+068	The Lying Giant	40/3/0	Svartalf of the Nordic Alfar, Ljosalf of the Nordic Alfar
+069	Fate of the Gods	40/15/0	Svartalf of the Nordic Alfar, Garmr of the Nordic Beasts, Guldfaxe of the Nordic Beasts, Tyr of the Nordic Champions, Vanadis of the Nordic Ascendant
+070	Loki's Power	40/9/0	Svartalf of the Nordic Alfar, Guldfaxe of the Nordic Beasts
+071	Omnipotent Ruler of Valhalla	40/15/0	Garmr of the Nordic Beasts, Tyr of the Nordic Champions, Vanadis of the Nordic Ascendant, Ljosalf of the Nordic Alfar
+072	One-Eyed War God	40/3/0	Fenrir the Nordic Wolf, Jormungardr the Nordic Serpent, Garmr of the Nordic Beasts, Tyr of the Nordic Champions
+073	Twilight of the Gods	40/15/0	Svartalf of the Nordic Alfar, Garmr of the Nordic Beasts, Guldfaxe of the Nordic Beasts, Tyr of the Nordic Champions, Vanadis of the Nordic Ascendant
+074	Odin's Power	40/9/0	Svartalf of the Nordic Alfar, Guldfaxe of the Nordic Beasts
+075	Sword of Despair	40/9/0	Ice Queen, Sorciere de Fleur, Blizzard Princess
+076	Wandering Sword	40/9/0	Sorciere de Fleur, Sacred Knight Joan, Sacred Knight's Shield Bearer
+077	Sword of Betrayal	40/0/0	Ice Queen, Sorciere de Fleur, Blizzard Princess
+078	Sword of Doom	40/15/0	Beast Machine King Barbaros Ür, Beast King Barbaros, Cyber Dragon
+079	Sword of Revenge	40/6/0	Soul of Purity and Light, Honest, Sacred Knight Joan
+080	Sword of Revenge 	40/6/0	Soul of Purity and Light, Honest, Sacred Knight Joan
+081	Sword of Revenge	40/6/0	Soul of Purity and Light, Honest, Sacred Knight Joan
+082	Sword of Revenge 	40/6/0	Soul of Purity and Light, Honest, Sacred Knight Joan
+083	Current Despair	40/0/0	Machine Imperial God Machinicle ∞, Machine Imperial God Dragon Asterisk, Machine Imperial Soldier Granel Ein, Machine Imperial Soldier Skiel Ein
+084	Just Despair	40/0/0	Machine Imperial God Machinicle ∞, Machine Emperor Granel ∞, Machine Emperor Skiel ∞, Machine Emperor Wisel ∞, Grannel Attack, Grannel Guard
+085	Inevitable Despair	40/3/0	Malefic Cyber End Dragon, Machine Imperial Soldier Granel Ein
+086	Hope Beyond Despair	40/15/0	Malefic Cyber End Dragon, Gagaga Magician, Machine Imperial Soldier Granel Ein
+087	Knowledge of Salvation	40/0/0	Temporal Machine God Sephylon, Temporal Machine God Sadion, Temporal Machine God Zaphion, Temporal Machine God Sandaion
+088	The Crown of Science	40/0/0	Temporal Machine God Sephylon, Temporal Machine God Gabrion, Temporal Machine God Kamion, Temporal Machine God Sadion, Temporal Machine God Zaphion, Temporal Machine God Sandaion
+089	Glory of Destruction	40/0/0	Temporal Machine God Sandaion, Temporal Machine God Michion
+090	Kingdom of Death	40/0/0	Temporal Machine God Sandaion, Temporal Machine God Michion
+091	Supernatural Existence	40/15/0	Gigastone Omega, Ghost Ship, Oracle of the Sun
+092	Lost Superego	40/6/0	Earthbound Immortal Wiraqocha Rasca, Oracle of the Sun, Apocatequil
+093	Transcendant Being	40/0/0	Earthbound Immortal Aslla piscu, Earthbound Immortal Wiraqocha Rasca, Earthbound Immortal Uru, Earthbound Immortal Cusillu, Earthbound Immortal Ccapac Apu, Earthbound Immortal Ccarayhua
+094	Superdreadnought Director	40/3/0	Malefic Truth Dragon, Earthbound Immortal Aslla piscu, Ancient Gear Gadjiltron Dragon
+095	One Shot Supporter	40/3/0	Genex Neutron, Sangan, One Shot Rocket
+096	One Shot Runner	40/3/0	Genex Neutron, Sangan, One Shot Rocket
+097	One Shot Controller	40/15/0	Lava Golem, Genex Neutron, Genex Controller
+098	One Shot Savior	40/15/0	Stardust Dragon/Assault Mode, Red Demon's Dragon/Assault Mode, Goblindbergh, Summoner Monk
+099	Spear of Thunder	40/15/0	Egotistical Ape, Super-Nimble Mega Hamster, Chain Dog
+100	Claw of Thunder	40/15/0	Yellow Baboon, Archer of the Forest, Egotistical Ape, D.D. Unicorn Knight, Giant Rat
+101	Defender of Unicorn	40/15/0	Green Baboon, Defender of the Forest, Vampire Koala
+102	Security Defender	40/0/0	Green Baboon, Defender of the Forest, King Tiger Wanghu, Scrap Orthros
+103	Thunder Beast	42/15/0	Giant Rat, Trident Warrior
+104	Bicorn Scramble	42/15/0	Manticore of Darkness, Giant Rat
+105	King of Animals	42/15/0	Behemoth the King of All Animals, Super-Nimble Mega Hamster
+106	Kingdom of Animals	42/15/0	Armored White Bear, Guldfaxe of the Nordic Beasts
+107	Sun Also Rises	40/0/0	Sleeping Giant Thud, Holding-Hands Majin, Sangan
+108	Dawn of Admiration	40/0/0	Sleeping Giant Thud, Holding-Hands Majin
+109	Revolutionary Sunlight	40/15/0	Yellow Gadget, Green Gadget, Mother Grizzly
+110	Arcane Sun	40/15/0	Blue-Eyes White Dragon, Reshef the Dark Being, Lycanthrope, Gene-Warped Warwolf
+111	Sun Also Rises	40/0/0	Sleeping Giant Thud, Holding-Hands Majin, Sangan
+112	Dawn of Ambition	40/0/0	Sleeping Giant Thud, Holding-Hands Majin
+113	Protection Against the Sun	45/15/0	Honest, Snipe Hunter, Rescue Rabbit
+114	Complete Blackout	42/15/0	Honest, Rescue Cat, Rescue Rabbit
+115	Concerto of Wisel	40/0/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+116	Rhapsody of Wisel	40/0/0	Brave Scizzar, Mechanicalchaser, Mystic Tomato, Sangan
+117	Wisel Divertimento	40/0/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+118	Requiem of Wisel	40/0/0	Genex Ally Crusher, Machine Imperial Soldier Wisel Ein, Machine Emperor Wisel ∞
+119	Concerto of Wisel	40/0/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+120	Rhapsody of Wisel 	40/0/0	Brave Scizzar, Mechanicalchaser, Mystic Tomato, Sangan
+121	Wisel Divertimento 	40/0/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+122	Wisel Divertimento	40/0/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+123	Cynical Sneer	40/0/0	Skiel Attack 5, Skiel Carrier 5, Machine Imperial Soldier Skiel Ein, Adhesive Explosive
+124	Contemptuous Smile	40/0/0	Skiel Attack 5, Skiel Carrier 5, Flying Kamakiri #1, Skiel Attack 3
+125	Concealed Laughter	40/0/0	Machine Imperial Soldier Skiel Ein, Machine Emperor Skiel ∞
+126	Loud Laughter	40/0/0	Cloudian - Acid Cloud, Cloudian - Altus
+127	Hunting of the Gods	40/0/0	Machine Imperial Soldier Granel Ein, Koa'ki Meiru Powerhand, Card Trooper
+128	Insomnia	40/0/0	Giant Rat, Card Trooper, Machine Emperor Granel ∞
+129	Creation of a New World	40/0/0	Ancient Gear Gadjiltron Dragon, Machine Imperial Soldier Granel Ein, Machine Emperor Granel ∞
+130	Death and Purification	40/15/0	Scrap Orthros, Scrap Chimera, Scrap Kong
+131	Chief Officer and a Gentleman	40/15/0	Tragoedia, Dark Armed Dragon, Gorz the Emissary of Darkness, Chaos Sorcerer, Caius the Shadow Monarch
+132	Ms. Love and Glory	40/0/0	Darklord Desire, Archlord Kristya, Darklord Asmodeus, Darklord Superbia
+133	Chief of Love and Courage	40/15/0	Archlord Kristya, Master Hyperion, Honest
+134	Permanent Employment of Love	40/15/0	Black Luster Soldier - Envoy of the Beginning, Chaos Sorcerer, Cyber Dragon
+135	Red-Nosed Clown	40/0/0	Mystic Tomato, Crass Clown, Dream Clown
+136	Clown's Shoes	40/0/0	Jester Queen, Apprentice Magician
+137	Clown's Ruff	40/0/0	Uria, Lord of Searing Flames, Command Knight, Ninja Grandmaster Sasuke
+138	Clown's Staff	40/15/0	Giant Rat, Tsukuyomi, Rescue Cat
+139	Soldier of Fortune-Telling	40/0/0	Fortune Fairy Chee, Fortune Fairy Ann, Fortune Fairy Swee, Rescue Rabbit
+140	Fulfilled Prayer	40/0/0	Fortune Fairy Chee, Fortune Fairy Ann, Fortune Fairy Swee
+141	Lucky Star Attack	40/0/0	Fortune Fairy Chee, Fortune Fairy Ann, Fortune Fairy Swee, Fortune Fairy Hu
+142	Magician of Fortune	40/15/0	Fortune Fairy Chee, Fortune Fairy Ann, Fortune Fairy Swee, Fortune Fairy Hu
+143	Fortune Hunter	40/0/0	Fortune Lady Earth, Fortune Lady Dark, Catoblepas and the Witch of Fate, Summoner Monk
+144	Fortune Cookie	40/0/0	Earthbound Immortal Aslla piscu, Fortune Lady Earth, Fortune Lady Dark
+145	Fortune Orb	40/0/0	Beast King Barbaros, Fusilier Dragon, the Dual-Mode Beast, Fortune Lady Earth
+146	Unfortunate	40/15/0	Fusilier Dragon, the Dual-Mode Beast, Dark Simorgh
+147	Model for Readers	40/0/0	Silent Abyss, Giga Gagagigo, Majioshaleon, Gagagigo
+148	Amateur Model	40/0/0	Gogiga Gagagigo, Giga Gagagigo, Gagagigo
+149	Super Model	40/0/0	Giga Gagagigo, Spawn Alligator, Gagagigo
+150	Charisma Model	40/0/0	Power Giant, The Tricky
+151	Scales of Ferocity	40/3/0	Earthbound Immortal Ccarayhua, Reptilianne Vaskii, Reptilianne Medusa
+152	Dubious Scales	40/3/0	Earthbound Immortal Ccarayhua, Reptilianne Vaskii, Reptilianne Medusa, Reptilianne Gardna
+153	Bloodthristy Scales	40/15/0	Dragon Queen of Tragic Endings, Koa'ki Meiru Ice
+154	Scales of Death	40/0/0	The Tyrant Neptune, Earthbound Immortal Ccarayhua
+155	Infernity Heroes	40/3/0	Infernity Destroyer, Infernity Guardian, Infernity Archfiend, Infernity Knight
+156	Infernity Memoirs	40/3/0	Infernity Destroyer, Infernity Guardian, Infernity Archfiend, Infernity Necromancer
+157	Infernity Illusion	40/15/0	Infernity Guardian, Infernity Archfiend, Summoner Monk, Snipe Hunter
+158	Infernity Hellfire	40/15/0	Infernity Archfiend, Armageddon Knight, Summoner Monk
+159	Tera Satisfaction	40/6/0	Imprisoned Queen Archfiend, Skull Archfiend of Lightning, Gene-Warped Warwolf, Archfiend Soldier, Vorse Raider, Infernalqueen Archfiend
+160	Giga Satisfaction	40/0/0	Mazera DeVille, Imprisoned Queen Archfiend, Archfiend Empress, Skull Archfiend of Lightning, Gene-Warped Warwolf
+161	Peta Satisfaction	40/15/0	Imprisoned Queen Archfiend, Mystic Tomato, Archfiend General
+162	Mysterious Satsifaction	40/15/0	Imprisoned Queen Archfiend, Mystic Tomato, Archfiend General
+163	Terra Revenge	40/3/0	Earthbound Immortal Ccapac Apu, Dark Tuner Nightmare Hand, Infernity Destroyer, Infernity Guardian
+164	Giga Revenge	40/3/0	Earthbound Immortal Ccapac Apu, Dark Tuner Nightmare Hand, Infernity Destroyer, Infernity Guardian
+165	Peta Revenge	40/15/0	Dark Tuner Nightmare Hand, Infernity Destroyer, Infernity Guardian, Infernity Archfiend
+166	Mysterious Revenge	40/15/0	Infernity Destroyer, Infernity Archfiend, Summoner Monk, Stygian Street Patrol
+167	Tactic Style Bombing	40/6/0	Giant Bomber Air Raid, Thestalos the Firestorm Monarch, Summon Reactor・SK, Genex Ally Crusher
+168	Tactical Bombing	40/6/0	Thestalos the Firestorm Monarch, Woodborg Inpachi, Blazing Inpachi
+169	Strategic Bombing	40/6/0	Sergeant Electro, Royal Firestorm Guards, Cyber Phoenix
+170	Pinpoint Bombing	40/6/0	Volcanic Queen, Sergeant Electro
+171	Army of Darkness	40/6/0	Earthbound Immortal Chacu Challhua, Giant Bomber Air Raid, Summon Reactor・SK, Mystic Tomato
+172	Army of the Night	40/6/0	Earthbound Immortal Chacu Challhua, Dark Tuner Doom Submarine, Giant Bomber Air Raid, Summon Reactor・SK
+173	Army of Illusions	40/0/0	Earthbound Immortal Chacu Challhua, Fusilier Dragon, the Dual-Mode Beast, Jinzo
+174	Allies of Darkness	40/15/0	The Dark Creator, Mechanicalchaser
+175	2,000 Year-Old Dark Beast	40/15/0	Earthbound Immortal Cusillu, King of the Beasts, Berserk Gorilla
+176	1,000 Year-Old Shadow Beast	40/12/0	Earthbound Immortal Cusillu, King of the Beasts, Beast Striker, Ape Fighter
+177	3,000 Year-Old Beast King	40/15/0	King of the Beasts, Chain Dog, Beast Striker
+178	4,000 Year-Old Wicked God	40/15/0	Cannon Soldier, Chain Dog, Sangan
+179	Black Widow	40/3/0	Earthbound Immortal Uru, Mother Spider, Armored Bee
+180	Dark Widow	40/3/0	Earthbound Immortal Uru, Mother Spider, Dark Tuner Spider Cocoon
+181	Widow Spider	40/15/0	Earthbound Immortal Uru, Doom Dozer, Mother Spider, Armored Bee
+182	Arachnaphobia	40/15/0	Mystic Tomato, Swarm of Locusts, Junk Synchron
+183	Black Feather Ghost 	40/15/0	Blackwing - Sirocco the Dawn, Genex Ally Crusher, Blackwing - Bora the Spear
+184	Black Feather Ghost 1	40/15/0	Blackwing - Sirocco the Dawn, Genex Ally Crusher, Blackwing - Bora the Spear
+185	Black Feather Ghost 2	40/15/0	Blackwing - Sirocco the Dawn, Genex Ally Crusher, Blackwing - Bora the Spear
+186	Black Feather Ghost 3	40/15/0	Blackwing - Sirocco the Dawn, Genex Ally Crusher, Blackwing - Bora the Spear
+187	Wisel Ghost	40/15/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+188	Wisel Ghost 1	40/15/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+189	Wisel Ghost 2	40/15/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+190	Wisel Ghost 3	40/15/0	Genex Ally Crusher, Genex Ally Powercell, Machine Imperial Soldier Wisel Ein
+191	Soft Road of Extreme Difficulty	40/0/0	D.D. Warrior Lady, King Tiger Wanghu
+192	Soft Road of Extreme Difficulty 1	40/0/0	Beast Machine King Barbaros Ür, Beast King Barbaros, Fusilier Dragon, the Dual-Mode Beast
+193	Soft Road of Extreme Difficulty 2	40/0/0	Guardian Eatos, D.D. Warrior Lady
+194	Soft Road of Extreme Difficulty 3	40/0/0	D.D. Warrior Lady, Elemental HERO Neos Alius
+195	2010 Winner	41/15/15	Des Frog, Beelze Frog, Ronintoadin, Flip Flop Frog
+196	2009 Winner	41/15/15	Dark Armed Dragon, Blackwing - Sirocco the Dawn, Blackwing - Bora the Spear
+197	2008 Winner	41/7/15	Cyber Dragon, Gladiator Beast Andal, Gladiator Beast Laquari, Elemental Hero Prisma
+198	2007 Winner	41/0/15	Thestalos the Firestorm Monarch, Raiza the Storm Monarch
+199	2006 Winner	40/15/15	Chaos Sorcerer, Cyber Dragon, Zaborg the Thunder Monarch, Asura Priest
+200	Front and Back	40/3/0	Slifer the Sky Dragon, Black Luster Soldier - Envoy of the Beginning, Dark Magician of Chaos, Silent Magician LV8, Dark Magician, Buster Blader
+201	Power of Righteous Justice	40/15/0	Elemental Hero Neos, Elemental Hero Bladedge, Elemental Hero Necroshade, Elemental HERO Sparkman, Elemental HERO Neos Alius, Elemental Hero Stratos
+202	Clear Mind	40/15/0	Quickdraw Synchron, Debris Dragon, Junk Synchron
+203	Emperor's Key	40/15/0	Gagaga Magician, Kagetokage, Ganbara Knight
+204	New Paradox	40/9/0	Malefic Truth Dragon, Rainbow Dragon, Malefic Cyber End Dragon
+205	Chaotic Logic	40/15/0	Chaos Sorcerer, Caius the Shadow Monarch, Destiny Hero - Malicious
+206	Chaotic Logic 1	40/0/0	Dark Armed Dragon, Caius the Shadow Monarch, Mystic Tomato
+207	Chaotic Logic 2	40/0/0	Tragoedia, Judgment Dragon, Gorz the Emissary of Darkness, Chaos Sorcerer
+208	Chaotic Logic 3	40/15/0	Tragoedia, Gorz the Emissary of Darkness, Cyber Dragon, Giant Rat, Summoner Monk
+209	Beyond the Security System	40/15/0	Gorz the Emissary of Darkness, Thestalos the Firestorm Monarch, Chaos Sorcerer, Caius the Shadow Monarch
+210	Beyond the Security System 1	40/15/0	Gorz the Emissary of Darkness, Delg the Dark Monarch, Thestalos the Firestorm Monarch, Chaos Sorcerer, Kuraz the Light Monarch, Caius the Shadow Monarch
+211	Beyond the Security System 2	40/6/0	Evil HERO Malicious Edge, Gorz the Emissary of Darkness, Caius the Shadow Monarch, Granmarg the Rock Monarch
+212	Beyond the Security System 3	40/15/0	Evil HERO Malicious Edge, Gorz the Emissary of Darkness, Caius the Shadow Monarch, Granmarg the Rock Monarch
+213	Cybernetic Way	40/8/0	Cyber Dragon, Cyber Dragon Zwei
+214	Cybernetic Way 1	40/9/0	Cyber Laser Dragon, Cyber Barrier Dragon, Cyber Dragon, Armored Cybern
+215	Cybernetic Way 2	40/12/0	Cyber Eltanin, Cyber Dragon, Cyber Dragon Zwei
+216	Cybernetic Way 3	40/6/0	Jinzo, Cyber Dragon
+217	Enthusiastic Generation	40/9/0	Gladiator Beast Spartacus, Elemental Hero Prisma, Gladiator Beast Equeste, Gladiator Beast Darius
+218	Enthusiastic Generation 1	40/6/0	Gladiator Beast Octavius, Gladiator Beast Andal, Gladiator Beast Equeste, Gladiator Beast Secutor
+219	Enthusiastic Generation 2	40/6/0	Gladiator Beast Octavius, Elemental Hero Prisma, Gladiator Beast Equeste
+220	Enthusiastic Generation 3	40/15/0	Gladiator Beast Equeste, Gladiator Beast Darius, Gladiator Beast Bestiari
+221	Holy License	40/6/0	Meltiel, Sage of the Sky, Honest, Voltanis the Adjudicator
+222	Holy License 1	40/0/0	Dark Voltanis, Van'Dalgyon the Dark Dragon Lord
+223	Holy License 2	40/6/0	Archlord Kristya, Herald of Perfection, Spirit of The Harp
+224	Holy License 3	40/15/0	Archlord Kristya, Herald of Perfection, Spirit of The Harp
+225	Harmless Wing	40/0/0	Harpie Lady sisters, Raiza the Storm Monarch, Flying Kamakiri #1
+226	Harmless Wing 1	40/0/0	Alector, Sovereign of Birds, Raiza the Storm Monarch, Wall of Illusion
+227	Harmless Wing 2	40/3/0	Raiza the Storm Monarch, Flying Kamakiri #1, Birdface
+228	Harmless Wing 3	40/15/0	Raiza the Storm Monarch, The Tricky, Flying Kamakiri #1
+229	Mushroom Man	40/0/0	Malevolent Mech - Goku En, Mist Archfiend, Asura Priest
+230	Mushroom Man 1	45/0/0	Mushroom Man #2, Mushroom Man
+231	Mushroom Man 2	40/0/0	Chaos Sorcerer, Endless Decay, D.D. Warrior Lady
+232	Mushroom Man 3	40/0/0	Tragoedia, Gorz the Emissary of Darkness, Chaos Sorcerer
+233	Hip-Hop Turtle	40/9/0	Goka, the Pyre of Malice, Gem-Knight Sapphire, Island Turtle, Jar Turtle
+234	Hip-Hop Turtle 1	40/0/0	Boulder Tortoise, 30,000-Year White Turtle, Island Turtle
+235	Hip-Hop Turtle 2	40/0/0	Catapult Turtle, Island Turtle, Jar Turtle
+236	Hip-Hop Turtle 3	40/0/0	Crab Turtle, Boulder Tortoise
+237	Destiny of Endymion	40/0/0	Silent Magician LV8, Honest, Crusader of Endymion, Alchemist of Black Spells)
+238	Destiny of Endymion 1	40/0/0	Kuraz the Light Monarch, Chainsaw Insect
+239	Destiny of Endymion 2	40/0/0	Archlord Kristya, Silent Swordsman LV7, Silent Swordsman LV5, D.D. Warrior Lady
+240	Destiny of Endymion 3	40/0/0	Archlord Kristya, Silent Swordsman LV7, Silent Swordsman LV5, D.D. Warrior Lady
+241	Wall of the Sphinx	42/15/0	Galaxy-Eyes Photon Dragon, Cyber Dragon, Ghost Ship, Honest
+242	Wall of the Sphinx 1	40/0/0	Gaap the Divine Soldier, Armored Bee, Asura Priest, Goblin Attack Force
+243	Wall of the Sphinx 2	40/6/0	Karakuri Ninja mdl 7749 "Nanashick", Karakuri Watchdog mdl 313 "Saizan", Karakuri Ninja mdl 919 "Kuick"
+244	Wall of the Sphinx 3	40/15/0	Machina Fortress, Karakuri Watchdog mdl 313 "Saizan", Karakuri Ninja mdl 919 "Kuick"
+245	Wolf Warrior Army	40/0/0	Exxod, Master of The Guard, Criosphinx, Hieracosphinx, Guardian Sphinx
+246	Wolf Warrior Army 1	40/0/0	Criosphinx, Guardian Sphinx, Arsenal Summoner, Guardian Statue
+247	Wolf Warrior Army 2	40/0/0	Raiza the Storm Monarch, Guardian Sphinx, Don Zaloog, Gravekeeper's Guard
+248	Wolf Warrior Army 3	40/1/0	Raiza the Storm Monarch, Don Zaloog, Gravekeeper's Guard
+249	Wolf Fang Fist	40/6/0	Phoenix Gearfried, Gigaplant, Chthonian Emperor Dragon, Grasschopper, Evocator Chevalier
+250	Wolf Fang Fist 1	40/15/0	Red Eyes B. Dragon, Summoned Skull
+251	Wolf Fang Fist 2	40/0/0	Valkyrion the Magna Warrior, Gem-Knight Crystal, Alpha The Magnet Warrior
+252	Wolf Fang Fist 3	40/6/0	Blue-Eyes White Dragon, Frostosaurus, Insect Knight
+253	Insanely Cool	40/0/0	Gorz the Emissary of Darkness, Caius the Shadow Monarch, Cyber Dragon, D.D. Warrior Lady
+254	Insanely Cool 1	40/0/0	Tragoedia, Gorz the Emissary of Darkness, Caius the Shadow Monarch, Cyber Dragon, Gene-Warped Warwolf, Armored Bee
+255	Insanely Cool 2	40/0/0	Gorz the Emissary of Darkness, Caius the Shadow Monarch, Cyber Dragon, D.D. Warrior Lady
+256	Insanely Cool 3	40/0/0	Gorz the Emissary of Darkness, Cyber Dragon
+257	Alien Invasion	40/0/0	Alien Overlord, Alien Shocktrooper, Alien Warrior
+258	Alien Invasion 1	40/3/0	Alien Shocktrooper, Alien Warrior, Alien Kid
+259	Alien Invasion 2	40/15/0	Alien Overlord, Alien Shocktrooper, Alien Warrior
+260	Alien Invasion 3	40/3/0	Alien Overlord, Alien Shocktrooper, Alien Warrior
+261	High-Level Pain	40/0/0	Armed Dragon LV10, Armed Dragon LV7, Ultimate Insect LV7, Armed Dragon LV5, Ultimate Insect LV5
+262	High-Level Pain 1	40/0/0	Armed Dragon LV10, Red-Eyes Darkness Metal Dragon, Armed Dragon LV7
+263	High-Level Pain 2	40/0/0	Ultimate Insect LV7, Ultimate Insect LV5, King Tiger Wanghu
+264	High-Level Pain 3	40/0/0	Ultimate Insect LV7, Ultimate Insect LV5, King Tiger Wanghu
+265	Cries of the Monarch	40/0/0	Tragoedia, Caius the Shadow Monarch, Mobius the Frost Monarch
+266	Cries of the Monarch 1	40/0/0	Dark Dust Spirit, Caius the Shadow Monarch, Mobius the Frost Monarch
+267	Cries of the Monarch 2	40/15/0	Thestalos the Firestorm Monarch, Caius the Shadow Monarch, Mobius the Frost Monarch
+268	Cries of the Monarch 3	40/15/0	Thestalos the Firestorm Monarch, Caius the Shadow Monarch, Mobius the Frost Monarch
+269	Protecting Me	40/0/0	Horus the Black Flame Dragon LV8, Jinzo, Horus the Black Flame Dragon LV6
+270	Protecting Me 1	40/0/0	Jinzo, D.D. Warrior Lady, Drillroid
+271	Protecting Me 2	40/6/0	Red-Eyes Darkness Metal Dragon, Tyrant Dragon, White Night Dragon
+272	Protecting Me 3	40/15/0	Red-Eyes Darkness Metal Dragon, Tyrant Dragon, White Night Dragon
+273	Shiny Cool Men	40/15/0	Cyber Dragon, Honest, Shining Angel
+274	Shiny Cool Men 1	40/0/0	Guardian Angel Joan, The Agent of Judgment - Saturn, Airknight Parshath, The Agent of Wisdom - Mercury
+275	Shiny Cool Men 2	40/0/0	Master Hyperion, Honest, The Agent of Miracles - Jupiter
+276	Shiny Cool Men 3	40/6/0	Cyber Dragon, Oracle of the Sun, Honest, Nova Summoner
+277	Light and Dark Phoenix	40/0/0	Sacred Phoenix of Nephthys, Light and Darkness Dragon, Sangan
+278	Light and Dark Phoenix 1	40/0/0	Sacred Phoenix of Nephthys, Vampire Lord
+279	Light and Dark Phoenix 2	40/0/0	Yubel - The Ultimate Nightmare, Yubel - Terror Incarnate, Yubel, Sacred Phoenix of Nephthys
+280	Light and Dark Phoenix 3	40/0/0	Sacred Phoenix of Nephthys, Light and Darkness Dragon
+281	Evolution Saurus	40/6/0	Super-Ancient Dinobeast, Evolsaur Vulcano, Evolsaur Cerato
+282	Evolution Saurus 1	40/0/0	Ultimate Tyranno, Super-Ancient Dinobeast
+283	Evolution Saurus 2	40/0/0	Super-Ancient Dinobeast, Frostosaurus, Sabersaurus
+284	Evolution Saurus 3	40/6/0	Evolsaur Vulcano, Evolsaur Cerato
+285	Special Moments	40/0/0	Gellenduo, Spirit Reaper, Marshmallon, Arcana Force 0 - The Fool
+286	Special Moments 1	40/0/0	Archlord Kristya, Gellenduo, Marshmallon
+287	Special Moments 2	40/0/0	UFOroid, Nova Summoner, Shining Angel
+288	Special Moments 3	40/3/0	Shining Angel, Toon Goblin Attack Force, Sangan, Jowgen the Spiritualist
+289	Reformed Marine Watch	40/15/0	Mother Grizzly, Codarus, Spearfish Soldier
+290	Reformed Marine Watch 1	40/0/0	Ocean Dragon Lord - Neo-Daedalus, Levia-Dragon - Daedalus, Rage of Deep Sea, Warrior of Atlantis
+291	Reformed Marine Watch 2	40/15/0	Abyss Soldier, Mother Grizzly, Airorca
+292	Reformed Marine Watch 3	40/15/0	Armed Sea Hunter, Abyss Soldier, Mother Grizzly, Tribe-Infecting Virus
+293	Alternate Dimension	40/0/0	Amazoness Trainee, D.D. Warrior Lady, D.D. Warrior
+294	Alternate Dimension 1	40/15/0	Masked Knight LV7, Masked Knight LV5, Koa'ki Meiru Bergzak, Warrior Lady of the Wasteland
+295	Alternate Dimension 2	40/0/0	Kuraz the Light Monarch, D.D. Warrior Lady, Armageddon Knight, D.D. Assailant
+296	Alternate Dimension 3	40/0/0	D.D. Warrior Lady, King Tiger Wanghu, Armageddon Knight
+297	Great Destruction Power	40/6/0	Twinheaded Beast, Gene-Warped Warwolf, Enraged Battle Ox, Chiron the Mage
+298	Great Destruction Power 1	40/0/0	Mystic Tomato, Dark Scorpion - Meanae the Thorn
+299	Great Destruction Power 2	40/0/0	Mobius the Frost Monarch, Abyss Soldier, Mother Grizzly, Submarineroid
+300	Great Destruction Power 3	40/0/0	Chaos Emperor Dragon - Envoy of the End, Chaos Sorcerer, D.D. Warrior Lady
+301	Dark God Bird	40/15/0	Tragoedia, Chaos Hunter, Dark Simorgh, Gorz the Emissary of Darkness
+302	Dark God Bird 1	40/0/0	Dark Simorgh, Raiza the Storm Monarch, Mystic Tomato
+303	Dark God Bird 2	40/0/0	Tragoedia, Dark Simorgh, Caius the Shadow Monarch
+304	Dark God Bird 3	40/6/0	Demise, King of Armageddon, Reshef the Dark Being, Dark Simorgh
+305	Wrath of the Amazoness	40/0/0	Amazoness Trainee, Amazoness Chain Master, Amazoness Sage
+306	Wrath of the Amazoness 1	40/0/0	Grinder Golem, Lava Golem, Amazoness Queen, Amazoness Archer
+307	Wrath of the Amazoness 2	40/13/0	Watt King Cobra, Dark Scorpion - Meanae the Thorn
+308	Wrath of the Amazoness 3	40/0/0	Gorz the Emissary of Darkness, Mystic Tomato, Dark Scorpion - Meanae the Thorn
+309	Red Thread of Destiny	40/9/0	Destiny HERO - Plasma, Grinder Golem, Elemental Hero Stratos, Phantom Skyblaster
+310	Red Thread of Destiny 1	40/0/0	Destiny Hero - Dogma, Destiny Hero - Dreadmaster, Destiny Hero - Dasher, Elemental Hero Stratos
+311	Red Thread of Destiny 2	40/9/0	Destiny Hero - Dogma, Destiny HERO - Plasma
+312	Red Thread of Destiny 3	40/0/0	Dark Magician of Chaos, Destiny HERO - Plasma, Jinzo, D.D. Warrior Lady
+313	Don't Feed the Troll	40/0/0	Destiny Hero - Defender, Morphing Jar #2
+314	Don't Feed the Troll 1	40/0/0	Spell Canceller, Gear Golem the Moving Fortress
+315	Don't Feed the Troll 2	40/0/0	Stealth Bird, Morphing Jar, Mask of Darkness
+316	Don't Feed the Troll 3	40/0/0	Giant Rat, Sangan, Deep Diver, Needle Worm, Morphing Jar
+317	Syrus' Vehicles	40/0/0	Expressroid, Submarineroid
+318	Syrus' Vehicles 1	40/12/0	Expressroid, Submarineroid
+319	Syrus' Vehicles 2	40/9/0	Expressroid, Submarineroid
+320	Syrus' Vehicles 3	40/15/0	Destiny Hero - Dogma, Destiny HERO - Plasma
+321	Hyper GoGo!! Tenjin	40/0/0	Blowback Dragon, Stone Statue of the Aztecs, Sasuke Samurai #4
+322	Hyper GoGo!! Tenjin 1	40/0/0	Blowback Dragon, Sasuke Samurai #4, Jirai Gumo
+323	Hyper GoGo!! Tenjin 2	40/15/0	Reshef the Dark Being, Sasuke Samurai #4, Goe Goe the Gallant Ninja
+324	Hyper GoGo!! Tenjin 3	40/0/0	Hidden Armory, Nightmare's Steelcage, Ectoplasmer
+325	Prince of the Sea	40/15/0	Superancient Deepsea King Coelacanth, Abyssal Kingshark, Unshaven Angler, Metabo-Shark
+326	Prince of the Sea 1	40/0/0	Superancient Deepsea King Coelacanth, Orca Mega-Fortress of Darkness, Rage of Deep Sea, Warrior of Atlantis
+327	Prince of the Sea 2	40/15/0	Golden Flying Fish, Oyster Meister
+328	Prince of the Sea 3	40/0/0	Abyss Soldier, Mother Grizzly
+329	Ritual Mistress	40/3/0	Evigishki Soul Ogre, Evigishki Gustkraken, Evigishki Tetrogre, Evigishki Mind Augus
+330	Ritual Mistress 1	40/0/0	Lava Golem, Djinn Cursenchanter of Rituals, Djinn Presider of Rituals, Armageddon Knight, Senju of the Thousand Hands
+331	Ritual Mistress 2	40/3/0	Blue-Eyes White Dragon, Rabidragon, Demise, King of Armageddon
+332	Ritual Mistress 3	40/0/0	Black Luster Soldier - Envoy of the Beginning, Doom Dozer, Demise, King of Armageddon
+333	Endless Dream	40/0/0	The Supremacy Sun, Jurrac Titano, Galaxy-Eyes Photon Dragon, The Creator, Blizzard Princess, White Night Dragon
+334	Endless Dream 1	40/0/0	Andro Sphinx, Theinen the Great Sphinx, Sphinx Teleia
+335	Endless Dream 2	40/0/0	Horus the Black Flame Dragon LV8, The End of Anubis, Alector, Sovereign of Birds, Jinzo
+336	Endless Dream 3	40/3/0	Dark Magician of Chaos, The Creator, Beast King Barbaros, Sacred Phoenix of Nephthys
+337	Hero of My Dreams	40/15/0	Elemental Hero Stratos, Elemental Hero Ocean, Elemental Hero Heat
+338	Hero of My Dreams 1	40/15/0	Elemental Hero Bladedge, Elemental Hero Necroshade, Elemental HERO Clayman, Elemental HERO Sparkman
+339	Hero of My Dreams 2	40/15/0	Elemental Hero Neos, Elemental HERO Neos Alius
+340	Hero of My Dreams 3	40/12/0	D.D. Warrior Lady, Elemental HERO Neos Alius, Elemental Hero Stratos
+341	Perfect Temperament	40/15/0	Mist Valley Soldier, Genex Ally Birdman, Psychic Commander
+342	Perfect Temperament 1	40/0/0	Mist Valley Soldier, Ally of Justice Cyclone Creator
+343	Perfect Temperament 2	40/15/0	Tragoedia, Cyber Dragon, Phantom Skyblaster
+344	Perfect Temperament 3	40/15/0	Tragoedia, Destiny Hero - Malicious, Phantom Skyblaster
+345	Seppuku	40/3/0	Great Shogun Shien, Grandmaster of the Six Samurai, Legendary Six Samurai - Enishi
+346	Seppuku 1	40/0/0	Great Shogun Shien, Enishi, Shien's Chancellor, Grandmaster of the Six Samurai, The Six Samurai - Irou
+347	Seppuku 2	40/3/0	Grandmaster of the Six Samurai, Shien's Daredevil, Shien's Advisor, Legendary Six Samurai - Enishi, Legendary Six Samurai - Kizan
+348	Seppuku 3	40/15/1	Grandmaster of the Six Samurai, Legendary Six Samurai - Kizan, Legendary Six Samurai - Kageki
+349	Magical Love Hero	40/9/0	Royal Magical Library, Gravekeeper's Spy, Gravekeeper's Guard
+350	Magical Love Hero 1	40/9/0	Dark Red Enchanter, Magical Marionette, Royal Magical Library
+351	Magical Love Hero 2	40/0/0	Endymion, the Master Magician, Royal Magical Library, Alchemist of Black Spells)
+352	Magical Love Hero 3	40/6/0	Summoner Monk, Toon Gemini Elf, Magical Exemplar
+353	Burn Victim	40/0/0	Des Koala, Marshmallon, Morphing Jar, Arcana Force 0 - The Fool
+354	Burn Victim 1	40/0/0	Rapid-Fire Magician, Spirit Reaper, Marshmallon
+355	Burn Victim 2	40/0/0	Lava Golem, Blast Sphere, Lady Assailant of Flames, Princess of Tsurugi
+356	Burn Victim 3	40/0/0	Lava Golem, Rapid-Fire Magician, Fiber Jar, Fire Trooper
+357	Skilless Deck	40/0/0	Beast King Barbaros, Fusilier Dragon, the Dual-Mode Beast
+358	Skilless Deck 1	40/3/0	Tragoedia, Dark Dust Spirit, Fenghuang
+359	Skilless Deck 2	40/0/0	Tragoedia, Archlord Kristya, Majestic Mech - Goryu, Malevolent Mech - Goku En
+360	Skilless Deck 3	40/0/0	Beast King Barbaros, Cyber Dragon, D.D. Survivor
+361	Graveyard of the Dark World	40/0/0	Sillva, Warlord of Dark World, Goldd, Wu-Lord of Dark World, Brron, Mad King of Dark World, Gravekeeper's Assailant
+362	Graveyard of the Dark World 1	40/0/0	Grapha, Dragon Lord of Dark World, Reign-Beaux, Overlord of Dark World, Sillva, Warlord of Dark World, Goldd, Wu-Lord of Dark World
+363	Graveyard of the Dark World 2	40/0/0	Grapha, Dragon Lord of Dark World, Chaos Sorcerer, Sillva, Warlord of Dark World
+364	Graveyard of the Dark World 3	40/15/0	Grapha, Dragon Lord of Dark World, Sillva, Warlord of Dark World, Goldd, Wu-Lord of Dark World
+365	Zombified	40/15/0	Il Blud, Ryu Kokki, Goblin Zombie, Zombie Master
+366	Zombified 1	40/6/0	Red-Eyes Zombie Dragon, Malevolent Mech - Goku En, Immortal Ruler
+367	Zombified 2	40/6/0	Chaos Sorcerer, Malevolent Mech - Goku En, Cyber Dragon
+368	Zombified 3	40/15/0	Chaos Sorcerer, Goblin Zombie, Zombie Master
+369	Impenetrable Wall	40/3/0	Dark Magician, Dark Magician Girl, Crusader of Endymion
+370	Impenetrable Wall 1	40/0/0	Dark Magician, Dark Magician Girl, Skilled Dark Magician
+371	Impenetrable Wall 2	40/15/0	Dark Magician, Elemental Hero Stratos, Elemental Hero Prisma
+372	Impenetrable Wall 3	40/15/0	Tragoedia, Summoner Monk, Dark Archtype
+373	Scholarship of Fire	40/15/0	Laval Judgment Lord, Laval Lancelord, Laval Burner, Laval Warrior
+374	Scholarship of Fire 1	40/9/0	Jurrac Titano, Jurrac Spinos, Jurrac Tyrannus, Jurrac Herra, Jurrac Guaiba
+375	Scholarship of Fire 2	40/15/0	Laval Lancelord, Laval Burner, Flamvell Grunika, Flamvell Firedog
+376	Scholarship of Fire 3	40/15/0	Colossal Fighter/Assault Mode, Neo Flamvell Sabre, Assault Beast
+377	Tri-Color Electronics	40/0/0	Cyber Dragon, Yellow Gadget, D.D. Warrior Lady
+378	Tri-Color Electronics 1	40/15/0	Yellow Gadget, Giant Rat
+379	Tri-Color Electronics 2	40/15/0	Tragoedia, Ancient Gear Gadjiltron Dragon, Ancient Gear Gadjiltron Chimera, Cyber Dragon
+380	Tri-Color Electronics 3	40/0/0	Yellow Gadget, Green Gadget
+381	Virtuous Virgin	40/0/0	Judgment Dragon, Celestia, Lightsworn Angel, Honest, Herald of Creation
+382	Virtuous Virgin 1	40/0/0	Judgment Dragon, Gragonith, Lightsworn Dragon, Celestia, Lightsworn Angel, Honest, Garoth, Lightsworn Warrior
+383	Virtuous Virgin 2	40/0/0	Gragonith, Lightsworn Dragon, Celestia, Lightsworn Angel, Honest, Thunder King Rai-Oh
+384	Virtuous Virgin 3	40/15/0	Judgment Dragon, Celestia, Lightsworn Angel, Honest, Garoth, Lightsworn Warrior
+385	Extraterrestrial 	40/3/0	Worm Victory, Worm Erokin, Worm Warlord, Worm Illidan, Honest, Worm Cartaros
+386	Extraterrestrial 1	40/0/0	Vennominaga the Deity of Poisonous Snakes, Vennominon the King of Poisonous Snakes, Venom Boa
+387	Extraterrestrial 2	40/0/0	Worm King, Worm Queen
+388	Extraterrestrial 3 	40/0/0	Worm King, Worm Queen, Honest
+389	Sparkling Friends	40/15/0	Gem-Knight Crystal, Gem-Knight Garnet, Gem-Knight Sapphire, Gem-Knight Tourmaline
+390	Sparkling Friends 1	40/0/0	Rainbow Dragon, Crystal Beast Amber Mammoth, Crystal Beast Cobalt Eagle
+391	Sparkling Friends 2	40/3/0	Rainbow Dragon, Elemental Hero Neos, Elemental Hero Stratos, Crystal Beast Amber Mammoth
+392	Sparkling Friends 3	40/15/0	Gem-Knight Garnet, Gem-Knight Sapphire, Gem-Knight Tourmaline
+393	Original Xyz Summon	40/12/0	X-Head Cannon, V-Tiger Jet
+394	Original Xyz Summon 1	40/0/0	Koitsu, Aitsu
+395	Original Xyz Summon 2	40/3/0	Kiryu, Dark Blade, Warrior Lady of the Wasteland
+396	Original Xyz Summon 3	40/3/0	Caius the Shadow Monarch, Mobius the Frost Monarch, Raiza the Storm Monarch
+397	Invaders of Darkness	40/3/0	Steelswarm Hercules, Steelswarm Longhorn, Steelswarm Caucastag, Steelswarm Girastag, Steelswarm Moth
+398	Invaders of Darkness 1	48/0/0	Caius the Shadow Monarch, Helios - The Primordial Sun, Bazoo the Soul-Eater
+399	Invaders of Darkness 2	40/3/0	Steelswarm Longhorn, Steelswarm Caucastag, Steelswarm Girastag, Steelswarm Moth
+400	Invaders of Darkness 3	40/6/0	Ryu Kokki, Goblin Zombie, Shutendoji
+401	Celebrity Boost	40/2/0	Tragoedia, Hino-Kagu-Tsuchi, Gorz the Emissary of Darkness, Kuraz the Light Monarch, Cyber Dragon
+402	Celebrity Boost 1	40/5/0	Colossal Fighter/Assault Mode, Kuraz the Light Monarch, Destiny Hero - Dasher
+403	Celebrity Boost 2	40/0/0	Chaos Sorcerer, Caius the Shadow Monarch, Destiny Hero - Dasher, Mobius the Frost Monarch, Raiza the Storm Monarch
+404	Celebrity Boost 3	40/15/0	Summoner Monk, Sacred Crane
+405	Bawnji's Ray of Light	40/0/0	Gradius, Honest, Jade Knight, Delta Tri
+406	Bawnji's Ray of Light 1	40/0/0	B.E.S. Covered Core, B.E.S. Tetran
+407	Bawnji's Ray of Light 2	40/0/0	Satellite Cannon, Jade Knight, Helping Robo for Combat
+408	Bawnji's Ray of Light 3	40/0/0	D.D. Warrior Lady, Elemental HERO Neos Alius
+409	Saber Sonic Boom	40/15/0	Commander Gottoms, Swordmaster, XX-Saber Faultroll, XX-Saber Gardestrike, X-Saber Anu Piranha, X-Saber Uruz, X-Saber Galahad
+410	Saber Sonic Boom 1	40/9/0	Saber Beetle, Commander Gottoms, Swordmaster, X-Saber Anu Piranha, Sabersaurus, X-Saber Uruz
+411	Saber Sonic Boom 2	40/15/0	XX-Saber Faultroll, Super-Nimble Mega Hamster, XX-Saber Garsem, XX-Saber Boggart Knight
+412	Saber Sonic Boom 3	40/15/0	XX-Saber Faultroll, Summoner Monk, Super-Nimble Mega Hamster
+413	Rocky Mountain	40/0/0	Gaia Plate the Earth Giant, Granmarg the Rock Monarch, Guardian Sphinx, Gigantes
+414	Rocky Mountain 1	40/0/0	Megarock Dragon, Stone Statue of the Aztecs, Koa'ki Meiru Wall
+415	Rocky Mountain 2	40/0/0	Giant Rat, Koa'ki Meiru Wall
+416	Rocky Mountain 3	40/0/0	Stone Statue of the Aztecs, Stronghold Guardian
+417	Holy Force	40/0/0	Archlord Kristya, Majestic Mech - Goryu, Athena, Arcana Force XIV - Temperance
+418	Holy Force 1	40/0/0	Cloudian - Eye of the Typhoon, Cloudian - Nimbusman, Cloudian - Acid Cloud
+419	Holy Force 2	40/0/0	Arcana Force EX - The Dark Ruler, Arcana Force Ex - the Light Ruler, Arcana Force XXI - The World
+420	Holy Force 3	40/0/0	Arcana Force XXI - The World, Dark Magician of Chaos, Grinder Golem
+421	Cyclone of Mist Valley	40/15/0	Mist Valley Apex Avian, Mist Valley Executor, Mist Condor, Mist Valley Soldier
+422	Cyclone of Mist Valley 1	40/7/0	Flying Kamakiri #1, Breaker the Magical Warrior, Mist Valley Soldier
+423	Cyclone of Mist Valley 2	40/15/0	Windaar, Sage of Gusto, Reeze,Whirlwind of Gusto, Gusto Thunbolt, Musto, Priest of Gusto, Caam, Serenity of Gusto
+424	Cyclone of Mist Valley 3	40/7/0	Caam, Serenity of Gusto, Destructotron, Winda, Priestess of Gusto
+425	Dragun Born	40/8/0	Dragunity Arma Leyvaten, Felgrand Dragon, Light and Darkness Dragon, Dragunity Dux
+426	Dragun Born 1	40/15/0	Dragunity Arma Mystletainn, Dragunity Primus Pilus, Speed Bird
+427	Dragun Born 2	40/9/0	Red-Eyes Darkness Metal Dragon, Galaxy-Eyes Photon Dragon, Tyrant Dragon, Dragunity Arma Leyvaten, White Night Dragon
+428	Dragun Born 3	40/3/0	Red-Eyes Darkness Metal Dragon, Galaxy-Eyes Photon Dragon
+429	Cats on Broadway	40/15/0	Super-Nimble Mega Hamster, Chain Dog
+430	Cats on Broadway 1	40/15/0	Super-Nimble Mega Hamster, X-Saber Airbellum
+431	Cats on Broadway 2	40/15/0	Yellow Baboon, Archer of the Forest, Gladiator Beast Dimacari, Super-Nimble Mega Hamster
+432	Cats on Broadway 3	40/15/0	Cyber Dragon, Giant Rat, Rescue Cat
+433	Hysterical Breakthrough	40/15/0	Volcanic Hammerer, Royal Firestorm Guards, Volcanic Slicer
+434	Hysterical Breakthrough 1	40/15/0	Lava Golem, Volcanic Queen, Royal Firestorm Guards
+435	Hysterical Breakthrough 2	40/15/0	Raiza the Storm Monarch, Elemental Hero Stratos, Elemental Hero Ocean, Elemental Hero Woodsman
+436	Hysterical Breakthrough 3	40/0/0	Grinder Golem, Necroface
+437	Together with Mom and Dad	40/0/0	Mezuki, Card Trooper, The Lady in Wight
+438	Together with Mom and Dad 1	40/15/0	Goblin Zombie, Shutendoji, Blue-Blooded Oni, Zombie Master
+439	Together with Mom and Dad 2	42/2/0	Mezuki, Lyla, Lightsworn Sorceress, Ehren, Lightsworn Monk
+440	Together with Mom and Dad 3	40/15/0	Tragoedia, Mystic Tomato, Goblindbergh
+441	Freezer is Cooler	40/0/0	Unifrog, Star Boy, Cryomancer of the Ice Barrier
+442	Freezer is Cooler 1	40/0/0	Mother Grizzly, Ronintoadin, Flip Flop Frog
+443	Freezer is Cooler 2	40/8/0	General Gantala of the Ice Barrier, Dai-sojo of the Ice Barrier, Strategist of the Ice Barrier, Pilgrim of the Ice Barrier
+444	Freezer is Cooler 3	40/0/0	Beelze Frog, Ronintoadin, Flip Flop Frog
+445	Fabled Creatures of Legend	40/14/0	The Tricky, Gravekeeper's Commandant, Gravekeeper's Spy
+446	Fabled Creatures of Legend 1	40/7/0	Honest, Shining Angel, Fabled Gallabas, Fabled Grimro
+447	Fabled Creatures of Legend 2	40/15/0	Cyber Dragon, The Tricky, Honest, Fabled Gallabas, Fabled Grimro
+448	Fabled Creatures of Legend 3	40/15/0	Honest, Fabled Grimro, Jain, Lightsworn Paladin
+449	Completely Natural	40/6/0	Naturia Hydrangea, Naturia Bamboo Shoot, Naturia Strawberry, Naturia Pumpkin
+450	Completely Natural 1	40/9/0	Naturia Stag Beetle, Naturia Cliff, Naturia Dragonfly
+451	Completely Natural 2	40/9/0	Naturia Bamboo Shoot, Naturia Cliff
+452	Completely Natural 3	40/9/0	Giant Rat, Naturia Cliff
+453	Monster Factory	40/3/0	Wind-Up Warrior, Wind-Up Juggler, Wind-Up Soldier
+454	Monster Factory 1	40/6/0	Ancient Gear Gadjiltron Dragon, Ancient Gear Golem, Ancient Gear Gadjiltron Chimera
+455	Monster Factory 2	40/15/0	Summoner Monk, Wind-Up Warrior, Wind-Up Juggler, Wind-Up Soldier
+456	Monster Factory 3	40/3/0	Ancient Gear Gadjiltron Dragon, Ancient Gear Golem, Ancient Gear Soldier
+457	Hell Kaiser Junior	40/2/0	Malefic Truth Dragon, Rainbow Dark Dragon, Darklord Zerato, Mystic Tomato, Cyberdark Edge
+458	Hell Kaiser Junior 1	40/15/0	Genex Army, Genex Ally Crusher, Genex Ally Duradark, Genex Searcher
+459	Hell Kaiser Junior 2	40/15/0	Felgrand Dragon, Mystic Tomato, Cyberdark Edge, Cyberdark Keel
+460	Hell Kaiser Junior 3	40/9/0	Malefic Cyber End Dragon, Cyberdark Edge, Cyberdark Keel
+461	Uria in Wonderland 	40/15/0	Uria, Lord of Searing Flames, Anteatereatingant, Gravekeeper's Spy
+462	Uria in Wonderland 1	40/3/0	Raviel, Lord of Phantasms, Hamon, Lord of Striking Thunder, Uria, Lord of Searing Flames
+463	Uria in Wonderland 2 	40/15/0	Uria, Lord of Searing Flames, Caius the Shadow Monarch, Mobius the Frost Monarch
+464	Uria in Wonderland 3 	40/0/0	Uria, Lord of Searing Flames, Judgment Dragon, Honest
+465	Diablo SA	40/12/0	Ally of Justice Cosmic Gateway, Ally of Justice Omni-Weapon, Ally of Justice Thousand Arms, Ally of Justice Quarantine, Ally of Justice Nullfier
+466	Diablo SA 1	40/12/0	Ally of Justice Cosmic Gateway, Ally of Justice Thunder Armor, Ally of Justice Omni-Weapon
+467	Diablo SA 2	40/12/0	Ally of Justice Cosmic Gateway, Ally of Justice Thunder Armor, Ally of Justice Omni-Weapon
+468	Diablo SA 3	40/12/0	Ally of Justice Cosmic Gateway, Ally of Justice Thunder Armor, Ally of Justice Omni-Weapon
+469	Diablo YA	40/12/0	Ally of Justice Thousand Arms, Ally of Justice Quarantine
+470	Diablo YA 1	40/12/0	Ally of Justice Thousand Arms, Ally of Justice Quarantine
+471	Diablo YA 2	40/12/0	Ally of Justice Thousand Arms, Ally of Justice Quarantine
+472	Diablo YA 3	40/12/0	Ally of Justice Thousand Arms, Ally of Justice Quarantine
+473	Super Size Me	40/0/0	Voltanis the Adjudicator, Sky Scourge Enrise, Van'Dalgyon the Dark Dragon Lord, Mobius the Frost Monarch
+474	Super Size Me 1	40/0/0	Voltanis the Adjudicator, Sky Scourge Enrise, Van'Dalgyon the Dark Dragon Lord, Mobius the Frost Monarch
+475	Super Size Me 2	43/8/0	Rainbow Dark Dragon, The Dark Creator, Dark Nephthys, Darklord Zerato, Montage Dragon
+476	Super Size Me 3	43/8/0	Rainbow Dark Dragon, The Dark Creator, Dark Nephthys, Darklord Zerato, Montage Dragon
+477	Dangeki	40/12/0	Gorz the Emissary of Darkness, Cyber Dragon, Sphere of Chaos, Chaos-End Master
+478	Dangeki 1	40/12/0	Gorz the Emissary of Darkness, Cyber Dragon, Sphere of Chaos, Chaos-End Master
+479	Dangeki 2	40/15/0	Guardian Eatos, D.D. Warrior Lady, Evocator Chevalier
+480	Dangeki 3	40/15/0	Guardian Eatos, D.D. Warrior Lady, Evocator Chevalier
+481	Come at Me Bro!	42/15/0	Red-Eyes Darkness Metal Dragon, Strong Wind Dragon, Prime Material Dragon, Vice Dragon
+482	Come at Me Bro! 1	42/15/0	Red-Eyes Darkness Metal Dragon, Strong Wind Dragon, Prime Material Dragon, Vice Dragon
+483	Come at Me Bro! 2	40/9/0	Stardust Dragon/Assault Mode, Red Demon's Dragon/Assault Mode, Destiny Hero - Malicious, Armageddon Knight
+484	Come at Me Bro! 3	40/9/0	Stardust Dragon/Assault Mode, Red Demon's Dragon/Assault Mode, Destiny Hero - Malicious, Armageddon Knight
+485	Gonna Bring it to 'Em	40/3/0	Morphtronic Videon, Morphtronic Radion, Morphtronic Boomboxen
+486	Gonna Bring it to 'Em 1	40/3/0	Morphtronic Videon, Morphtronic Radion, Morphtronic Boomboxen
+487	Gonna Bring it to 'Em 2	40/15/0	Blackwing - Sirocco the Dawn, Blackwing - Bora the Spear
+488	Gonna Bring it to 'Em 3	40/15/0	Blackwing - Sirocco the Dawn, Blackwing - Bora the Spear
+489	Burn the Monster	40/0/0	Nurse Reficule the Fallen One, Sangan, Stealth Bird
+490	Burn the Monster 1	40/0/0	Nurse Reficule the Fallen One, Sangan, Stealth Bird
+491	Burn the Monster 2	40/0/0	Judgment Dragon, Gorz the Emissary of Darkness, Celestia, Lightsworn Angel, Honest
+492	Burn the Monster 3	40/0/0	Judgment Dragon, Gorz the Emissary of Darkness, Celestia, Lightsworn Angel, Honest
+493	Worst Smile Ever	40/15/0	Gorz the Emissary of Darkness, Fabled Soulkius, The Tricky
+494	Worst Smile Ever 1	40/15/0	Gorz the Emissary of Darkness, Fabled Soulkius, The Tricky
+495	Worst Smile Ever 2	40/15/0	Gorz the Emissary of Darkness, Fabled Soulkius, The Tricky
+496	Worst Smile Ever 3	40/15/0	Gorz the Emissary of Darkness, Fabled Soulkius, The Tricky

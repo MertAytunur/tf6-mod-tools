@@ -1,0 +1,48 @@
+# RCP408 - Bawnji's Ray of Light 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+7574 Honest
+7574 Honest
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7205 Flint Lock
+7205 Flint Lock
+7205 Flint Lock
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7493 Hidden Armory
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4936 Luminous Spark
+4936 Luminous Spark
+4354 Swords of Revealing Light
+6210 Flint
+6210 Flint
+6210 Flint
+5213 Mage Power
+5213 Mage Power
+5675 My Body as a Shield
+4861 Solemn Judgment
+4957 Light of Intervention
+4957 Light of Intervention
+4956 Ceasefire
+4956 Ceasefire
+8675 Fiendish Chain
+8675 Fiendish Chain
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

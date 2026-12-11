@@ -1,0 +1,63 @@
+# RCP181 - Widow Spider
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8460 Earthbound Immortal Uru
+6602 Doom Dozer
+6602 Doom Dozer
+8454 Mother Spider
+8454 Mother Spider
+8742 Armored Bee
+8742 Armored Bee
+8451 Ground Spider
+8451 Ground Spider
+8030 Cross-Sword Beetle
+8030 Cross-Sword Beetle
+8593 Koa'ki Meiru Beetle
+8593 Koa'ki Meiru Beetle
+8453 Spyder Spider
+8453 Spyder Spider
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+8790 Infernity Beetle
+8790 Infernity Beetle
+8452 Relinquished Spider
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8480 Spider Web
+8480 Spider Web
+8480 Spider Web
+5537 Terraforming
+5537 Terraforming
+5114 Torrential Tribute
+6746 No Entry!!
+6746 No Entry!!
+6746 No Entry!!
+8503 Spider Egg
+8503 Spider Egg
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+9202 Scrap Archfiend
+8603 Underground Arachnid
+8603 Underground Arachnid
+8603 Underground Arachnid
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

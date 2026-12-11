@@ -1,0 +1,48 @@
+# RCP415 - Rocky Mountain 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+9284 Koa'ki Meiru Wall
+9284 Koa'ki Meiru Wall
+9284 Koa'ki Meiru Wall
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+8804 Koa'ki Meiru Sandman
+8804 Koa'ki Meiru Sandman
+8804 Koa'ki Meiru Sandman
+6254 Golem Sentry
+6254 Golem Sentry
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+4969 Morphing Jar #2
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6770 Neo-Spacian Grand Mole
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+8993 Pot of Duality
+8993 Pot of Duality
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5399 Royal Oppression
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+7934 Gozen Match
+7934 Gozen Match
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

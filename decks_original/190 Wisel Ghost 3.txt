@@ -1,0 +1,63 @@
+# RCP190 - Wisel Ghost 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8711 Genex Ally Crusher
+8711 Genex Ally Crusher
+8550 Genex Ally Powercell
+8550 Genex Ally Powercell
+9483 Machine Imperial Soldier Wisel Ein
+9483 Machine Imperial Soldier Wisel Ein
+9483 Machine Imperial Soldier Wisel Ein
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+3660 Machine Emperor Wisel ∞
+9264 Machine Emperor Wisel ∞
+9264 Machine Emperor Wisel ∞
+3657 Wise Core
+3657 Wise Core
+3657 Wise Core
+3662 Wisel Attack
+3663 Wisel Guard
+3664 Wisel Carrier
+3661 Wisel Top
+3477 Chaos Blast
+3477 Chaos Blast
+3477 Chaos Blast
+9267 Machine Imperial Castle
+9267 Machine Imperial Castle
+9267 Machine Imperial Castle
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+5129 Limiter Removal
+5114 Torrential Tribute
+3701 Convert Ghost
+3701 Convert Ghost
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8261 Locomotion R-Genex
+7836 Ally of Justice Light Gazer
+8763 Genex Ally Axel
+8974 Scrap Dragon
+8729 Genex Ally Triforce
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

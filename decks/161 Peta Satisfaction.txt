@@ -1,0 +1,63 @@
+# RCP161 - Peta Satisfaction
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7370 Imprisoned Queen Archfiend
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7110 Archfiend General
+7110 Archfiend General
+7110 Archfiend General
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+6400 Summoner Monk
+8077 Rose, Warrior of Revenge
+8077 Rose, Warrior of Revenge
+8077 Rose, Warrior of Revenge
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+4054 Sangan
+5775 Desrook Archfiend
+5775 Desrook Archfiend
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5328 Reinforcement of the Army
+4310 Axe of Despair
+4310 Axe of Despair
+4910 Giant Trunade
+5791 Pandemonium
+5791 Pandemonium
+4354 Swords of Revealing Light
+5786 Falling Down
+5786 Falling Down
+5786 Falling Down
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7900 Psychic Lifetrancer
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

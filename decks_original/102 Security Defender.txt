@@ -1,0 +1,48 @@
+# RCP102 - Security Defender
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6380 Green Baboon, Defender of the Forest
+6380 Green Baboon, Defender of the Forest
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+9438 Scrap Orthros
+9438 Scrap Orthros
+8950 Scrap Chimera
+8950 Scrap Chimera
+8950 Scrap Chimera
+9503 Scrap Kong
+9503 Scrap Kong
+9503 Scrap Kong
+8952 Scrap Beast
+8952 Scrap Beast
+8952 Scrap Beast
+8938 Playful Possum
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+5236 Foolish Burial
+5236 Foolish Burial
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8978 Scrapyard
+8978 Scrapyard
+4812 Graceful Charity
+4812 Graceful Charity
+4812 Graceful Charity
+4910 Giant Trunade
+4342 Dark Hole
+9008 Solemn Warning
+9008 Solemn Warning
+3494 Beast Burial Ritual
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

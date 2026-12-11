@@ -1,0 +1,48 @@
+# RCP407 - Bawnji's Ray of Light 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4780 Satellite Cannon
+4780 Satellite Cannon
+7843 Jade Knight
+7843 Jade Knight
+7843 Jade Knight
+5596 Helping Robo for Combat
+5596 Helping Robo for Combat
+6684 Victory Viper XX03
+6684 Victory Viper XX03
+7205 Flint Lock
+7205 Flint Lock
+7205 Flint Lock
+7438 Blue Thunder T-45
+7438 Blue Thunder T-45
+5599 Roulette Barrel
+5599 Roulette Barrel
+8027 Scanner
+8027 Scanner
+7493 Hidden Armory
+7493 Hidden Armory
+8344 Solidarity
+8344 Solidarity
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4936 Luminous Spark
+4936 Luminous Spark
+5212 United We Stand
+5537 Terraforming
+4910 Giant Trunade
+6210 Flint
+6210 Flint
+6210 Flint
+7218 Flint Missile
+7218 Flint Missile
+7218 Flint Missile
+8668 Machine Assembly Line
+8696 Machina Armored Unit
+5129 Limiter Removal
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

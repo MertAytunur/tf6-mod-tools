@@ -1,0 +1,63 @@
+# RCP371 - Impenetrable Wall 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4041 Dark Magician
+4041 Dark Magician
+4041 Dark Magician
+6784 Elemental Hero Stratos
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+9621 Goblindbergh
+9621 Goblindbergh
+9621 Goblindbergh
+6400 Summoner Monk
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+9138 White Elephant's Gift
+5166 Thousand Knives
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4342 Dark Hole
+6057 Dark Magic Attack
+6057 Dark Magic Attack
+6057 Dark Magic Attack
+6432 Miracle Fusion
+5980 Monster Gate
+9765 Monster Slot
+5217 Lightning Vortex
+5217 Lightning Vortex
+5217 Lightning Vortex
+7013 Birthright
+7013 Birthright
+7013 Birthright
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9838 Elemental HERO Escuridao
+9838 Elemental HERO Escuridao
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+5628 Dark Paladin
+5628 Dark Paladin
+8122 Elemental HERO Gaia
+5698 Dark Flare Knight
+5698 Dark Flare Knight
+9604 Evigishki Merrowgeist
+9612 Steelswarm Roach
+9839 Kachi Kochi Dragon
+9601 Gem-Knight Pearl
+9575 Number 39: Utopia
+9603 Vylon Disigma
+
+[side]  # 0 cards

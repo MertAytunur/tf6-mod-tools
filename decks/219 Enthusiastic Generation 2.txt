@@ -1,0 +1,54 @@
+# RCP219 - Enthusiastic Generation 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7480 Gladiator Beast Octavius
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
+7285 Gladiator Beast Bestiari
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+9436 Gladiator Beast Lanista
+9436 Gladiator Beast Lanista
+9436 Gladiator Beast Lanista
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+7482 Test Tiger
+6980 D.D. Crow
+5505 Enemy Controller
+5505 Enemy Controller
+9352 Forbidden Lance
+8213 Forbidden Chalice
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+4909 Mystical Space Typhoon
+5355 Shrink
+8378 Swallow's Nest
+8378 Swallow's Nest
+5432 Book of Moon
+4342 Dark Hole
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+5114 Torrential Tribute
+6709 Icarus Attack
+6709 Icarus Attack
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+
+[side]  # 0 cards

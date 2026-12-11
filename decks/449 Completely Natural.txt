@@ -1,0 +1,54 @@
+# RCP449 - Completely Natural
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8401 Naturia Hydrangea
+8960 Naturia Bamboo Shoot
+8960 Naturia Bamboo Shoot
+8569 Naturia Strawberry
+8569 Naturia Strawberry
+9108 Naturia Pumpkin
+9108 Naturia Pumpkin
+8723 Naturia White Oak
+8102 Naturia Rosewhip
+9440 Naturia Eggplant
+9440 Naturia Eggplant
+8103 Naturia Cosmobeet
+8243 Naturia Sunflower
+8245 Naturia Tulip
+9204 Naturia Pineapple
+9204 Naturia Pineapple
+8959 Naturia Beans
+8959 Naturia Beans
+9107 Naturia Cherries
+9107 Naturia Cherries
+7947 Naturia Vein
+9130 Leodrake's Mane
+9130 Leodrake's Mane
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+4910 Giant Trunade
+9129 Barkion's Bark
+9129 Barkion's Bark
+4354 Swords of Revealing Light
+8983 Landoise's Luminous Moss
+8983 Landoise's Luminous Moss
+9152 Exterio's Fang
+9152 Exterio's Fang
+
+[extra]  # 6 cards
+8578 Naturia Landoise
+8578 Naturia Landoise
+8260 Naturia Barkion
+8260 Naturia Barkion
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

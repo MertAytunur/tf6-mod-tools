@@ -1,0 +1,49 @@
+# RCP248 - Wolf Warrior Army 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5426 Don Zaloog
+5426 Don Zaloog
+5426 Don Zaloog
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+6254 Golem Sentry
+6254 Golem Sentry
+4054 Sangan
+5526 Spirit Reaper
+5526 Spirit Reaper
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6042 Night Assailant
+6042 Night Assailant
+6042 Night Assailant
+6770 Neo-Spacian Grand Mole
+7849 Plaguespreader Zombie
+4608 Penguin Soldier
+4481 Sinister Serpent
+4901 Delinquent Duo
+4901 Delinquent Duo
+4842 Monster Reborn
+6908 Degenerate Circuit
+6908 Degenerate Circuit
+6908 Degenerate Circuit
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+6712 Forced Back
+6712 Forced Back
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5446 Trap Dustshoot
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+
+[extra]  # 1 cards
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

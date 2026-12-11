@@ -1,0 +1,48 @@
+# RCP305 - Wrath of the Amazoness
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8962 Amazoness Trainee
+8962 Amazoness Trainee
+5291 Amazoness Chain Master
+5291 Amazoness Chain Master
+8961 Amazoness Sage
+8961 Amazoness Sage
+5645 Amazoness Paladin
+5645 Amazoness Paladin
+5647 Amazoness Tiger
+5647 Amazoness Tiger
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5646 Amazoness Blowpiper
+9203 Amazoness Scouts
+9203 Amazoness Scouts
+8984 Amazoness Village
+8984 Amazoness Village
+5296 Amazoness Spellcaster
+8985 Amazoness Fighting Spirit
+9209 Amazoness Heirloom
+9209 Amazoness Heirloom
+7399 Burden of the Mighty
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5168 Mystic Box
+5168 Mystic Box
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+9210 Amazoness Shamanism
+9210 Amazoness Shamanism
+9003 Amazoness Willpower
+9003 Amazoness Willpower
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

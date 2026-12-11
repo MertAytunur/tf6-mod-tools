@@ -1,0 +1,57 @@
+# RCP233 - Hip-Hop Turtle
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6920 Goka, the Pyre of Malice
+8894 Gem-Knight Sapphire
+8894 Gem-Knight Sapphire
+5146 Island Turtle
+9506 Jar Turtle
+9506 Jar Turtle
+9506 Jar Turtle
+5934 Gora Turtle of Illusion
+9441 Gem-Turtle
+9441 Gem-Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+5427 Des Lacooda
+5427 Des Lacooda
+7075 Crystal Beast Emerald Tortoise
+6118 Masked Dragon
+6118 Masked Dragon
+4108 Mask of Darkness
+4108 Mask of Darkness
+4108 Mask of Darkness
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+5162 Creature Swap
+5162 Creature Swap
+9775 Shard of Greed
+9775 Shard of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+8918 Gem-Knight Fusion
+8918 Gem-Knight Fusion
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+
+[extra]  # 9 cards
+9598 Gem-Knight Amethyst
+9598 Gem-Knight Amethyst
+9598 Gem-Knight Amethyst
+9390 Gem-Knight Citrine
+9390 Gem-Knight Citrine
+9390 Gem-Knight Citrine
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+
+[side]  # 0 cards

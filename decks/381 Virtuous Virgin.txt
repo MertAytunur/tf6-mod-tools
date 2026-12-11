@@ -1,0 +1,48 @@
+# RCP381 - Virtuous Virgin
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7599 Judgment Dragon
+7599 Judgment Dragon
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7574 Honest
+7246 Herald of Creation
+7593 Garoth, Lightsworn Warrior
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7797 Ehren, Lightsworn Monk
+7178 Necro Gardna
+7594 Lumina, Lightsworn Summoner
+7796 Aurkus, Lightsworn Druid
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8315 Shiny Black "C"
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+7625 Solar Recharge
+7625 Solar Recharge
+7868 Charge of the Light Brigade
+4342 Dark Hole
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

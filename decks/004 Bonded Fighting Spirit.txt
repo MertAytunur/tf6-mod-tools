@@ -1,0 +1,63 @@
+# RCP004 - Bonded Fighting Spirit
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8439 Quickdraw Synchron
+9474 Salvage Warrior
+8004 Turret Warrior
+8937 Stronghold Guardian
+9472 Junk Servant
+9802 Star Bright Dragon
+8005 Debris Dragon
+8006 Hyper Synchron
+8438 Max Warrior
+7687 Junk Synchron
+8934 Dash Warrior
+7688 Speed Warrior
+9799 Sonic Warrior
+9475 Necro Defender
+7701 Quillbolt Hedgehog
+7985 Fortress Warrior
+9473 Unknown Synchron
+9295 D.D. Sprite
+8436 Savior Dragon
+9294 Stardust Phantom
+3797 Mach Synchron
+9476 Mystic Piper
+7686 Roadrunner
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5328 Reinforcement of the Army
+9122 Tuning
+9122 Tuning
+7739 Fighting Spirit
+9354 Hope for Escape
+8582 Scrubbed Raid
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
+9355 Zero Force
+3798 High and Low
+8838 Power Frame
+8215 Miracle Locus
+7989 Limiter Overload
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8475 Savior Star Dragon
+8860 Junk Destroyer
+7734 Stardust Dragon
+7679 Road Warrior
+8581 Junk Archer
+9508 Junk Berserker
+9194 Seven Swords Warrior
+7733 Nitro Warrior
+8736 Lightning Warrior
+9045 Junk Gardna
+7897 Turbo Warrior
+8652 Drill Warrior
+9552 Catapult Warrior
+7696 Junk Warrior
+9016 Scarred Warrior
+
+[side]  # 0 cards

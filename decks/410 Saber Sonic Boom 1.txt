@@ -1,0 +1,57 @@
+# RCP410 - Saber Sonic Boom 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6601 Saber Beetle
+7539 Commander Gottoms, Swordmaster
+7821 X-Saber Anu Piranha
+7821 X-Saber Anu Piranha
+6796 Sabersaurus
+7538 X-Saber Uruz
+7822 X-Saber Galahad
+7822 X-Saber Galahad
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7824 X-Saber Pashuul
+7824 X-Saber Pashuul
+7536 X-Saber Axel
+7823 X-Saber Palomuro
+7823 X-Saber Palomuro
+8812 Key Mouse
+8812 Key Mouse
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+8348 Saber Slash
+8348 Saber Slash
+9032 Saber Vault
+9032 Saber Vault
+8349 Sword of Sparkles
+8349 Sword of Sparkles
+4910 Giant Trunade
+9157 Dark Trap Hole
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+8369 At One With the Sword
+8369 At One With the Sword
+8684 Saber Hole
+8684 Saber Hole
+
+[extra]  # 9 cards
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+9444 X-Saber Souza
+9444 X-Saber Souza
+9444 X-Saber Souza
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+
+[side]  # 0 cards

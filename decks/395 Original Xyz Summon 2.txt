@@ -1,0 +1,51 @@
+# RCP395 - Original Xyz Summon 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5583 Kiryu
+5581 Dark Blade
+5581 Dark Blade
+5581 Dark Blade
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+7377 Armor Breaker
+7377 Armor Breaker
+7377 Armor Breaker
+5582 Pitch-Dark Dragon
+5582 Pitch-Dark Dragon
+5582 Pitch-Dark Dragon
+7093 Spell Striker
+7093 Spell Striker
+7093 Spell Striker
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4910 Giant Trunade
+6782 Future Fusion
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+6521 Roll Out!
+6521 Roll Out!
+6521 Roll Out!
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5124 Magic Cylinder
+5124 Magic Cylinder
+5133 Magic Drain
+5133 Magic Drain
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+
+[side]  # 0 cards

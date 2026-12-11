@@ -1,0 +1,54 @@
+# RCP243 - Wall of the Sphinx 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9502 Karakuri Ninja mdl 7749 "Nanashick"
+9318 Karakuri Watchdog mdl 313 "Saizan"
+9318 Karakuri Watchdog mdl 313 "Saizan"
+9319 Karakuri Ninja mdl 919 "Kuick"
+9319 Karakuri Ninja mdl 919 "Kuick"
+9319 Karakuri Ninja mdl 919 "Kuick"
+9096 Karakuri Soldier mdl 236 "Nisamu"
+9096 Karakuri Soldier mdl 236 "Nisamu"
+9096 Karakuri Soldier mdl 236 "Nisamu"
+9501 Karakuri Komachi mdl 224 "Ninishi"
+9501 Karakuri Komachi mdl 224 "Ninishi"
+9501 Karakuri Komachi mdl 224 "Ninishi"
+9098 Karakuri Strategist mdl 248 "Nishipachi"
+9098 Karakuri Strategist mdl 248 "Nishipachi"
+9098 Karakuri Strategist mdl 248 "Nishipachi"
+9097 Karakuri Merchant mdl 177 "Inashichi"
+9097 Karakuri Merchant mdl 177 "Inashichi"
+9125 Karakuri Anatomy
+9125 Karakuri Anatomy
+9125 Karakuri Anatomy
+9343 Karakuri Cash Cache
+9343 Karakuri Cash Cache
+9343 Karakuri Cash Cache
+5498 Machine Duplication
+4842 Monster Reborn
+7743 De-Synchro
+7743 De-Synchro
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+9123 Karakuri Showdown Castle
+9123 Karakuri Showdown Castle
+4342 Dark Hole
+5675 My Body as a Shield
+5675 My Body as a Shield
+9545 Karakuri Cash Shed
+9545 Karakuri Cash Shed
+5114 Torrential Tribute
+6217 Divine Wrath
+6217 Divine Wrath
+
+[extra]  # 6 cards
+9333 Karakuri Steel Shogun mdl 00X "Bureido"
+9333 Karakuri Steel Shogun mdl 00X "Bureido"
+9333 Karakuri Steel Shogun mdl 00X "Bureido"
+9120 Karakuri Shogun mdl 00 "Burei"
+9120 Karakuri Shogun mdl 00 "Burei"
+9120 Karakuri Shogun mdl 00 "Burei"
+
+[side]  # 0 cards

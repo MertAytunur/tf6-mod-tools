@@ -1,0 +1,63 @@
+# RCP134 - Permanent Employment of Love
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5835 Black Luster Soldier - Envoy of the Beginning
+5835 Black Luster Soldier - Envoy of the Beginning
+5835 Black Luster Soldier - Envoy of the Beginning
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+7574 Honest
+7574 Honest
+7574 Honest
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6400 Summoner Monk
+4054 Sangan
+6000 Marshmallon
+8933 Effect Veiler
+8933 Effect Veiler
+6980 D.D. Crow
+6980 D.D. Crow
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8732 Trishula, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+9554 T.G. Hyper Librarian
+9554 T.G. Hyper Librarian
+9604 Evigishki Merrowgeist
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+9839 Kachi Kochi Dragon
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+9603 Vylon Disigma
+9603 Vylon Disigma
+
+[side]  # 0 cards

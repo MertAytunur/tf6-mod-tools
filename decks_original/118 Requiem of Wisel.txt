@@ -1,0 +1,48 @@
+# RCP118 - Requiem of Wisel
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8711 Genex Ally Crusher
+8711 Genex Ally Crusher
+9483 Machine Imperial Soldier Wisel Ein
+9483 Machine Imperial Soldier Wisel Ein
+9483 Machine Imperial Soldier Wisel Ein
+3660 Machine Emperor Wisel ∞
+9264 Machine Emperor Wisel ∞
+9264 Machine Emperor Wisel ∞
+3657 Wise Core
+3657 Wise Core
+3657 Wise Core
+3662 Wisel Attack
+3663 Wisel Guard
+3664 Wisel Carrier
+3661 Wisel Top
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+4900 Confiscation
+4900 Confiscation
+4900 Confiscation
+3477 Chaos Blast
+3477 Chaos Blast
+3477 Chaos Blast
+9267 Machine Imperial Castle
+9267 Machine Imperial Castle
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+5129 Limiter Removal
+5114 Torrential Tribute
+4667 Crush Card Virus
+4667 Crush Card Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

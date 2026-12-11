@@ -1,0 +1,63 @@
+# RCP323 - Hyper GoGo!! Tenjin 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6342 Reshef the Dark Being
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+7115 Goe Goe the Gallant Ninja
+7115 Goe Goe the Gallant Ninja
+7115 Goe Goe the Gallant Ninja
+6111 Ninja Grandmaster Sasuke
+6111 Ninja Grandmaster Sasuke
+6111 Ninja Grandmaster Sasuke
+5821 Sasuke Samurai #3
+5821 Sasuke Samurai #3
+5972 Lady Ninja Yae
+5972 Lady Ninja Yae
+5972 Lady Ninja Yae
+5412 Sasuke Samura
+5412 Sasuke Samura
+5412 Sasuke Samura
+5764 Sasuke Samurai #2
+5764 Sasuke Samurai #2
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+6351 Final Ritual of the Ancients
+7389 Hand Destruction
+7389 Hand Destruction
+4910 Giant Trunade
+5836 Fuhma Shuriken
+5836 Fuhma Shuriken
+5836 Fuhma Shuriken
+7135 Introduction to Gallantry
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+9784 Copy Knight
+9784 Copy Knight
+9784 Copy Knight
+6143 Ninjitsu Art of Decoy
+6143 Ninjitsu Art of Decoy
+
+[extra]  # 15 cards
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+9759 Number 10: Illumiknight
+9760 Number 20: Giga-Brilliant
+9760 Number 20: Giga-Brilliant
+9602 Lavalval Ignis
+9602 Lavalval Ignis
+9576 Gachi Gachi Gantetsu
+9576 Gachi Gachi Gantetsu
+9605 Daigusto Phoenix
+9605 Daigusto Phoenix
+9757 Number 83: Galaxy Queen
+9757 Number 83: Galaxy Queen
+
+[side]  # 0 cards

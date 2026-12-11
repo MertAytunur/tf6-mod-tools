@@ -1,0 +1,51 @@
+# RCP085 - Inevitable Despair
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9041 Malefic Cyber End Dragon
+9041 Malefic Cyber End Dragon
+9041 Malefic Cyber End Dragon
+9485 Machine Imperial Soldier Granel Ein
+9485 Machine Imperial Soldier Granel Ein
+9485 Machine Imperial Soldier Granel Ein
+9484 Machine Imperial Soldier Skiel Ein
+9484 Machine Imperial Soldier Skiel Ein
+9484 Machine Imperial Soldier Skiel Ein
+9483 Machine Imperial Soldier Wisel Ein
+9483 Machine Imperial Soldier Wisel Ein
+9483 Machine Imperial Soldier Wisel Ein
+9265 Machine Emperor Granel ∞
+9265 Machine Emperor Granel ∞
+9266 Machine Emperor Skiel ∞
+9264 Machine Emperor Wisel ∞
+9264 Machine Emperor Wisel ∞
+9264 Machine Emperor Wisel ∞
+8344 Solidarity
+8344 Solidarity
+9520 Fortissimo the Mobile Fortress
+9520 Fortissimo the Mobile Fortress
+9520 Fortissimo the Mobile Fortress
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5212 United We Stand
+5537 Terraforming
+6511 Pot of Avarice
+4910 Giant Trunade
+4342 Dark Hole
+5129 Limiter Removal
+9536 Chaos Infinity
+9536 Chaos Infinity
+9537 Machine-Timed Bomb
+9537 Machine-Timed Bomb
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+
+[side]  # 0 cards

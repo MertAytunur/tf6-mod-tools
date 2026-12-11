@@ -1,0 +1,48 @@
+# RCP363 - Graveyard of the Dark World 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9712 Grapha, Dragon Lord of Dark World
+9712 Grapha, Dragon Lord of Dark World
+9712 Grapha, Dragon Lord of Dark World
+5833 Chaos Sorcerer
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+7574 Honest
+8093 Fabled Grimro
+8093 Fabled Grimro
+8095 Fabled Kushano
+8095 Fabled Kushano
+8095 Fabled Kushano
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8234 Fabled Krus
+8234 Fabled Krus
+8234 Fabled Krus
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+7894 Fabled Raven
+7894 Fabled Raven
+7894 Fabled Raven
+4597 Morphing Jar
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+8092 Fabled Lurrie
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+4842 Monster Reborn
+4821 Card Destruction
+5993 Beckoning Light
+5993 Beckoning Light
+5993 Beckoning Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

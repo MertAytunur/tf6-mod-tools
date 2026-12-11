@@ -1,0 +1,48 @@
+# RCP232 - Mushroom Man 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+8089 Tragoedia
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7574 Honest
+7574 Honest
+7574 Honest
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6879 Snipe Hunter
+6879 Snipe Hunter
+6879 Snipe Hunter
+4054 Sangan
+5526 Spirit Reaper
+5526 Spirit Reaper
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4842 Monster Reborn
+6511 Pot of Avarice
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

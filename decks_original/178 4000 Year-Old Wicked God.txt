@@ -1,0 +1,63 @@
+# RCP178 - 4,000 Year-Old Wicked God
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4518 Cannon Soldier
+4518 Cannon Soldier
+9111 Chain Dog
+9111 Chain Dog
+9111 Chain Dog
+4054 Sangan
+8964 Lock Cat
+8964 Lock Cat
+8964 Lock Cat
+7849 Plaguespreader Zombie
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8812 Key Mouse
+8812 Key Mouse
+8812 Key Mouse
+5236 Foolish Burial
+4911 Painful Choice
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+7453 Dark Eruption
+4821 Card Destruction
+4910 Giant Trunade
+4342 Dark Hole
+5671 Mass Driver
+5671 Mass Driver
+5671 Mass Driver
+6054 Level Limit - Area B
+8197 One for One
+7858 Imperial Iron Wall
+7858 Imperial Iron Wall
+7858 Imperial Iron Wall
+8582 Scrubbed Raid
+5134 Gravity Bind
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8035 Dark Strike Fighter
+8578 Naturia Landoise
+8260 Naturia Barkion
+8260 Naturia Barkion
+7969 Naturia Beast
+7969 Naturia Beast
+9576 Gachi Gachi Gantetsu
+9576 Gachi Gachi Gantetsu
+9576 Gachi Gachi Gantetsu
+9837 Shine Elf
+9837 Shine Elf
+9837 Shine Elf
+9605 Daigusto Phoenix
+9605 Daigusto Phoenix
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

@@ -1,0 +1,53 @@
+# RCP402 - Celebrity Boost 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8138 Colossal Fighter/Assault Mode
+8138 Colossal Fighter/Assault Mode
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+7178 Necro Gardna
+7430 The Immortal Bushi
+7430 The Immortal Bushi
+7430 The Immortal Bushi
+7093 Spell Striker
+7093 Spell Striker
+7824 X-Saber Pashuul
+7824 X-Saber Pashuul
+7824 X-Saber Pashuul
+6541 Magical Mallet
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4821 Card Destruction
+5350 Emergency Provisions
+5350 Emergency Provisions
+5350 Emergency Provisions
+5217 Lightning Vortex
+5210 Jar of Greed
+5210 Jar of Greed
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+8058 Assault Mode Activate
+8058 Assault Mode Activate
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 5 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP253 - Insanely Cool
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5323 Exiled Force
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5526 Spirit Reaper
+6770 Neo-Spacian Grand Mole
+6000 Marshmallon
+6980 D.D. Crow
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+4910 Giant Trunade
+4342 Dark Hole
+5217 Lightning Vortex
+5399 Royal Oppression
+9008 Solemn Warning
+4861 Solemn Judgment
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+6217 Divine Wrath
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

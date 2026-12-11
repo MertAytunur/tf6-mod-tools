@@ -1,0 +1,63 @@
+# RCP421 - Cyclone of Mist Valley
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8110 Mist Valley Apex Avian
+7957 Mist Valley Executor
+7816 Mist Condor
+7816 Mist Condor
+7816 Mist Condor
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+7531 Mist Valley Shaman
+7531 Mist Valley Shaman
+7531 Mist Valley Shaman
+7530 Mist Valley Thunderbird
+7530 Mist Valley Thunderbird
+7817 Mist Valley Windmaster
+7817 Mist Valley Windmaster
+9675 Quill Pen of Gulldos
+9675 Quill Pen of Gulldos
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+8378 Swallow's Nest
+8378 Swallow's Nest
+4817 Mind Control
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5669 Big Bang Shot
+5669 Big Bang Shot
+9350 Divine Wind of Mist Valley
+9350 Divine Wind of Mist Valley
+9350 Divine Wind of Mist Valley
+6546 Mist Body
+6709 Icarus Attack
+6709 Icarus Attack
+6442 Spiritual Wind Art – Miyabi
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7549 Mist Wurm
+7698 Colossal Fighter
+8121 Mist Valley Thunder Lord
+8121 Mist Valley Thunder Lord
+9449 Vortex the Whirlwind
+9449 Vortex the Whirlwind
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+9839 Kachi Kochi Dragon
+9660 Leviaair the Sea Dragon
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+9605 Daigusto Phoenix
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

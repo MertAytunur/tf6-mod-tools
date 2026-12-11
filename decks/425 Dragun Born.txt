@@ -1,0 +1,56 @@
+# RCP425 - Dragun Born
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9046 Dragunity Arma Leyvaten
+9046 Dragunity Arma Leyvaten
+7244 Felgrand Dragon
+6821 Light and Darkness Dragon
+8388 Dragunity Dux
+8388 Dragunity Dux
+8388 Dragunity Dux
+8718 Dragunity Pilum
+8718 Dragunity Pilum
+8389 Dragunity Legionnaire
+8389 Dragunity Legionnaire
+8389 Dragunity Legionnaire
+9048 Dragunity Aklys
+9048 Dragunity Aklys
+9048 Dragunity Aklys
+8717 Dragunity Partisan
+8392 Dragunity Phalanx
+8716 Dragunity Corsesca
+8561 Dragunity Brandistock
+8335 Release Restraint Wave
+8335 Release Restraint Wave
+4842 Monster Reborn
+5345 Stamping Destruction
+5345 Stamping Destruction
+8656 Cards of Consonance
+8656 Cards of Consonance
+5537 Terraforming
+5537 Terraforming
+8422 Dragonic Tactics
+4910 Giant Trunade
+6782 Future Fusion
+9050 Dragon Mastery
+9050 Dragon Mastery
+9049 Dragon Ravine
+9049 Dragon Ravine
+9049 Dragon Ravine
+7934 Gozen Match
+7934 Gozen Match
+7934 Gozen Match
+4989 Call of the Haunted
+
+[extra]  # 8 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+8195 Trident Dragion
+8195 Trident Dragion
+9660 Leviaair the Sea Dragon
+9660 Leviaair the Sea Dragon
+9605 Daigusto Phoenix
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP313 - Don't Feed the Troll
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+6770 Neo-Spacian Grand Mole
+4617 Hiro's Shadow Scout
+4617 Hiro's Shadow Scout
+4617 Hiro's Shadow Scout
+4568 Needle Worm
+4568 Needle Worm
+4568 Needle Worm
+4608 Penguin Soldier
+4597 Morphing Jar
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4965 The Shallow Grave
+4965 The Shallow Grave
+4965 The Shallow Grave
+5225 The Dark Door
+5225 The Dark Door
+7752 Book of Eclipse
+7752 Book of Eclipse
+7752 Book of Eclipse
+5432 Book of Moon
+4821 Card Destruction
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4887 Mirror Force
+4813 Chain Destruction
+4813 Chain Destruction
+5856 Chain Disappearance
+5856 Chain Disappearance
+5442 Needle Ceiling
+5442 Needle Ceiling
+5442 Needle Ceiling
+6282 Assault on GHQ
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

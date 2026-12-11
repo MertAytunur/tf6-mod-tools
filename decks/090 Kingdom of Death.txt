@@ -1,0 +1,48 @@
+# RCP090 - Kingdom of Death
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3469 Temporal Machine God Sandaion
+3469 Temporal Machine God Sandaion
+3469 Temporal Machine God Sandaion
+3465 Temporal Machine God Michion
+3465 Temporal Machine God Michion
+3465 Temporal Machine God Michion
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+4054 Sangan
+4597 Morphing Jar
+3460 Temporal Machine Priestess
+3460 Temporal Machine Priestess
+3460 Temporal Machine Priestess
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6904 Chain Strike
+6904 Chain Strike
+6904 Chain Strike
+4910 Giant Trunade
+5738 Ojama Trio
+5738 Ojama Trio
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+5005 Ring of Destruction
+5005 Ring of Destruction
+5005 Ring of Destruction
+5124 Magic Cylinder
+5124 Magic Cylinder
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

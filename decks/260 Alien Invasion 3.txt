@@ -1,0 +1,51 @@
+# RCP260 - Alien Invasion 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8033 Alien Overlord
+8033 Alien Overlord
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+6804 Alien Warrior
+6804 Alien Warrior
+6804 Alien Warrior
+8142 Alien Kid
+8142 Alien Kid
+8142 Alien Kid
+7299 Alien Telepath
+7299 Alien Telepath
+7299 Alien Telepath
+8471 Oshaleon
+8471 Oshaleon
+8471 Oshaleon
+4054 Sangan
+8034 Alien Ammonite
+8034 Alien Ammonite
+8034 Alien Ammonite
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7166 Snake Rain
+7166 Snake Rain
+6511 Pot of Avarice
+4966 Premature Burial
+4966 Premature Burial
+4966 Premature Burial
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+9549 Safe Zone
+8675 Fiendish Chain
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+4989 Call of the Haunted
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+8039 Cosmic Fortress Gol'gar
+8039 Cosmic Fortress Gol'gar
+8039 Cosmic Fortress Gol'gar
+
+[side]  # 0 cards

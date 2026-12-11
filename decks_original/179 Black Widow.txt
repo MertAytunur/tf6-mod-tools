@@ -1,0 +1,51 @@
+# RCP179 - Black Widow
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8460 Earthbound Immortal Uru
+8460 Earthbound Immortal Uru
+8454 Mother Spider
+8454 Mother Spider
+8742 Armored Bee
+8742 Armored Bee
+8742 Armored Bee
+8451 Ground Spider
+8451 Ground Spider
+8453 Spyder Spider
+8453 Spyder Spider
+8453 Spyder Spider
+8790 Infernity Beetle
+8790 Infernity Beetle
+8452 Relinquished Spider
+8452 Relinquished Spider
+9455 Maxx "C"
+8315 Shiny Black "C"
+8315 Shiny Black "C"
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8481 Earthbound Whirlwind
+8480 Spider Web
+8480 Spider Web
+8480 Spider Web
+5840 Stumbling
+5840 Stumbling
+5537 Terraforming
+5537 Terraforming
+8505 Earthbound Wave
+8506 Roar of the Earthbound
+3641 Altar of the Bound Deity
+3641 Altar of the Bound Deity
+6746 No Entry!!
+6746 No Entry!!
+8503 Spider Egg
+8503 Spider Egg
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+8603 Underground Arachnid
+8603 Underground Arachnid
+8603 Underground Arachnid
+
+[side]  # 0 cards

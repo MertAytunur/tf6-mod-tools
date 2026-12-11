@@ -1,0 +1,48 @@
+# RCP265 - Cries of the Monarch
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+8263 Snowman Eater
+8263 Snowman Eater
+8263 Snowman Eater
+6654 Dandylion
+7093 Spell Striker
+7093 Spell Striker
+6000 Marshmallon
+4597 Morphing Jar
+6980 D.D. Crow
+6980 D.D. Crow
+6603 Treeborn Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+5236 Foolish Burial
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+4842 Monster Reborn
+5432 Book of Moon
+6511 Pot of Avarice
+5217 Lightning Vortex
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP208 - Chaotic Logic 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+6390 Cyber Dragon
+4915 Giant Rat
+4915 Giant Rat
+6400 Summoner Monk
+6400 Summoner Monk
+6400 Summoner Monk
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+5593 D.D. Crazy Beast
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+4054 Sangan
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+8965 Elephun
+7437 Sea Koala
+7437 Sea Koala
+7595 Ryko, Lightsworn Hunter
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+4817 Mind Control
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4342 Dark Hole
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7734 Stardust Dragon
+8038 Arcanite Magician
+8038 Arcanite Magician
+8578 Naturia Landoise
+7898 Black Rose Dragon
+7697 Gaia Knight, the Force of Earth
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+
+[side]  # 0 cards

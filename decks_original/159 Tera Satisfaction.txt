@@ -1,0 +1,54 @@
+# RCP159 - Tera Satisfaction
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7370 Imprisoned Queen Archfiend
+5778 Skull Archfiend of Lightning
+6960 Gene-Warped Warwolf
+5762 Archfiend Soldier
+5004 Vorse Raider
+5776 Infernalqueen Archfiend
+7110 Archfiend General
+7110 Archfiend General
+7110 Archfiend General
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5773 Shadowknight Archfiend
+6400 Summoner Monk
+8077 Rose, Warrior of Revenge
+8077 Rose, Warrior of Revenge
+5774 Darkbishop Archfiend
+5775 Desrook Archfiend
+5775 Desrook Archfiend
+5772 Vilepawn Archfiend
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5787 Checkmate
+4310 Axe of Despair
+4310 Axe of Despair
+5789 Archfiend's Oath
+4910 Giant Trunade
+5791 Pandemonium
+5791 Pandemonium
+5786 Falling Down
+5786 Falling Down
+5114 Torrential Tribute
+4887 Mirror Force
+5794 Battle-Scarred
+5796 Archfiend's Roar
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7465 Hate Buster
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+
+[side]  # 0 cards

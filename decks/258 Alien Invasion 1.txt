@@ -1,0 +1,51 @@
+# RCP258 - Alien Invasion 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+6804 Alien Warrior
+6804 Alien Warrior
+8142 Alien Kid
+8142 Alien Kid
+8142 Alien Kid
+6802 Alien Skull
+7299 Alien Telepath
+7299 Alien Telepath
+7299 Alien Telepath
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+8471 Oshaleon
+8471 Oshaleon
+8034 Alien Ammonite
+8034 Alien Ammonite
+8034 Alien Ammonite
+5120 Nightmare's Steelcage
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+8146 Code A Ancient Ruins
+8146 Code A Ancient Ruins
+8057 Mysterious Triangle
+8057 Mysterious Triangle
+4354 Swords of Revealing Light
+5669 Big Bang Shot
+5669 Big Bang Shot
+4938 Messenger of Peace
+4938 Messenger of Peace
+9549 Safe Zone
+9549 Safe Zone
+8230 Grave of the Super Ancient Organism
+8230 Grave of the Super Ancient Organism
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+5008 Anti-Spell Fragrance
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+8039 Cosmic Fortress Gol'gar
+8039 Cosmic Fortress Gol'gar
+8039 Cosmic Fortress Gol'gar
+
+[side]  # 0 cards

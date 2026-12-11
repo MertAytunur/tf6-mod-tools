@@ -1,0 +1,63 @@
+# RCP146 - Unfortunate
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+7770 Dark Simorgh
+7770 Dark Simorgh
+7770 Dark Simorgh
+8446 Fortune Lady Dark
+8446 Fortune Lady Dark
+8446 Fortune Lady Dark
+7401 Vortex Trooper
+7401 Vortex Trooper
+7401 Vortex Trooper
+8444 Fortune Lady Wind
+8444 Fortune Lady Wind
+8444 Fortune Lady Wind
+8302 Fortune Lady Fire
+7728 Kinka-byo
+7728 Kinka-byo
+8301 Fortune Lady Light
+8301 Fortune Lady Light
+8301 Fortune Lady Light
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+8486 Fortune's Future
+8486 Fortune's Future
+8486 Fortune's Future
+8341 Future Visions
+8341 Future Visions
+8341 Future Visions
+5539 Metamorphosis
+8197 One for One
+8197 One for One
+8197 One for One
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+4386 Blue-Eyes Ultimate Dragon
+6397 Cyber End Dragon
+9116 Gaia Drake, the Universal Force
+8727 Naturia Exterio
+6835 Super Vehicroid - Stealth Union
+6264 Gatling Dragon
+6396 Cyber Twin Dragon
+9256 Blaze Fenix, the Burning Bombardment Bird
+4719 Meteor B. Dragon
+4785 The Last Warrior from Another Planet
+6485 Cyber Blader
+5319 Ryu Senshi
+5528 Reaper on the Nightmare
+5302 Dark Balter the Terrible
+4740 Thousand-Eyes Restrict
+
+[side]  # 0 cards

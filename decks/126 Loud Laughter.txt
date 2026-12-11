@@ -1,0 +1,48 @@
+# RCP126 - Loud Laughter
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7278 Cloudian - Acid Cloud
+7278 Cloudian - Acid Cloud
+7278 Cloudian - Acid Cloud
+7280 Cloudian - Altus
+7280 Cloudian - Altus
+7280 Cloudian - Altus
+7279 Cloudian - Cirrostratus
+7279 Cloudian - Cirrostratus
+7279 Cloudian - Cirrostratus
+6400 Summoner Monk
+7109 Zeradia, Herald of Heaven
+7109 Zeradia, Herald of Heaven
+7109 Zeradia, Herald of Heaven
+4054 Sangan
+9266 Machine Emperor Skiel ∞
+9266 Machine Emperor Skiel ∞
+9266 Machine Emperor Skiel ∞
+4901 Delinquent Duo
+4901 Delinquent Duo
+4901 Delinquent Duo
+7305 Cloudian Squall
+7305 Cloudian Squall
+7305 Cloudian Squall
+7270 Summon Cloud
+7270 Summon Cloud
+7270 Summon Cloud
+4842 Monster Reborn
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4910 Giant Trunade
+4342 Dark Hole
+5114 Torrential Tribute
+9240 Card Of Sacrifice
+6142 Spirit Barrier
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

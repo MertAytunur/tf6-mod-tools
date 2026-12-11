@@ -1,0 +1,63 @@
+# RCP182 - Arachnaphobia
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+7687 Junk Synchron
+7687 Junk Synchron
+7687 Junk Synchron
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8440 Level Eater
+8440 Level Eater
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4842 Monster Reborn
+9122 Tuning
+9122 Tuning
+9122 Tuning
+6511 Pot of Avarice
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4910 Giant Trunade
+4342 Dark Hole
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
+4667 Crush Card Virus
+4667 Crush Card Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+8603 Underground Arachnid
+8603 Underground Arachnid
+8603 Underground Arachnid
+9216 Frozen Fitzgerald
+9216 Frozen Fitzgerald
+9216 Frozen Fitzgerald
+9217 Dark Diviner
+9217 Dark Diviner
+9217 Dark Diviner
+9760 Number 20: Giga-Brilliant
+9760 Number 20: Giga-Brilliant
+9760 Number 20: Giga-Brilliant
+
+[side]  # 0 cards

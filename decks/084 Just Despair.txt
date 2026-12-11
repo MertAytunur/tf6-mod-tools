@@ -1,0 +1,48 @@
+# RCP084 - Just Despair
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9553 Machine Imperial God Machinicle ∞
+3670 Machine Emperor Granel ∞
+3665 Machine Emperor Skiel ∞
+3660 Machine Emperor Wisel ∞
+3672 Grannel Attack
+3673 Grannel Guard
+3674 Grannel Carrier
+3671 Grannel Top
+3659 Grand Core
+3659 Grand Core
+3658 Sky Core
+3658 Sky Core
+3667 Skiel Attack
+3668 Skiel Guard
+3669 Skiel Carrier
+3666 Skiel Top
+3657 Wise Core
+3657 Wise Core
+3662 Wisel Attack
+3663 Wisel Guard
+3664 Wisel Carrier
+3661 Wisel Top
+3479 Afterglow
+3475 Aurora Draw
+3477 Chaos Blast
+3477 Chaos Blast
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+4342 Dark Hole
+3478 Future Destruction
+3480 Cursed Synchro
+3482 Machine Imperial Creation
+3482 Machine Imperial Creation
+5114 Torrential Tribute
+3481 Highrate Draw
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

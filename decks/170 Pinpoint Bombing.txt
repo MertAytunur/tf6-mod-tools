@@ -1,0 +1,54 @@
+# RCP170 - Pinpoint Bombing
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7578 Volcanic Queen
+7578 Volcanic Queen
+7578 Volcanic Queen
+9022 Sergeant Electro
+9022 Sergeant Electro
+9022 Sergeant Electro
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+7415 Volcanic Counter
+7415 Volcanic Counter
+7415 Volcanic Counter
+6941 Burial from a Different Dimension
+5231 Temple of the Kings
+5231 Temple of the Kings
+5231 Temple of the Kings
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+5276 Fusion Gate
+5276 Fusion Gate
+5276 Fusion Gate
+6782 Future Fusion
+6078 Return from the Different Dimension
+6218 Xing Zhen Hu
+7466 Chain Material
+7466 Chain Material
+7466 Chain Material
+5005 Ring of Destruction
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+9256 Blaze Fenix, the Burning Bombardment Bird
+9256 Blaze Fenix, the Burning Bombardment Bird
+9256 Blaze Fenix, the Burning Bombardment Bird
+9195 Ignition Beast Volcannon
+9195 Ignition Beast Volcannon
+9195 Ignition Beast Volcannon
+
+[side]  # 0 cards

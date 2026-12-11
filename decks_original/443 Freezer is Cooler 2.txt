@@ -1,0 +1,56 @@
+# RCP443 - Freezer is Cooler 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8726 General Gantala of the Ice Barrier
+7954 Dai-sojo of the Ice Barrier
+7954 Dai-sojo of the Ice Barrier
+8724 Strategist of the Ice Barrier
+8724 Strategist of the Ice Barrier
+8107 Pilgrim of the Ice Barrier
+8107 Pilgrim of the Ice Barrier
+8405 Spellbreaker of the Ice Barrier
+8405 Spellbreaker of the Ice Barrier
+9110 Dance Princess of the Ice Barrier
+9110 Dance Princess of the Ice Barrier
+9110 Dance Princess of the Ice Barrier
+8251 Samurai of the Ice Barrier
+8251 Samurai of the Ice Barrier
+8570 Defender of the Ice Barrier
+8570 Defender of the Ice Barrier
+8571 Warlock of the Ice Barrier
+7529 Cryomancer of the Ice Barrier
+7529 Cryomancer of the Ice Barrier
+9748 Prior of The Ice Barrier
+9748 Prior of The Ice Barrier
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+5908 Salvage
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8832 Magic Triangle of the Ice Barrier
+8832 Magic Triangle of the Ice Barrier
+9131 Medallion of the Ice Barrier
+9131 Medallion of the Ice Barrier
+9131 Medallion of the Ice Barrier
+9549 Safe Zone
+9549 Safe Zone
+5114 Torrential Tribute
+4887 Mirror Force
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 8 cards
+8732 Trishula, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+8262 Gungnir, Dragon of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

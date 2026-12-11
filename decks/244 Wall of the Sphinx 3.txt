@@ -1,0 +1,63 @@
+# RCP244 - Wall of the Sphinx 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8692 Machina Fortress
+8692 Machina Fortress
+9318 Karakuri Watchdog mdl 313 "Saizan"
+9318 Karakuri Watchdog mdl 313 "Saizan"
+9319 Karakuri Ninja mdl 919 "Kuick"
+9319 Karakuri Ninja mdl 919 "Kuick"
+9319 Karakuri Ninja mdl 919 "Kuick"
+9096 Karakuri Soldier mdl 236 "Nisamu"
+9096 Karakuri Soldier mdl 236 "Nisamu"
+8693 Machina Gearframe
+8693 Machina Gearframe
+6939 Card Trooper
+6939 Card Trooper
+9501 Karakuri Komachi mdl 224 "Ninishi"
+9501 Karakuri Komachi mdl 224 "Ninishi"
+9098 Karakuri Strategist mdl 248 "Nishipachi"
+9098 Karakuri Strategist mdl 248 "Nishipachi"
+6654 Dandylion
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+7701 Quillbolt Hedgehog
+9095 Glow-Up Bulb
+8795 Spore
+4842 Monster Reborn
+5432 Book of Moon
+6511 Pot of Avarice
+6511 Pot of Avarice
+4678 Harpie's Feather Duster
+4910 Giant Trunade
+4342 Dark Hole
+5129 Limiter Removal
+5129 Limiter Removal
+5129 Limiter Removal
+9008 Solemn Warning
+9008 Solemn Warning
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+9333 Karakuri Steel Shogun mdl 00X "Bureido"
+9333 Karakuri Steel Shogun mdl 00X "Bureido"
+8974 Scrap Dragon
+9120 Karakuri Shogun mdl 00 "Burei"
+9120 Karakuri Shogun mdl 00 "Burei"
+8035 Dark Strike Fighter
+8578 Naturia Landoise
+7898 Black Rose Dragon
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+9554 T.G. Hyper Librarian
+7969 Naturia Beast
+7987 Armory Arm
+9118 Formula Synchron
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP093 - Transcendant Being
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8171 Earthbound Immortal Aslla piscu
+8461 Earthbound Immortal Wiraqocha Rasca
+8460 Earthbound Immortal Uru
+8307 Earthbound Immortal Cusillu
+8172 Earthbound Immortal Ccapac Apu
+8459 Earthbound Immortal Ccarayhua
+8308 Earthbound Immortal Chacu Challhua
+6040 Double Coston
+6040 Double Coston
+8374 Hardened Armed Dragon
+8374 Hardened Armed Dragon
+8374 Hardened Armed Dragon
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5511 Gravekeeper's Guard
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5526 Spirit Reaper
+5526 Spirit Reaper
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+8481 Earthbound Whirlwind
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+5430 Book of Life
+5537 Terraforming
+5537 Terraforming
+8679 Offering to the Immortals
+8505 Earthbound Wave
+5114 Torrential Tribute
+4887 Mirror Force
+3499 Passion of Baimasse
+8530 Revival of the Immortals
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

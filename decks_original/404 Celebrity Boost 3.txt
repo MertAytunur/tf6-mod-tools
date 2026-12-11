@@ -1,0 +1,63 @@
+# RCP404 - Celebrity Boost 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6400 Summoner Monk
+6400 Summoner Monk
+6400 Summoner Monk
+5883 Sacred Crane
+5883 Sacred Crane
+5883 Sacred Crane
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+6340 Des Wombat
+6340 Des Wombat
+8391 Dragunity Darkspear
+8391 Dragunity Darkspear
+8391 Dragunity Darkspear
+7437 Sea Koala
+7437 Sea Koala
+5905 Smashing Ground
+5905 Smashing Ground
+8340 Spirit Burner
+8340 Spirit Burner
+8378 Swallow's Nest
+8378 Swallow's Nest
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+4861 Solemn Judgment
+6709 Icarus Attack
+6709 Icarus Attack
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

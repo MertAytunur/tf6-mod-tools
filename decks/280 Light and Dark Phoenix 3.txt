@@ -1,0 +1,48 @@
+# RCP280 - Light and Dark Phoenix 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+4054 Sangan
+6000 Marshmallon
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5505 Enemy Controller
+5505 Enemy Controller
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4343 Raigeki
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4818 Scapegoat
+4818 Scapegoat
+4818 Scapegoat
+5432 Book of Moon
+4342 Dark Hole
+4342 Dark Hole
+5114 Torrential Tribute
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

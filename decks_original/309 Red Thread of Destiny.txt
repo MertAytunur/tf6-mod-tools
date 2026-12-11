@@ -1,0 +1,57 @@
+# RCP309 - Red Thread of Destiny
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7096 Destiny HERO - Plasma
+7096 Destiny HERO - Plasma
+7096 Destiny HERO - Plasma
+7386 Grinder Golem
+6784 Elemental Hero Stratos
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+5256 Gilasaurus
+5256 Gilasaurus
+5256 Gilasaurus
+6654 Dandylion
+9626 Crashbug X
+9626 Crashbug X
+9628 Crashbug Z
+9628 Crashbug Z
+9627 Crashbug Y
+9627 Crashbug Y
+7093 Spell Striker
+7093 Spell Striker
+6000 Marshmallon
+6672 E - Emergency Call
+9352 Forbidden Lance
+4842 Monster Reborn
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4818 Scapegoat
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+5432 Book of Moon
+4354 Swords of Revealing Light
+5675 My Body as a Shield
+5675 My Body as a Shield
+4887 Mirror Force
+4851 Ultimate Offering
+4851 Ultimate Offering
+4851 Ultimate Offering
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 9 cards
+9577 Grenosaurus
+9577 Grenosaurus
+9577 Grenosaurus
+9658 Number 34: Terror-Byte
+9658 Number 34: Terror-Byte
+9658 Number 34: Terror-Byte
+9602 Lavalval Ignis
+9602 Lavalval Ignis
+9602 Lavalval Ignis
+
+[side]  # 0 cards

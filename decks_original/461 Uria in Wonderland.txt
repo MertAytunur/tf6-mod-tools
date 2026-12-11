@@ -1,0 +1,63 @@
+# RCP461 - Uria in Wonderland 
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+6600 Anteatereatingant
+6600 Anteatereatingant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+4597 Morphing Jar
+4108 Mask of Darkness
+9370 Tiki Curse
+8357 Imperial Custom
+8357 Imperial Custom
+8357 Imperial Custom
+5134 Gravity Bind
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+4988 Dust Tornado
+4988 Dust Tornado
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+9368 Xing Zhen Hu Replica
+9368 Xing Zhen Hu Replica
+9368 Xing Zhen Hu Replica
+9371 Tiki Soul
+9371 Tiki Soul
+9371 Tiki Soul
+5990 Wall of Revealing Light
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+
+[extra]  # 15 cards
+9661 Tiras, Keeper of Genesis
+9604 Evigishki Merrowgeist
+9612 Steelswarm Roach
+9839 Kachi Kochi Dragon
+9601 Gem-Knight Pearl
+9659 Wind-Up Zenmaister
+9575 Number 39: Utopia
+9603 Vylon Disigma
+9577 Grenosaurus
+9577 Grenosaurus
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+9602 Lavalval Ignis
+9602 Lavalval Ignis
+9576 Gachi Gachi Gantetsu
+
+[side]  # 0 cards

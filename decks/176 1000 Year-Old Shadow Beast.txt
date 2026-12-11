@@ -1,0 +1,60 @@
+# RCP176 - 1,000 Year-Old Shadow Beast
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8307 Earthbound Immortal Cusillu
+8377 King of the Beasts
+8376 Beast Striker
+8376 Beast Striker
+8376 Beast Striker
+8584 Ape Fighter
+8584 Ape Fighter
+8584 Ape Fighter
+8587 Ape Magician
+8587 Ape Magician
+8587 Ape Magician
+8965 Elephun
+8965 Elephun
+3609 Dark Tuner Dark Ape
+3609 Dark Tuner Dark Ape
+3609 Dark Tuner Dark Ape
+8812 Key Mouse
+8812 Key Mouse
+8375 Moja
+8375 Moja
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+8585 Closed Forest
+8585 Closed Forest
+8585 Closed Forest
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+3610 Dark Wave
+4910 Giant Trunade
+5114 Torrential Tribute
+3650 Cursed Prison
+3650 Cursed Prison
+3650 Cursed Prison
+4887 Mirror Force
+3651 Dark Matter
+8586 Roaring Earth
+8586 Roaring Earth
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+4493 Flower Wolf
+4493 Flower Wolf
+4493 Flower Wolf
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+3604 Zeman the Ape King
+3604 Zeman the Ape King
+3604 Zeman the Ape King
+
+[side]  # 0 cards

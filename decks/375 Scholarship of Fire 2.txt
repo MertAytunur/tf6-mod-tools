@@ -1,0 +1,63 @@
+# RCP375 - Scholarship of Fire 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9442 Laval Lancelord
+9442 Laval Lancelord
+8905 Laval Burner
+7958 Flamvell Grunika
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+9643 Laval Magma Cannoneer
+9643 Laval Magma Cannoneer
+9585 Laval Lady of The Burning Lake
+9585 Laval Lady of The Burning Lake
+8899 Laval Miller
+8899 Laval Miller
+8899 Laval Miller
+8903 Laval Forest Sprite
+8903 Laval Forest Sprite
+7818 Flamvell Poun
+7818 Flamvell Poun
+9373 Tender of The Laval Volcano
+9373 Tender of The Laval Volcano
+9373 Tender of The Laval Volcano
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+4821 Card Destruction
+4910 Giant Trunade
+6078 Return from the Different Dimension
+9689 Burgeoning Whirlflame
+9609 Blazing Dust Explosion
+6441 Spiritual Fire Art – Kurenai
+6441 Spiritual Fire Art – Kurenai
+4887 Mirror Force
+5405 Fiend Comedian
+8368 Flamvell Counter
+8368 Flamvell Counter
+
+[extra]  # 15 cards
+7549 Mist Wurm
+8728 Ancient Flamvell Deity
+8728 Ancient Flamvell Deity
+9392 Laval Stannon
+9392 Laval Stannon
+7550 Flamvell Uruquizas
+7550 Flamvell Uruquizas
+8915 Laval the Greater
+9599 Lavalval Dragoon
+9599 Lavalval Dragoon
+9214 Laval Twin Slayer
+9214 Laval Twin Slayer
+8914 Lavalval Dragon
+9602 Lavalval Ignis
+9602 Lavalval Ignis
+
+[side]  # 0 cards

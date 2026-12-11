@@ -1,0 +1,63 @@
+# RCP423 - Cyclone of Mist Valley 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9169 Windaar, Sage of Gusto
+9383 Reeze,Whirlwind of Gusto
+9166 Gusto Thunbolt
+9596 Musto, Priest of Gusto
+9168 Caam, Serenity of Gusto
+9168 Caam, Serenity of Gusto
+9168 Caam, Serenity of Gusto
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+9164 Gusto Gulldo
+9164 Gusto Gulldo
+9164 Gusto Gulldo
+9595 Kamui, Hope of Gusto
+9167 Winda, Priestess of Gusto
+9167 Winda, Priestess of Gusto
+9167 Winda, Priestess of Gusto
+9594 Gusto Falco
+9594 Gusto Falco
+9165 Gusto Egul
+9165 Gusto Egul
+9183 Contact with Gusto
+9183 Contact with Gusto
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+8378 Swallow's Nest
+8378 Swallow's Nest
+8378 Swallow's Nest
+4935 Rising Air Current
+4910 Giant Trunade
+9350 Divine Wind of Mist Valley
+9350 Divine Wind of Mist Valley
+5399 Royal Oppression
+9611 Gusto Whirlwind
+9186 Blessings for Gusto
+7934 Gozen Match
+6442 Spiritual Wind Art – Miyabi
+6442 Spiritual Wind Art – Miyabi
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+7549 Mist Wurm
+9181 Daigusto Eguls
+9181 Daigusto Eguls
+8121 Mist Valley Thunder Lord
+8121 Mist Valley Thunder Lord
+9395 Daigusto Sphreeze
+9395 Daigusto Sphreeze
+9449 Vortex the Whirlwind
+9449 Vortex the Whirlwind
+9180 Daigusto Gulldos
+9180 Daigusto Gulldos
+9600 Daigustos Falcos
+9600 Daigustos Falcos
+9605 Daigusto Phoenix
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

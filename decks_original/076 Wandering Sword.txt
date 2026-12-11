@@ -1,0 +1,57 @@
+# RCP076 - Wandering Sword
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9446 Sorciere de Fleur
+9446 Sorciere de Fleur
+9446 Sorciere de Fleur
+9201 Sacred Knight Joan
+9201 Sacred Knight Joan
+3711 Sacred Knight's Shield Bearer
+3711 Sacred Knight's Shield Bearer
+4054 Sangan
+3710 Horse of the Floral Knights
+3710 Horse of the Floral Knights
+3710 Horse of the Floral Knights
+3709 Sacred Knight's Spearholder
+3709 Sacred Knight's Spearholder
+3709 Sacred Knight's Spearholder
+9198 Fleur Synchron
+9198 Fleur Synchron
+9445 Necro Fleur
+9445 Necro Fleur
+9445 Necro Fleur
+3713 Soul-Binding Gate
+3713 Soul-Binding Gate
+3713 Soul-Binding Gate
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+9447 Z-ONE
+5537 Terraforming
+4910 Giant Trunade
+4837 Polymerization
+8197 One for One
+5114 Torrential Tribute
+9200 Liberty at Last!
+4887 Mirror Force
+3719 Chain Close
+3717 Fleur de vertige
+3718 Floral Shield
+3716 For our Dreams
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 9 cards
+3714 Centaur Mina
+3714 Centaur Mina
+3714 Centaur Mina
+9199 Chevalier de Fleur
+9199 Chevalier de Fleur
+9199 Chevalier de Fleur
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+
+[side]  # 0 cards

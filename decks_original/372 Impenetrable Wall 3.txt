@@ -1,0 +1,63 @@
+# RCP372 - Impenetrable Wall 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+6400 Summoner Monk
+6400 Summoner Monk
+6400 Summoner Monk
+3769 Dark Archtype
+3769 Dark Archtype
+3769 Dark Archtype
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+4054 Sangan
+7437 Sea Koala
+6901 Instant Fusion
+6901 Instant Fusion
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4342 Dark Hole
+8988 Miracle Synchro Fusion
+8988 Miracle Synchro Fusion
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+
+[extra]  # 15 cards
+9115 Supreme Arcanite Magician
+9115 Supreme Arcanite Magician
+4501 Musician King
+4121 Kamionwizard
+8732 Trishula, Dragon of the Ice Barrier
+7698 Colossal Fighter
+8974 Scrap Dragon
+8038 Arcanite Magician
+8038 Arcanite Magician
+8038 Arcanite Magician
+8479 Explosive Magician
+7548 Brionac, Dragon of the Ice Barrier
+8085 Tempest Magician
+7552 Ally of Justice Catastor
+9554 T.G. Hyper Librarian
+
+[side]  # 0 cards

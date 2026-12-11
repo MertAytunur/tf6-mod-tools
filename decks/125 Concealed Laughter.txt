@@ -1,0 +1,48 @@
+# RCP125 - Concealed Laughter
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9484 Machine Imperial Soldier Skiel Ein
+9484 Machine Imperial Soldier Skiel Ein
+9484 Machine Imperial Soldier Skiel Ein
+3665 Machine Emperor Skiel ∞
+9266 Machine Emperor Skiel ∞
+9266 Machine Emperor Skiel ∞
+3658 Sky Core
+3658 Sky Core
+3658 Sky Core
+3667 Skiel Attack
+3668 Skiel Guard
+3669 Skiel Carrier
+3666 Skiel Top
+8344 Solidarity
+8344 Solidarity
+3477 Chaos Blast
+3477 Chaos Blast
+3477 Chaos Blast
+9267 Machine Imperial Castle
+9267 Machine Imperial Castle
+5977 Opti-Camouflage Armor
+5977 Opti-Camouflage Armor
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+5129 Limiter Removal
+6054 Level Limit - Area B
+5134 Gravity Bind
+5114 Torrential Tribute
+3701 Convert Ghost
+3701 Convert Ghost
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP339 - Hero of My Dreams 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+6784 Elemental Hero Stratos
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7574 Honest
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+6770 Neo-Spacian Grand Mole
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+6674 O - Oversoul
+6674 O - Oversoul
+6674 O - Oversoul
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5328 Reinforcement of the Army
+7445 Super Polymerization
+4910 Giant Trunade
+7187 A Hero Lives
+7618 Hero Mask
+6432 Miracle Fusion
+6432 Miracle Fusion
+7553 Wrath of Neos
+7553 Wrath of Neos
+7013 Birthright
+4887 Mirror Force
+3729 Neos Spiral Force
+7637 Hero Blast
+9788 Lumenize
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7806 Elemental HERO God Neos
+8129 Elemental HERO Absolute Zero
+9838 Elemental HERO Escuridao
+8592 Elemental Hero Great Tornado
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+9439 Elemental HERO Nova Master
+8866 Elemental HERO Neos Knight
+8866 Elemental HERO Neos Knight
+8866 Elemental HERO Neos Knight
+8122 Elemental HERO Gaia
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+
+[side]  # 0 cards

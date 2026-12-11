@@ -1,0 +1,51 @@
+# RCP462 - Uria in Wonderland 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6565 Raviel, Lord of Phantasms
+6565 Raviel, Lord of Phantasms
+6564 Hamon, Lord of Striking Thunder
+6564 Hamon, Lord of Striking Thunder
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+3765 Lord of Dark Summons
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+3685 Hook the Hidden Knight
+3685 Hook the Hidden Knight
+3685 Hook the Hidden Knight
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+4597 Morphing Jar
+5236 Foolish Burial
+7001 Card Trader
+7001 Card Trader
+7001 Card Trader
+3720 Fallen Paradise
+3720 Fallen Paradise
+4821 Card Destruction
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5980 Monster Gate
+5439 Ordeal of a Traveler
+5439 Ordeal of a Traveler
+5439 Ordeal of a Traveler
+5990 Wall of Revealing Light
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+4989 Call of the Haunted
+7636 Limit Reverse
+
+[extra]  # 3 cards
+7342 Armityle the Chaos Phantom
+7342 Armityle the Chaos Phantom
+7342 Armityle the Chaos Phantom
+
+[side]  # 0 cards

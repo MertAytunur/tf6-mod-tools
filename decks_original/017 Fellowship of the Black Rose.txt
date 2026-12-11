@@ -1,0 +1,63 @@
+# RCP017 - Fellowship of the Black Rose
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7893 Tytannial, Princess of Camellias
+7427 Gigaplant
+7427 Gigaplant
+7666 Gigantic Cephalotus
+7666 Gigantic Cephalotus
+7666 Gigantic Cephalotus
+9448 Blue Rose Dragon
+9448 Blue Rose Dragon
+7143 Botanical Lion
+7143 Botanical Lion
+7143 Botanical Lion
+5485 Lord Poison
+5485 Lord Poison
+5485 Lord Poison
+6654 Dandylion
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+9095 Glow-Up Bulb
+8795 Spore
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8435 Supervise
+8435 Supervise
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+5432 Book of Moon
+7903 Mark of the Rose
+7903 Mark of the Rose
+4910 Giant Trunade
+8218 Overdoom Line
+8218 Overdoom Line
+5114 Torrential Tribute
+4887 Mirror Force
+8074 Wall of Thorns
+8074 Wall of Thorns
+8074 Wall of Thorns
+4989 Call of the Haunted
+3764 Rebirth Judgment
+3764 Rebirth Judgment
+
+[extra]  # 15 cards
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+8818 Splendid Rose
+8818 Splendid Rose
+8818 Splendid Rose
+7668 Queen of Thorns
+7668 Queen of Thorns
+7668 Queen of Thorns
+7737 Magical Android
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

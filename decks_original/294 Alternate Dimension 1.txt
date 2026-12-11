@@ -1,0 +1,63 @@
+# RCP294 - Alternate Dimension 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3618 Masked Knight LV7
+3617 Masked Knight LV5
+3617 Masked Knight LV5
+8516 Koa'ki Meiru Bergzak
+8516 Koa'ki Meiru Bergzak
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5323 Exiled Force
+5323 Exiled Force
+8077 Rose, Warrior of Revenge
+8077 Rose, Warrior of Revenge
+8077 Rose, Warrior of Revenge
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+7178 Necro Gardna
+3616 Masked Knight LV3
+3616 Masked Knight LV3
+3616 Masked Knight LV3
+8344 Solidarity
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4910 Giant Trunade
+4342 Dark Hole
+6133 Level Up!
+6133 Level Up!
+6468 Level Modulation
+5327 The A. Forces
+5327 The A. Forces
+4861 Solemn Judgment
+5114 Torrential Tribute
+9784 Copy Knight
+9784 Copy Knight
+9784 Copy Knight
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+9219 Driven Daredevil
+9219 Driven Daredevil
+9219 Driven Daredevil
+9602 Lavalval Ignis
+9602 Lavalval Ignis
+9602 Lavalval Ignis
+9759 Number 10: Illumiknight
+9759 Number 10: Illumiknight
+9759 Number 10: Illumiknight
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+
+[side]  # 0 cards

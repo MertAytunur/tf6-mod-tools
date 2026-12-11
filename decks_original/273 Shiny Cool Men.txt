@@ -1,0 +1,63 @@
+# RCP273 - Shiny Cool Men
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+9213 Vylon Ohm
+9590 Vylon Stigma
+9589 Vylon Tesseract
+9379 Vylon Hapt
+9379 Vylon Hapt
+9378 Vylon Prism
+9378 Vylon Prism
+9378 Vylon Prism
+9588 Vylon Pentacro
+8907 Vylon Cube
+8907 Vylon Cube
+8907 Vylon Cube
+9377 Vylon Stella
+9377 Vylon Stella
+9376 Vylon Tetrah
+6901 Instant Fusion
+6901 Instant Fusion
+4842 Monster Reborn
+7219 Double Summon
+9397 Vylon Element
+9396 Vylon Component
+9608 Vylon Segment
+9674 Vylon Filament
+9607 Vylon Polytope
+8920 Vylon Material
+8920 Vylon Material
+8920 Vylon Material
+8696 Machina Armored Unit
+5675 My Body as a Shield
+5675 My Body as a Shield
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+4501 Musician King
+4501 Musician King
+4278 Mavelus
+4278 Mavelus
+9394 Vylon Omega
+9394 Vylon Omega
+9393 Vylon Alpha
+9393 Vylon Alpha
+8917 Vylon Epsilon
+8917 Vylon Epsilon
+8916 Vylon Sigma
+8916 Vylon Sigma
+9188 Vylon Delta
+9188 Vylon Delta
+9603 Vylon Disigma
+
+[side]  # 0 cards

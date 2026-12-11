@@ -1,0 +1,48 @@
+# RCP324 - Hyper GoGo!! Tenjin 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7493 Hidden Armory
+7493 Hidden Armory
+7493 Hidden Armory
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4828 Ectoplasmer
+4828 Ectoplasmer
+4828 Ectoplasmer
+5505 Enemy Controller
+5505 Enemy Controller
+5505 Enemy Controller
+5281 Vengeful Bog Spirit
+5281 Vengeful Bog Spirit
+5281 Vengeful Bog Spirit
+4967 Inspection
+4967 Inspection
+4967 Inspection
+4844 Pot of Greed
+4844 Pot of Greed
+4844 Pot of Greed
+5541 Reversal Quiz
+5541 Reversal Quiz
+5541 Reversal Quiz
+5432 Book of Moon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5836 Fuhma Shuriken
+5836 Fuhma Shuriken
+5836 Fuhma Shuriken
+4317 Black Pendant
+4317 Black Pendant
+4317 Black Pendant
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

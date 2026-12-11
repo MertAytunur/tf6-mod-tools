@@ -1,0 +1,60 @@
+# RCP467 - Diablo SA 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7965 Ally of Justice Cosmic Gateway
+7965 Ally of Justice Cosmic Gateway
+7965 Ally of Justice Cosmic Gateway
+7964 Ally of Justice Thunder Armor
+8407 Ally of Justice Omni-Weapon
+8407 Ally of Justice Omni-Weapon
+7826 Ally of Justice Thousand Arms
+7961 Ally of Justice Nullfier
+8813 Ally of Justice Core Destroyer
+8813 Ally of Justice Core Destroyer
+8813 Ally of Justice Core Destroyer
+8409 Ally of Justice Cycle Reader
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+8551 Genex Ally Changer
+8551 Genex Ally Changer
+8112 Ally of Justice Unlimiter
+8112 Ally of Justice Unlimiter
+8112 Ally of Justice Unlimiter
+7825 Ally Salvo
+7825 Ally Salvo
+8344 Solidarity
+5211 Scroll of Bewitchment
+5211 Scroll of Bewitchment
+5211 Scroll of Bewitchment
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4937 Mystic Plasma Zone
+7453 Dark Eruption
+7453 Dark Eruption
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+7570 Allure of Darkness
+5129 Limiter Removal
+5622 Rivalry of Warlords
+7934 Gozen Match
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 12 cards
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

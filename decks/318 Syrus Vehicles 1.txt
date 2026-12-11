@@ -1,0 +1,60 @@
+# RCP318 - Syrus' Vehicles 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6735 Expressroid
+6735 Expressroid
+6735 Expressroid
+6738 Submarineroid
+6738 Submarineroid
+6738 Submarineroid
+6386 Steamroid
+6386 Steamroid
+6386 Steamroid
+6741 Stealthroid
+6741 Stealthroid
+6743 Truckroid
+6743 Truckroid
+6387 Drillroid
+6387 Drillroid
+6387 Drillroid
+6385 Gyroid
+6385 Gyroid
+6385 Gyroid
+5505 Enemy Controller
+5505 Enemy Controller
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+6511 Pot of Avarice
+6398 Power Bond
+6398 Power Bond
+6748 Vehicroid Connection Zone
+6748 Vehicroid Connection Zone
+6748 Vehicroid Connection Zone
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+6782 Future Fusion
+4837 Polymerization
+5129 Limiter Removal
+6747 Supercharge
+6747 Supercharge
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+9402 Barbaroid, the Ultimate Battle Machine
+9402 Barbaroid, the Ultimate Battle Machine
+9402 Barbaroid, the Ultimate Battle Machine
+6835 Super Vehicroid - Stealth Union
+6835 Super Vehicroid - Stealth Union
+6835 Super Vehicroid - Stealth Union
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+6394 Steam Gyroid
+6394 Steam Gyroid
+6394 Steam Gyroid
+
+[side]  # 0 cards

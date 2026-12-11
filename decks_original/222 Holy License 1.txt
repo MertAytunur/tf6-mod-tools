@@ -1,0 +1,48 @@
+# RCP222 - Holy License 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8139 Dark Voltanis
+8139 Dark Voltanis
+8139 Dark Voltanis
+6410 Van'Dalgyon the Dark Dragon Lord
+6410 Van'Dalgyon the Dark Dragon Lord
+6410 Van'Dalgyon the Dark Dragon Lord
+3743 Scab Scar Knight
+3743 Scab Scar Knight
+3743 Scab Scar Knight
+7561 Dark Grepher
+7561 Dark Grepher
+7561 Dark Grepher
+3685 Hook the Hidden Knight
+3685 Hook the Hidden Knight
+3685 Hook the Hidden Knight
+5526 Spirit Reaper
+5526 Spirit Reaper
+4108 Mask of Darkness
+4108 Mask of Darkness
+4108 Mask of Darkness
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4342 Dark Hole
+9010 Chivalry
+3643 Wiretap
+3643 Wiretap
+5114 Torrential Tribute
+9547 Debunk
+4887 Mirror Force
+6217 Divine Wrath
+4863 Seven Tools of the Bandit
+7383 Hero's Rule 2
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+4862 Magic Jammer
+5133 Magic Drain
+7470 Dark Illusion
+7470 Dark Illusion
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

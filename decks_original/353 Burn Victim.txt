@@ -1,0 +1,48 @@
+# RCP353 - Burn Victim
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+6000 Marshmallon
+4597 Morphing Jar
+7581 Arcana Force 0 - The Fool
+9476 Mystic Piper
+9476 Mystic Piper
+9476 Mystic Piper
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+6904 Chain Strike
+6904 Chain Strike
+6669 Misfortune
+6669 Misfortune
+6669 Misfortune
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+4956 Ceasefire
+5124 Magic Cylinder
+5124 Magic Cylinder
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+8356 Fairy Wind
+8356 Fairy Wind
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,60 @@
+# RCP340 - Hero of My Dreams 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+6784 Elemental Hero Stratos
+6784 Elemental Hero Stratos
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6770 Neo-Spacian Grand Mole
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+7445 Super Polymerization
+4910 Giant Trunade
+7004 Skyscraper 2 - Hero City
+7004 Skyscraper 2 - Hero City
+6432 Miracle Fusion
+5914 Compulsory Evacuation Device
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 12 cards
+8129 Elemental HERO Absolute Zero
+8129 Elemental HERO Absolute Zero
+9838 Elemental HERO Escuridao
+9838 Elemental HERO Escuridao
+8592 Elemental Hero Great Tornado
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+9439 Elemental HERO Nova Master
+9439 Elemental HERO Nova Master
+8122 Elemental HERO Gaia
+8122 Elemental HERO Gaia
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP206 - Chaotic Logic 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7421 Dark Armed Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+7246 Herald of Creation
+7246 Herald of Creation
+7246 Herald of Creation
+7561 Dark Grepher
+7561 Dark Grepher
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+7148 Prometheus, King of the Shadows
+7148 Prometheus, King of the Shadows
+7148 Prometheus, King of the Shadows
+7178 Necro Gardna
+6980 D.D. Crow
+5236 Foolish Burial
+7452 The Beginning of the End
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4937 Mystic Plasma Zone
+7453 Dark Eruption
+6511 Pot of Avarice
+7570 Allure of Darkness
+5133 Magic Drain
+5133 Magic Drain
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+7470 Dark Illusion
+7470 Dark Illusion
+7469 Dark Spirit Art - Greed
+7469 Dark Spirit Art - Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

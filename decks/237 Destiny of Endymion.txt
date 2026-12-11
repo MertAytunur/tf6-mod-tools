@@ -1,0 +1,48 @@
+# RCP237 - Destiny of Endymion
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6170 Silent Magician LV8
+6170 Silent Magician LV8
+7574 Honest
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+8754 Alchemist of Black Spells)
+8754 Alchemist of Black Spells)
+6167 Silent Magician LV4
+6167 Silent Magician LV4
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6400 Summoner Monk
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+9778 One Day of Peace
+9778 One Day of Peace
+7001 Card Trader
+7001 Card Trader
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+7389 Hand Destruction
+4354 Swords of Revealing Light
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+6135 The Graveyard in the Fourth Dimension
+6133 Level Up!
+6133 Level Up!
+5546 Disturbance Strategy
+5668 Pitch-Black Power Stone
+5668 Pitch-Black Power Stone
+7010 The Transmigration Prophecy
+7636 Limit Reverse
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

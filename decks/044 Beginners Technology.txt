@@ -1,0 +1,63 @@
+# RCP044 - Beginner's Technology
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9492 T.G. Rush Rhino
+9492 T.G. Rush Rhino
+9489 T.G. Jet Falcon
+9489 T.G. Jet Falcon
+9491 T.G. Warwolf
+9491 T.G. Warwolf
+9490 T.G. Catapult Dragon
+9490 T.G. Catapult Dragon
+9488 T.G. Striker
+9488 T.G. Striker
+3484 T.G. Metal Skeleton
+3484 T.G. Metal Skeleton
+3485 T.G. Gear Zombie
+3485 T.G. Gear Zombie
+9487 T.G. Cyber Magician
+9487 T.G. Cyber Magician
+3486 T.G. Drill Fish
+3486 T.G. Drill Fish
+9493 Buster Blaster
+9493 Buster Blaster
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+9525 TGX300
+9525 TGX300
+9525 TGX300
+9524 TGX1-HL
+9524 TGX1-HL
+4910 Giant Trunade
+4342 Dark Hole
+4887 Mirror Force
+3694 Double Type Rescue
+9540 TG-SX1
+9540 TG-SX1
+9539 TGX3-DX2
+9539 TGX3-DX2
+9541 TG1-EM1
+9541 TG1-EM1
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9514 T.G. Halberd Cannon
+9514 T.G. Halberd Cannon
+9513 T.G. Blade Blaster
+9513 T.G. Blade Blaster
+9554 T.G. Hyper Librarian
+9554 T.G. Hyper Librarian
+9554 T.G. Hyper Librarian
+9512 T.G. Power Gladiator
+9512 T.G. Power Gladiator
+9512 T.G. Power Gladiator
+9511 T.G. Wonder Magician
+9511 T.G. Wonder Magician
+9511 T.G. Wonder Magician
+9510 T.G. Recipro Dragonfly
+9510 T.G. Recipro Dragonfly
+
+[side]  # 0 cards

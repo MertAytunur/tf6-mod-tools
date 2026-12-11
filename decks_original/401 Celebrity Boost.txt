@@ -1,0 +1,50 @@
+# RCP401 - Celebrity Boost
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+5380 Hino-Kagu-Tsuchi
+6558 Gorz the Emissary of Darkness
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+6610 Sand Moth
+6610 Sand Moth
+6879 Snipe Hunter
+6879 Snipe Hunter
+5059 Gearfried the Iron Knight
+5059 Gearfried the Iron Knight
+5323 Exiled Force
+4054 Sangan
+5526 Spirit Reaper
+6654 Dandylion
+6000 Marshmallon
+6603 Treeborn Frog
+6603 Treeborn Frog
+5505 Enemy Controller
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5432 Book of Moon
+5389 Smoke Grenade of the Thief
+5389 Smoke Grenade of the Thief
+5217 Lightning Vortex
+5914 Compulsory Evacuation Device
+5396 Blast with Chain
+5396 Blast with Chain
+5210 Jar of Greed
+5210 Jar of Greed
+5544 Raigeki Break
+5544 Raigeki Break
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

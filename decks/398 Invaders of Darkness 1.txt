@@ -1,0 +1,56 @@
+# RCP398 - Invaders of Darkness 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 48 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6646 Helios - The Primordial Sun
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+6075 Necroface
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+4914 Banisher of the Light
+4914 Banisher of the Light
+5822 D.D. Scout Plane
+5822 D.D. Scout Plane
+5822 D.D. Scout Plane
+4568 Needle Worm
+4568 Needle Worm
+7413 Cyber Valley
+7413 Cyber Valley
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5850 Soul Absorption
+5850 Soul Absorption
+5850 Soul Absorption
+4857 Soul Release
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+7570 Allure of Darkness
+6054 Level Limit - Area B
+6078 Return from the Different Dimension
+6681 Elemental Absorber
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+6283 D.D. Dynamite
+6283 D.D. Dynamite
+6283 D.D. Dynamite
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

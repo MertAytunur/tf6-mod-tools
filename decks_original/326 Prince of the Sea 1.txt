@@ -1,0 +1,48 @@
+# RCP326 - Prince of the Sea 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7434 Superancient Deepsea King Coelacanth
+5896 Orca Mega-Fortress of Darkness
+5896 Orca Mega-Fortress of Darkness
+5896 Orca Mega-Fortress of Darkness
+9581 Rage of Deep Sea
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7336 Abyssal Kingshark
+8599 Metabo-Shark
+8599 Metabo-Shark
+7663 Oyster Meister
+7663 Oyster Meister
+5894 Torpedo Fish
+5894 Torpedo Fish
+5894 Torpedo Fish
+9038 Nimble Sunfish
+9038 Nimble Sunfish
+9038 Nimble Sunfish
+5897 Cannonball Spear Shellfish
+5897 Cannonball Spear Shellfish
+6137 Big Wave Small Wave
+6137 Big Wave Small Wave
+8493 Moray of Greed
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+4842 Monster Reborn
+5537 Terraforming
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+6511 Pot of Avarice
+4910 Giant Trunade
+9666 Surface
+9666 Surface
+9666 Surface
+9681 Poseidon Wave
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

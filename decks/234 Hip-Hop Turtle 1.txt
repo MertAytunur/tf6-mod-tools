@@ -1,0 +1,48 @@
+# RCP234 - Hip-Hop Turtle 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4524 Boulder Tortoise
+4524 Boulder Tortoise
+4455 30,000-Year White Turtle
+5146 Island Turtle
+5146 Island Turtle
+5146 Island Turtle
+9506 Jar Turtle
+9506 Jar Turtle
+9506 Jar Turtle
+9441 Gem-Turtle
+9441 Gem-Turtle
+9441 Gem-Turtle
+7075 Crystal Beast Emerald Tortoise
+7075 Crystal Beast Emerald Tortoise
+7075 Crystal Beast Emerald Tortoise
+8808 Testudo erat Numen
+8808 Testudo erat Numen
+8808 Testudo erat Numen
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+5355 Shrink
+5355 Shrink
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4811 Shield & Sword
+4811 Shield & Sword
+4811 Shield & Sword
+3635 Trick Battle
+3635 Trick Battle
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+9140 D2 Shield
+9140 D2 Shield
+8691 Inverse Universe
+8691 Inverse Universe
+8691 Inverse Universe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

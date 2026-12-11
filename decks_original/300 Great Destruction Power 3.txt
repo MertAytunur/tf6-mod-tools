@@ -1,0 +1,48 @@
+# RCP300 - Great Destruction Power 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5860 Chaos Emperor Dragon - Envoy of the End
+5860 Chaos Emperor Dragon - Envoy of the End
+5833 Chaos Sorcerer
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7423 Armageddon Knight
+7423 Armageddon Knight
+7246 Herald of Creation
+7246 Herald of Creation
+7246 Herald of Creation
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+4054 Sangan
+5526 Spirit Reaper
+5526 Spirit Reaper
+6000 Marshmallon
+5375 Yata-Garasu
+5375 Yata-Garasu
+5375 Yata-Garasu
+6941 Burial from a Different Dimension
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+4821 Card Destruction
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+9008 Solemn Warning
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

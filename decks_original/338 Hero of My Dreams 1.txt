@@ -1,0 +1,63 @@
+# RCP338 - Hero of My Dreams 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6477 Elemental Hero Bladedge
+6477 Elemental Hero Bladedge
+6527 Elemental Hero Necroshade
+6312 Elemental HERO Clayman
+6312 Elemental HERO Clayman
+6313 Elemental HERO Sparkman
+6313 Elemental HERO Sparkman
+7105 Elemental HERO Captain Gold
+7105 Elemental HERO Captain Gold
+6393 Elemental HERO Bubbleman
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6311 Elemental HERO Burstinatrix
+6310 Elemental HERO Avian
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6671 H - Heated Heart
+6674 O - Oversoul
+3755 Battle Fusion
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+3754 Burst Impact
+7161 Fifth Hope
+6399 Skyscraper
+6399 Skyscraper
+6432 Miracle Fusion
+6432 Miracle Fusion
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+5118 De-Fusion
+6356 Hero Signal
+6356 Hero Signal
+
+[extra]  # 15 cards
+6639 Elemental Hero Electrum
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6487 Elemental Hero Tempest
+7252 Elemental HERO Plasma Vice
+6643 Elemental Hero Wild Wingman
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6345 Elemental HERO Thunder Giant
+7176 Elemental HERO Darkbright
+6344 Elemental HERO Flame Wingman
+6344 Elemental HERO Flame Wingman
+6529 Elemental Hero Mudballman
+6486 Elemental Hero Rampart Blaster
+6657 Elemental Hero Mariner
+
+[side]  # 0 cards

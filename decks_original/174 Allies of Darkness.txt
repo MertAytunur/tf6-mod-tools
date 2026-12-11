@@ -1,0 +1,63 @@
+# RCP174 - Allies of Darkness
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7419 The Dark Creator
+7419 The Dark Creator
+7419 The Dark Creator
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+8711 Genex Ally Crusher
+8711 Genex Ally Crusher
+8546 Genex Ally Duradark
+8546 Genex Ally Duradark
+8546 Genex Ally Duradark
+4742 Blast Sphere
+4742 Blast Sphere
+8000 Trap Reactor・Y FI
+8000 Trap Reactor・Y FI
+8409 Ally of Justice Cycle Reader
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+8001 Black Salvo
+8001 Black Salvo
+8001 Black Salvo
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+4342 Dark Hole
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+7570 Allure of Darkness
+5129 Limiter Removal
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8035 Dark Strike Fighter
+8035 Dark Strike Fighter
+8035 Dark Strike Fighter
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+9577 Grenosaurus
+9660 Leviaair the Sea Dragon
+9660 Leviaair the Sea Dragon
+9657 Submersible Carrier Aeroshark
+9658 Number 34: Terror-Byte
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+
+[side]  # 0 cards

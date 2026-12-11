@@ -1,0 +1,54 @@
+# RCP092 - Lost Superego
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8461 Earthbound Immortal Wiraqocha Rasca
+8630 Oracle of the Sun
+8630 Oracle of the Sun
+8630 Oracle of the Sun
+8633 Apocatequil
+8633 Apocatequil
+8633 Apocatequil
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+8631 Fire Ant Ascator
+8631 Fire Ant Ascator
+8631 Fire Ant Ascator
+4054 Sangan
+3647 Dark Tuner Dark Goddess Witaka
+3647 Dark Tuner Dark Goddess Witaka
+8632 Weeping Idol
+8632 Weeping Idol
+8634 Supay
+8634 Supay
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+5432 Book of Moon
+4910 Giant Trunade
+4342 Dark Hole
+8679 Offering to the Immortals
+8679 Offering to the Immortals
+5114 Torrential Tribute
+8681 Call of the Reaper
+8681 Call of the Reaper
+4887 Mirror Force
+8680 Destruct Potion
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+3499 Passion of Baimasse
+8678 Meteor Flare
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+8653 Sun Dragon Inti
+8653 Sun Dragon Inti
+8653 Sun Dragon Inti
+8654 Moon Dragon Quilla
+3649 Moon Dragon Quilla
+3649 Moon Dragon Quilla
+
+[side]  # 0 cards

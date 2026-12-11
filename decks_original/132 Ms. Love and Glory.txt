@@ -1,0 +1,48 @@
+# RCP132 - Ms. Love and Glory
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8386 Darklord Desire
+8283 Archlord Kristya
+8283 Archlord Kristya
+8287 Darklord Asmodeus
+8287 Darklord Asmodeus
+8288 Darklord Superbia
+8288 Darklord Superbia
+7562 Darklord Zerato
+7562 Darklord Zerato
+7562 Darklord Zerato
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+7571 Athena
+7571 Athena
+7571 Athena
+8289 Darklord Edeh Arae
+5209 Marie the Fallen One
+7352 Nurse Reficule the Fallen One
+7572 Hecatrice
+7572 Hecatrice
+7572 Hecatrice
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+5432 Book of Moon
+5537 Terraforming
+5537 Terraforming
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

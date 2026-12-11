@@ -1,0 +1,57 @@
+# RCP460 - Hell Kaiser Junior 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9041 Malefic Cyber End Dragon
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+7423 Armageddon Knight
+7423 Armageddon Knight
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+4054 Sangan
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5537 Terraforming
+5537 Terraforming
+4812 Graceful Charity
+7904 Black Garden
+7904 Black Garden
+7904 Black Garden
+4342 Dark Hole
+6782 Future Fusion
+6782 Future Fusion
+5129 Limiter Removal
+9008 Solemn Warning
+9008 Solemn Warning
+4667 Crush Card Virus
+4667 Crush Card Virus
+4667 Crush Card Virus
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 9 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+
+[side]  # 0 cards

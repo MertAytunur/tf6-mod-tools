@@ -1,0 +1,57 @@
+# RCP070 - Loki's Power
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9306 Svartalf of the Nordic Alfar
+9306 Svartalf of the Nordic Alfar
+9306 Svartalf of the Nordic Alfar
+9302 Guldfaxe of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+9450 Vanadis of the Nordic Ascendant
+9450 Vanadis of the Nordic Ascendant
+9450 Vanadis of the Nordic Ascendant
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+9304 Tanngnjostr of the Nordic Beasts
+9304 Tanngnjostr of the Nordic Beasts
+9304 Tanngnjostr of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+9308 Valkyrie of the Nordic Ascendan
+9308 Valkyrie of the Nordic Ascendan
+9308 Valkyrie of the Nordic Ascendan
+4842 Monster Reborn
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4354 Swords of Revealing Light
+9008 Solemn Warning
+9008 Solemn Warning
+9364 Gleipnir, the Fetters of Fenrir
+9364 Gleipnir, the Fetters of Fenrir
+9364 Gleipnir, the Fetters of Fenrir
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+3489 Gjallarhorn
+3489 Gjallarhorn
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 9 cards
+9329 Thor, Lord of the Aesir
+9329 Thor, Lord of the Aesir
+9329 Thor, Lord of the Aesir
+9330 Loki, Lord of the Aesir
+9330 Loki, Lord of the Aesir
+9330 Loki, Lord of the Aesir
+9331 Odin, Father of the Aesir
+9331 Odin, Father of the Aesir
+9331 Odin, Father of the Aesir
+
+[side]  # 0 cards

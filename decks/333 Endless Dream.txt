@@ -1,0 +1,48 @@
+# RCP333 - Endless Dream
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9562 The Supremacy Sun
+8396 Jurrac Titano
+9729 Galaxy-Eyes Photon Dragon
+6176 The Creator
+8891 Blizzard Princess
+7343 White Night Dragon
+5899 Guardian Angel Joan
+9454 Chaos Hunter
+9197 Troposphere
+9197 Troposphere
+9751 Fenghuang
+9751 Fenghuang
+8967 Ambitious Gofer
+9711 Endless Decay
+9711 Endless Decay
+5526 Spirit Reaper
+5526 Spirit Reaper
+6654 Dandylion
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4663 Megamorph
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+5978 Mystik Wok
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4887 Mirror Force
+5994 Draining Shield
+5994 Draining Shield
+7463 Rainbow Life
+7463 Rainbow Life
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

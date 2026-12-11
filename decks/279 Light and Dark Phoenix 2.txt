@@ -1,0 +1,48 @@
+# RCP279 - Light and Dark Phoenix 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7411 Yubel - The Ultimate Nightmare
+7410 Yubel - Terror Incarnate
+7410 Yubel - Terror Incarnate
+7409 Yubel
+7409 Yubel
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+8374 Hardened Armed Dragon
+4054 Sangan
+5526 Spirit Reaper
+5526 Spirit Reaper
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5114 Torrential Tribute
+4887 Mirror Force
+8845 Damage Gate
+6582 Damage Condenser
+6582 Damage Condenser
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

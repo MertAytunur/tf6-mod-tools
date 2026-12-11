@@ -1,0 +1,63 @@
+# RCP031 - Ancient Holiness
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3598 Armored White Bear
+3598 Armored White Bear
+3598 Armored White Bear
+9566 Speed Bird
+9566 Speed Bird
+9566 Speed Bird
+6000 Marshmallon
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+9646 Saambell the Summoner
+9646 Saambell the Summoner
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8292 Kuribon
+8292 Kuribon
+8292 Kuribon
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5743 Soul Taker
+5743 Soul Taker
+5743 Soul Taker
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7234 Gift Card
+7234 Gift Card
+7234 Gift Card
+4694 Bad Reaction to Simochi
+4694 Bad Reaction to Simochi
+4694 Bad Reaction to Simochi
+4887 Mirror Force
+5124 Magic Cylinder
+5124 Magic Cylinder
+9680 Asleep at the Switch
+
+[extra]  # 15 cards
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+7737 Magical Android
+7737 Magical Android
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+
+[side]  # 0 cards

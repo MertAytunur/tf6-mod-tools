@@ -1,0 +1,51 @@
+# RCP428 - Dragun Born 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+9729 Galaxy-Eyes Photon Dragon
+9729 Galaxy-Eyes Photon Dragon
+9729 Galaxy-Eyes Photon Dragon
+9046 Dragunity Arma Leyvaten
+9046 Dragunity Arma Leyvaten
+9046 Dragunity Arma Leyvaten
+6821 Light and Darkness Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+8143 Totem Dragon
+8143 Totem Dragon
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+5906 Dimension Fusion
+5906 Dimension Fusion
+4842 Monster Reborn
+5537 Terraforming
+5537 Terraforming
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+6782 Future Fusion
+6782 Future Fusion
+6782 Future Fusion
+9049 Dragon Ravine
+9049 Dragon Ravine
+9049 Dragon Ravine
+4861 Solemn Judgment
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 3 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+
+[side]  # 0 cards

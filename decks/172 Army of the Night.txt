@@ -1,0 +1,54 @@
+# RCP172 - Army of the Night
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8308 Earthbound Immortal Chacu Challhua
+8308 Earthbound Immortal Chacu Challhua
+3646 Dark Tuner Doom Submarine
+3646 Dark Tuner Doom Submarine
+7999 Giant Bomber Air Raid
+7998 Summon Reactor・SK
+7998 Summon Reactor・SK
+4518 Cannon Soldier
+8000 Trap Reactor・Y FI
+8000 Trap Reactor・Y FI
+8000 Trap Reactor・Y FI
+8001 Black Salvo
+8001 Black Salvo
+8002 Spell Reactor・RE
+8002 Spell Reactor・RE
+3791 Diving Exploder
+3791 Diving Exploder
+8305 Darksea Float
+8304 Darksea Rescue
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+8042 Star Blast
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+5129 Limiter Removal
+5114 Torrential Tribute
+3792 Basara
+8066 Fake Explosion
+8066 Fake Explosion
+6544 The Grave of Enkindling
+6544 The Grave of Enkindling
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+3648 Dark Flattop
+3648 Dark Flattop
+9218 Dark Flattop
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+
+[side]  # 0 cards

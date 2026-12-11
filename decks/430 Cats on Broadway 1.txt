@@ -1,0 +1,63 @@
+# RCP430 - Cats on Broadway 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+5661 Des Koala
+8964 Lock Cat
+5667 Dark Cat with White Tail
+5667 Dark Cat with White Tail
+9744 Wind-Up Kitten
+9744 Wind-Up Kitten
+9744 Wind-Up Kitten
+8812 Key Mouse
+8812 Key Mouse
+8812 Key Mouse
+5665 Cat's Ear Tribe
+5665 Cat's Ear Tribe
+5665 Cat's Ear Tribe
+8555 The Fabled Catsith
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+8494 Spiritual Forest
+8494 Spiritual Forest
+8494 Spiritual Forest
+4905 Rush Recklessly
+4905 Rush Recklessly
+4910 Giant Trunade
+8370 A Major Upset
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4887 Mirror Force
+9785 Holy Armor -Mirror Mail-
+9785 Holy Armor -Mirror Mail-
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+9211 Super Rush Recklessly
+9211 Super Rush Recklessly
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+9248 Grizzly, the Red Star Beast
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+9604 Evigishki Merrowgeist
+9604 Evigishki Merrowgeist
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+
+[side]  # 0 cards

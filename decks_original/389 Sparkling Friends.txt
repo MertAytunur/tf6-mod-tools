@@ -1,0 +1,63 @@
+# RCP389 - Sparkling Friends
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9372 Gem-Knight Crystal
+8893 Gem-Knight Garnet
+8893 Gem-Knight Garnet
+8894 Gem-Knight Sapphire
+8894 Gem-Knight Sapphire
+8895 Gem-Knight Tourmaline
+9441 Gem-Turtle
+9441 Gem-Turtle
+9583 Gem-Knight Iolite
+9583 Gem-Knight Iolite
+9583 Gem-Knight Iolite
+8896 Gem-Knight Alexandrite
+8896 Gem-Knight Alexandrite
+9584 Gem-Knight Amber
+9584 Gem-Knight Amber
+9584 Gem-Knight Amber
+9212 Gem-Knight Emerald
+8897 Gem-Armadillo
+8897 Gem-Armadillo
+9582 Gem-Knight Obsidian
+9582 Gem-Knight Obsidian
+6941 Burial from a Different Dimension
+8918 Gem-Knight Fusion
+8918 Gem-Knight Fusion
+8918 Gem-Knight Fusion
+8435 Supervise
+8435 Supervise
+9606 Particle Fusion
+4342 Dark Hole
+6782 Future Fusion
+6129 Dark Factor of Mass Production
+6129 Dark Factor of Mass Production
+5217 Lightning Vortex
+9399 Pyroxene Fusion
+8921 Gem-Enhancement
+8921 Gem-Enhancement
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+4962 Magical Hats
+
+[extra]  # 15 cards
+9598 Gem-Knight Amethyst
+9598 Gem-Knight Amethyst
+9391 Gem-Knight Prism Aura
+9391 Gem-Knight Prism Aura
+9391 Gem-Knight Prism Aura
+9390 Gem-Knight Citrine
+9390 Gem-Knight Citrine
+8912 Gem-Knight Aquamarine
+8912 Gem-Knight Aquamarine
+8913 Gem-Knight Topaz
+8911 Gem-Knight Ruby
+8911 Gem-Knight Ruby
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP287 - Special Moments 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6388 UFOroid
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+4529 The Bistro Butcher
+4529 The Bistro Butcher
+4529 The Bistro Butcher
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+4027 Exodia the Forbidden One
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+5162 Creature Swap
+5162 Creature Swap
+6437 Shien's Spy
+6437 Shien's Spy
+6437 Shien's Spy
+5168 Mystic Box
+5168 Mystic Box
+5168 Mystic Box
+7389 Hand Destruction
+7389 Hand Destruction
+7389 Hand Destruction
+6511 Pot of Avarice
+4910 Giant Trunade
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

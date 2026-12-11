@@ -1,0 +1,48 @@
+# RCP419 - Holy Force 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7590 Arcana Force EX - The Dark Ruler
+7590 Arcana Force EX - The Dark Ruler
+7344 Arcana Force Ex - the Light Ruler
+7344 Arcana Force Ex - the Light Ruler
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+7278 Cloudian - Acid Cloud
+7278 Cloudian - Acid Cloud
+7280 Cloudian - Altus
+7280 Cloudian - Altus
+7279 Cloudian - Cirrostratus
+7279 Cloudian - Cirrostratus
+7613 Cloudian - Storm Dragon
+7613 Cloudian - Storm Dragon
+7281 Cloudian - Turbulence
+7281 Cloudian - Turbulence
+7277 Cloudian - Smoke Ball
+7277 Cloudian - Smoke Ball
+7277 Cloudian - Smoke Ball
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+7305 Cloudian Squall
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5537 Terraforming
+5537 Terraforming
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7304 Fog Control
+7304 Fog Control
+5114 Torrential Tribute
+7316 Updraft
+6142 Spirit Barrier
+6142 Spirit Barrier
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

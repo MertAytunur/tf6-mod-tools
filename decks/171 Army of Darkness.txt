@@ -1,0 +1,54 @@
+# RCP171 - Army of Darkness
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8308 Earthbound Immortal Chacu Challhua
+8308 Earthbound Immortal Chacu Challhua
+7999 Giant Bomber Air Raid
+7998 Summon Reactor・SK
+7998 Summon Reactor・SK
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+4742 Blast Sphere
+4742 Blast Sphere
+8000 Trap Reactor・Y FI
+8000 Trap Reactor・Y FI
+6939 Card Trooper
+6939 Card Trooper
+8001 Black Salvo
+8001 Black Salvo
+8002 Spell Reactor・RE
+8002 Spell Reactor・RE
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+8066 Fake Explosion
+8066 Fake Explosion
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+9218 Dark Flattop
+9218 Dark Flattop
+9218 Dark Flattop
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+
+[side]  # 0 cards

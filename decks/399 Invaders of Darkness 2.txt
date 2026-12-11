@@ -1,0 +1,51 @@
+# RCP399 - Invaders of Darkness 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9387 Steelswarm Longhorn
+9387 Steelswarm Longhorn
+9177 Steelswarm Caucastag
+9176 Steelswarm Girastag
+9175 Steelswarm Moth
+9175 Steelswarm Moth
+9174 Steelswarm Mantis
+9174 Steelswarm Mantis
+9172 Steelswarm Gatekeeper
+9172 Steelswarm Gatekeeper
+9173 Steelswarm Caller
+9173 Steelswarm Caller
+9384 Steelswarm Genesoid
+9384 Steelswarm Genesoid
+9170 Steelswarm Cell
+9170 Steelswarm Cell
+9170 Steelswarm Cell
+7151 Recurring Nightmare
+7151 Recurring Nightmare
+7151 Recurring Nightmare
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+9184 First Step Towards Infestation
+9184 First Step Towards Infestation
+4910 Giant Trunade
+7570 Allure of Darkness
+7754 Graceful Revival
+7754 Graceful Revival
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+7400 Dimensional Prison
+7400 Dimensional Prison
+9401 Means of Infestation
+9401 Means of Infestation
+9187 Infestation Wave
+9187 Infestation Wave
+4887 Mirror Force
+4851 Ultimate Offering
+4851 Ultimate Offering
+
+[extra]  # 3 cards
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+
+[side]  # 0 cards

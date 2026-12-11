@@ -1,0 +1,63 @@
+# RCP162 - Mysterious Satsifaction
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7370 Imprisoned Queen Archfiend
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7110 Archfiend General
+7110 Archfiend General
+7110 Archfiend General
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+6400 Summoner Monk
+6400 Summoner Monk
+6400 Summoner Monk
+9378 Vylon Prism
+9378 Vylon Prism
+9378 Vylon Prism
+7708 Dark Resonator
+7708 Dark Resonator
+7849 Plaguespreader Zombie
+4901 Delinquent Duo
+4901 Delinquent Duo
+4901 Delinquent Duo
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+4910 Giant Trunade
+5791 Pandemonium
+5791 Pandemonium
+5786 Falling Down
+5786 Falling Down
+5786 Falling Down
+5114 Torrential Tribute
+4887 Mirror Force
+5796 Archfiend's Roar
+5796 Archfiend's Roar
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+8332 Archfiend Zombie-Skull
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

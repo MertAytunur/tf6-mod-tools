@@ -1,0 +1,48 @@
+# RCP123 - Cynical Sneer
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3680 Skiel Attack 5
+3681 Skiel Carrier 5
+9484 Machine Imperial Soldier Skiel Ein
+9484 Machine Imperial Soldier Skiel Ein
+9484 Machine Imperial Soldier Skiel Ein
+6589 Adhesive Explosive
+6589 Adhesive Explosive
+3678 Skiel Attack 3
+3679 Skiel Carrier 3
+3665 Machine Emperor Skiel ∞
+9266 Machine Emperor Skiel ∞
+9266 Machine Emperor Skiel ∞
+3658 Sky Core
+3658 Sky Core
+3658 Sky Core
+3667 Skiel Attack
+3668 Skiel Guard
+3669 Skiel Carrier
+3666 Skiel Top
+8344 Solidarity
+8344 Solidarity
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+4342 Dark Hole
+5129 Limiter Removal
+8197 One for One
+5114 Torrential Tribute
+3701 Convert Ghost
+8230 Grave of the Super Ancient Organism
+8230 Grave of the Super Ancient Organism
+3695 Twin Vortex
+3695 Twin Vortex
+3699 Divergence
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

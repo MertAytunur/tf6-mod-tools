@@ -1,0 +1,63 @@
+# RCP175 - 2,000 Year-Old Dark Beast
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8307 Earthbound Immortal Cusillu
+8307 Earthbound Immortal Cusillu
+8377 King of the Beasts
+8377 King of the Beasts
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+8376 Beast Striker
+8376 Beast Striker
+8376 Beast Striker
+8584 Ape Fighter
+8584 Ape Fighter
+8584 Ape Fighter
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+8587 Ape Magician
+8587 Ape Magician
+7849 Plaguespreader Zombie
+8375 Moja
+8375 Moja
+8105 Genex Recycled
+8585 Closed Forest
+8585 Closed Forest
+8585 Closed Forest
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+5114 Torrential Tribute
+3650 Cursed Prison
+3650 Cursed Prison
+3650 Cursed Prison
+4887 Mirror Force
+8586 Roaring Earth
+8586 Roaring Earth
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+8605 Zeman the Ape King
+8605 Zeman the Ape King
+8605 Zeman the Ape King
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+
+[side]  # 0 cards

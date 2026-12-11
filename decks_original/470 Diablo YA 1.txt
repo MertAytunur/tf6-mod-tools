@@ -1,0 +1,60 @@
+# RCP470 - Diablo YA 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7826 Ally of Justice Thousand Arms
+7826 Ally of Justice Thousand Arms
+7826 Ally of Justice Thousand Arms
+8408 Ally of Justice Quarantine
+8408 Ally of Justice Quarantine
+8408 Ally of Justice Quarantine
+7961 Ally of Justice Nullfier
+7961 Ally of Justice Nullfier
+7961 Ally of Justice Nullfier
+8813 Ally of Justice Core Destroyer
+8813 Ally of Justice Core Destroyer
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+8551 Genex Ally Changer
+8551 Genex Ally Changer
+8551 Genex Ally Changer
+8112 Ally of Justice Unlimiter
+8112 Ally of Justice Unlimiter
+8112 Ally of Justice Unlimiter
+7825 Ally Salvo
+7825 Ally Salvo
+5211 Scroll of Bewitchment
+5211 Scroll of Bewitchment
+8836 Leeching the Light
+8836 Leeching the Light
+8836 Leeching the Light
+7453 Dark Eruption
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+7570 Allure of Darkness
+5129 Limiter Removal
+4861 Solemn Judgment
+4851 Ultimate Offering
+4851 Ultimate Offering
+4851 Ultimate Offering
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+7349 Dark Bribe
+
+[extra]  # 12 cards
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7973 Ally of Justice Field Marshal
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+7836 Ally of Justice Light Gazer
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

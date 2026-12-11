@@ -1,0 +1,54 @@
+# RCP252 - Wolf Fang Fist 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+6961 Frostosaurus
+6961 Frostosaurus
+6235 Insect Knight
+6235 Insect Knight
+6235 Insect Knight
+7365 Gladiator Beast Andal
+7365 Gladiator Beast Andal
+7365 Gladiator Beast Andal
+5644 Luster Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6796 Sabersaurus
+6796 Sabersaurus
+6796 Sabersaurus
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+4897 Final Destiny
+4897 Final Destiny
+4897 Final Destiny
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5906 Dimension Fusion
+5906 Dimension Fusion
+5906 Dimension Fusion
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+4354 Swords of Revealing Light
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5849 Reload
+6054 Level Limit - Area B
+5134 Gravity Bind
+
+[extra]  # 6 cards
+9762 Thunder End Dragon
+9762 Thunder End Dragon
+9762 Thunder End Dragon
+9761 Evolzar Laggia
+9761 Evolzar Laggia
+9761 Evolzar Laggia
+
+[side]  # 0 cards

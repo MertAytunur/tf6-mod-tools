@@ -1,0 +1,63 @@
+# RCP027 - Rua's Feelings
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8957 Wattpheasant
+8957 Wattpheasant
+8957 Wattpheasant
+8801 Wattgiraffe
+8801 Wattgiraffe
+8801 Wattgiraffe
+9746 Watt King Cobra
+9746 Watt King Cobra
+9746 Watt King Cobra
+7574 Honest
+8803 Wattwoodpecker
+9322 Wattberyx
+9105 Wattdragonfly
+9105 Wattdragonfly
+9105 Wattdragonfly
+8955 Wattbetta
+9104 Watthopper
+9104 Watthopper
+9104 Watthopper
+8981 Wattcine
+8981 Wattcine
+8981 Wattcine
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+9791 Watt Cancel
+9791 Watt Cancel
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5990 Wall of Revealing Light
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9335 Watthydra
+9335 Watthydra
+9335 Watthydra
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8975 Wattchimera
+8975 Wattchimera
+8975 Wattchimera
+7737 Magical Android
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

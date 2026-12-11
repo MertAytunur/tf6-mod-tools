@@ -1,0 +1,63 @@
+# RCP052 - Questioning!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+3631 Gate Defender
+3631 Gate Defender
+3631 Gate Defender
+4764 Big Shield Gardna
+4764 Big Shield Gardna
+4764 Big Shield Gardna
+6333 Mid Shield Gardna
+6333 Mid Shield Gardna
+6333 Mid Shield Gardna
+7713 Gonogo
+7713 Gonogo
+7713 Gonogo
+8170 Torapart
+8170 Torapart
+8170 Torapart
+5755 Unity
+5755 Unity
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+5187 Dark Arena
+5187 Dark Arena
+5187 Dark Arena
+3643 Wiretap
+3644 Discord Counter
+3644 Discord Counter
+3632 Defender's Mind
+3632 Defender's Mind
+3632 Defender's Mind
+7918 Battle Mania
+7918 Battle Mania
+7918 Battle Mania
+3645 Terminal Countdown
+4989 Call of the Haunted
+8691 Inverse Universe
+
+[extra]  # 15 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+
+[side]  # 0 cards

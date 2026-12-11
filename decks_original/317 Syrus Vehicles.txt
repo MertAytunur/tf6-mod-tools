@@ -1,0 +1,48 @@
+# RCP317 - Syrus' Vehicles
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6735 Expressroid
+6735 Expressroid
+6735 Expressroid
+6738 Submarineroid
+6738 Submarineroid
+6738 Submarineroid
+6389 Jetroid
+6389 Jetroid
+6386 Steamroid
+6386 Steamroid
+6386 Steamroid
+6743 Truckroid
+6743 Truckroid
+6387 Drillroid
+6387 Drillroid
+6387 Drillroid
+6384 Patroid
+6384 Patroid
+6736 Ambulanceroid
+6736 Ambulanceroid
+6385 Gyroid
+6385 Gyroid
+3762 Kiteroid
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+5505 Enemy Controller
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+4342 Dark Hole
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+5129 Limiter Removal
+6747 Supercharge
+6747 Supercharge
+6747 Supercharge
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

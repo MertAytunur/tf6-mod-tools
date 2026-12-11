@@ -1,0 +1,63 @@
+# RCP008 - King's Soul
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8620 Power Invader
+7706 Big Piece Golem
+7706 Big Piece Golem
+8783 Archfiend Interceptor
+9012 Dust Lord Ash Gash
+9087 Power Breaker
+7871 Mad Archfiend
+9086 Lancer Archfiend
+9800 Influence Dragon
+9800 Influence Dragon
+9800 Influence Dragon
+6044 King of the Swamp
+6044 King of the Swamp
+8784 Dread Dragon
+8784 Dread Dragon
+8784 Dread Dragon
+8436 Savior Dragon
+7728 Kinka-byo
+8617 Battle Fader
+8617 Battle Fader
+9516 Scarlet Security
+9517 Red Dragon Vase
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4837 Polymerization
+8219 Wicked Rebirth
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+9141 Red Screen
+9141 Red Screen
+9141 Red Screen
+7922 Prideful Roar
+7922 Prideful Roar
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+7732 Multiple Piece Golem
+9119 Red Nova Dragon
+8651 Savior Demon Dragon
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+9040 Dark Highlander
+9040 Dark Highlander
+9718 Heavenly Wolf King Blue Sirius
+9718 Heavenly Wolf King Blue Sirius
+9718 Heavenly Wolf King Blue Sirius
+
+[side]  # 0 cards

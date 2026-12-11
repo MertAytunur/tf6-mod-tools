@@ -1,0 +1,51 @@
+# RCP164 - Giga Revenge
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8172 Earthbound Immortal Ccapac Apu
+8172 Earthbound Immortal Ccapac Apu
+3607 Dark Tuner Nightmare Hand
+3607 Dark Tuner Nightmare Hand
+8275 Infernity Destroyer
+8274 Infernity Guardian
+8272 Infernity Archfiend
+8272 Infernity Archfiend
+8272 Infernity Archfiend
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+8443 Infernity Necromancer
+8443 Infernity Necromancer
+8443 Infernity Necromancer
+8303 Infernity Beast
+8273 Infernity Dwarf
+8273 Infernity Dwarf
+8273 Infernity Dwarf
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+5537 Terraforming
+4910 Giant Trunade
+8508 Infernity Force
+8508 Infernity Force
+8507 Limit Impulse
+5114 Torrential Tribute
+4887 Mirror Force
+8361 Damage Translation
+8360 Depth Amulet
+8360 Depth Amulet
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 3 cards
+3602 One Hundred-Eyed Dragon
+3602 One Hundred-Eyed Dragon
+3602 One Hundred-Eyed Dragon
+
+[side]  # 0 cards

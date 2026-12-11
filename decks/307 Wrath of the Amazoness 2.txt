@@ -1,0 +1,61 @@
+# RCP307 - Wrath of the Amazoness 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9746 Watt King Cobra
+9746 Watt King Cobra
+9746 Watt King Cobra
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+7958 Flamvell Grunika
+7958 Flamvell Grunika
+7958 Flamvell Grunika
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+7534 Flamvell Magician
+9322 Wattberyx
+8955 Wattbetta
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+9352 Forbidden Lance
+9352 Forbidden Lance
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5328 Reinforcement of the Army
+4910 Giant Trunade
+4861 Solemn Judgment
+4993 Mirror Wall
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+
+[extra]  # 13 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+9335 Watthydra
+9335 Watthydra
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8975 Wattchimera
+8975 Wattchimera
+7548 Brionac, Dragon of the Ice Barrier
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+
+[side]  # 0 cards

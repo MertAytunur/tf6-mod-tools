@@ -1,0 +1,48 @@
+# RCP361 - Graveyard of the Dark World
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6503 Brron, Mad King of Dark World
+5517 Gravekeeper's Assailant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5512 Gravekeeper's Spear Soldier
+5511 Gravekeeper's Guard
+8639 Gravekeeper's Descendant
+6502 Broww, Huntsman of Dark World
+6975 Gren, Tactician of Dark World
+6975 Gren, Tactician of Dark World
+4597 Morphing Jar
+6512 Dark World Lightning
+7002 Dark World Dealings
+7002 Dark World Dealings
+5540 Royal Tribute
+5540 Royal Tribute
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5537 Terraforming
+5537 Terraforming
+8667 Gravekeeper's Stele
+8667 Gravekeeper's Stele
+7127 Field Barrier
+9716 Dark Scheme
+9716 Dark Scheme
+5548 Rite of Spirit
+5548 Rite of Spirit
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

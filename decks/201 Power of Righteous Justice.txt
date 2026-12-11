@@ -1,0 +1,63 @@
+# RCP201 - Power of Righteous Justice
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6653 Elemental Hero Neos
+6477 Elemental Hero Bladedge
+6527 Elemental Hero Necroshade
+6313 Elemental HERO Sparkman
+7195 Elemental HERO Neos Alius
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6728 Elemental Hero Woodsman
+7491 Elemental Hero Prisma
+7058 Elemental Hero Voltic
+6478 Elemental Hero Wildheart
+7574 Honest
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6770 Neo-Spacian Grand Mole
+7178 Necro Gardna
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+6674 O - Oversoul
+6674 O - Oversoul
+4842 Monster Reborn
+5328 Reinforcement of the Army
+7445 Super Polymerization
+5432 Book of Moon
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4837 Polymerization
+4837 Polymerization
+4887 Mirror Force
+3729 Neos Spiral Force
+5915 A Hero Emerges
+6356 Hero Signal
+7637 Hero Blast
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7806 Elemental HERO God Neos
+8129 Elemental HERO Absolute Zero
+9838 Elemental HERO Escuridao
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+6731 Elemental Hero Terra Firma
+6467 Elemental Hero Shining Flare Wingman
+9439 Elemental HERO Nova Master
+7252 Elemental HERO Plasma Vice
+6488 Elemental Hero Wildedge
+6990 Elemental Hero Grand Neos
+8866 Elemental HERO Neos Knight
+8122 Elemental HERO Gaia
+7176 Elemental HERO Darkbright
+6644 Elemental Hero Necroid Shaman
+
+[side]  # 0 cards

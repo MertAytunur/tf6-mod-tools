@@ -1,0 +1,48 @@
+# RCP194 - Soft Road of Extreme Difficulty 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+7195 Elemental HERO Neos Alius
+7574 Honest
+7574 Honest
+7574 Honest
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+4914 Banisher of the Light
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8644 Consecrated Light
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+4343 Raigeki
+5905 Smashing Ground
+4842 Monster Reborn
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+5399 Royal Oppression
+5399 Royal Oppression
+5399 Royal Oppression
+7934 Gozen Match
+7934 Gozen Match
+7934 Gozen Match
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

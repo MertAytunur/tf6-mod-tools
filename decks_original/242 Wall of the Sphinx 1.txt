@@ -1,0 +1,48 @@
+# RCP242 - Wall of the Sphinx 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7514 Gaap the Divine Soldier
+7514 Gaap the Divine Soldier
+8742 Armored Bee
+8742 Armored Bee
+5381 Asura Priest
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4108 Mask of Darkness
+4108 Mask of Darkness
+7595 Ryko, Lightsworn Hunter
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+9763 Attack Regulation
+9763 Attack Regulation
+7868 Charge of the Light Brigade
+5213 Mage Power
+5213 Mage Power
+5217 Lightning Vortex
+5738 Ojama Trio
+5738 Ojama Trio
+8357 Imperial Custom
+5627 Final Attack Orders
+5627 Final Attack Orders
+5627 Final Attack Orders
+9796 Deep Black Trap Hole
+7918 Battle Mania
+8358 Discord
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

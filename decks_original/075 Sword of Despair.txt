@@ -1,0 +1,57 @@
+# RCP075 - Sword of Despair
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7498 Ice Queen
+7498 Ice Queen
+9446 Sorciere de Fleur
+9446 Sorciere de Fleur
+9446 Sorciere de Fleur
+8891 Blizzard Princess
+8891 Blizzard Princess
+8088 Violet Witch
+8088 Violet Witch
+8088 Violet Witch
+4054 Sangan
+5249 Summoner of Illusions
+5249 Summoner of Illusions
+9198 Fleur Synchron
+9198 Fleur Synchron
+9445 Necro Fleur
+9445 Necro Fleur
+9445 Necro Fleur
+3712 École de Zone
+3712 École de Zone
+3713 Soul-Binding Gate
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+9447 Z-ONE
+5432 Book of Moon
+5752 Magical Dimension
+5752 Magical Dimension
+5537 Terraforming
+5537 Terraforming
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+8197 One for One
+4887 Mirror Force
+3719 Chain Close
+3719 Chain Close
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 9 cards
+3714 Centaur Mina
+3714 Centaur Mina
+3714 Centaur Mina
+9199 Chevalier de Fleur
+9199 Chevalier de Fleur
+9199 Chevalier de Fleur
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+
+[side]  # 0 cards

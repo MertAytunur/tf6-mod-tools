@@ -1,0 +1,63 @@
+# RCP100 - Claw of Thunder
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8597 Yellow Baboon, Archer of the Forest
+8597 Yellow Baboon, Archer of the Forest
+8939 Egotistical Ape
+8939 Egotistical Ape
+8942 D.D. Unicorn Knight
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+8941 Monoceros
+8941 Monoceros
+8940 Uni-Horned Familiar
+8940 Uni-Horned Familiar
+8940 Uni-Horned Familiar
+8965 Elephun
+8965 Elephun
+9206 Dark Desertapir
+8943 Unibird
+5736 Different Dimension Gate
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+4857 Soul Release
+5432 Book of Moon
+4910 Giant Trunade
+8987 Beast Rage
+4342 Dark Hole
+8986 Unicorn Beacon
+8986 Unicorn Beacon
+3493 Dimension Equilibrium
+3493 Dimension Equilibrium
+4887 Mirror Force
+8995 Battle Instinct
+8997 Parallel Selection
+9005 Beast Rising
+8996 Howl of the Wild
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+8119 Naturia Leodrake
+8973 Lightning Tricorn
+8973 Lightning Tricorn
+8973 Lightning Tricorn
+8972 Voltic Bicorn
+8972 Voltic Bicorn
+8972 Voltic Bicorn
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+8971 Thunder Unicorn
+8971 Thunder Unicorn
+8971 Thunder Unicorn
+
+[side]  # 0 cards

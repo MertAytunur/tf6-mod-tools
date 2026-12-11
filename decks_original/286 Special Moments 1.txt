@@ -1,0 +1,48 @@
+# RCP286 - Special Moments 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+6000 Marshmallon
+6693 Herald of Green Light
+6693 Herald of Green Light
+6693 Herald of Green Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+5520 A Cat of Ill Omen
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+9778 One Day of Peace
+9778 One Day of Peace
+9778 One Day of Peace
+5271 Spirit Message "E"
+5274 Spirit Message "H"
+5272 Spirit Message "A"
+5273 Spirit Message "T"
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+5224 Destiny Board
+5224 Destiny Board
+8223 Trap Stun
+8223 Trap Stun
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

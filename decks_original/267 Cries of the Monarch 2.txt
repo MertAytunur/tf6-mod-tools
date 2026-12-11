@@ -1,0 +1,63 @@
+# RCP267 - Cries of the Monarch 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+7807 Genex Controller
+7807 Genex Controller
+7807 Genex Controller
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+7808 Genex Undine
+7808 Genex Undine
+7808 Genex Undine
+6654 Dandylion
+7093 Spell Striker
+7093 Spell Striker
+7716 Krebons
+7716 Krebons
+7716 Krebons
+7849 Plaguespreader Zombie
+6603 Treeborn Frog
+6603 Treeborn Frog
+8105 Genex Recycled
+8105 Genex Recycled
+7747 Emergency Teleport
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+4342 Dark Hole
+5217 Lightning Vortex
+9008 Solemn Warning
+4861 Solemn Judgment
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8261 Locomotion R-Genex
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+8729 Genex Ally Triforce
+9202 Scrap Archfiend
+8262 Gungnir, Dragon of the Ice Barrier
+8574 Genex Ally Triarm
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

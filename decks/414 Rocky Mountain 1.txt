@@ -1,0 +1,48 @@
+# RCP414 - Rocky Mountain 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6324 Megarock Dragon
+6324 Megarock Dragon
+6324 Megarock Dragon
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+9284 Koa'ki Meiru Wall
+9284 Koa'ki Meiru Wall
+9284 Koa'ki Meiru Wall
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+8804 Koa'ki Meiru Sandman
+8804 Koa'ki Meiru Sandman
+8804 Koa'ki Meiru Sandman
+7425 Obsidian Dragon
+7425 Obsidian Dragon
+7425 Obsidian Dragon
+6254 Golem Sentry
+6254 Golem Sentry
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6770 Neo-Spacian Grand Mole
+6597 Gokipon
+6597 Gokipon
+6597 Gokipon
+4597 Morphing Jar
+6331 Medusa Worm
+6331 Medusa Worm
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

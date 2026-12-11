@@ -1,0 +1,48 @@
+# RCP002 - Starting Deck 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7346 Beast King Barbaros
+8463 Koa'ki Meiru Rooklord
+5719 D.D. Warrior Lady
+5831 Gigantes
+5810 Chiron the Mage
+9284 Koa'ki Meiru Wall
+8636 Koa'ki Meiru Urnight
+8636 Koa'ki Meiru Urnight
+8175 Koa'ki Meiru Guardian
+8310 Koa'ki Meiru Crusader
+8804 Koa'ki Meiru Sandman
+9033 Koa'ki Meiru Prototype
+8516 Koa'ki Meiru Bergzak
+8309 Koa'ki Meiru Boulder
+8309 Koa'ki Meiru Boulder
+6001 Doomcaliber Knight
+5932 D.D. Assailant
+7405 Fossil Dyna Pachycephalo
+7397 Thunder King Rai-Oh
+4054 Sangan
+8178 Koa'ki Meiru Doom
+8178 Koa'ki Meiru Doom
+7001 Card Trader
+7399 Burden of the Mighty
+5162 Creature Swap
+8209 Urgent Synthesis
+8213 Forbidden Chalice
+8833 Koa'ki Meiru Initialize!
+8207 Iron Core of Koa'ki Meiru
+8207 Iron Core of Koa'ki Meiru
+8762 Core Transport Unit
+8342 Core Compression
+8666 Iron Core Specimen Lab
+8666 Iron Core Specimen Lab
+5537 Terraforming
+5914 Compulsory Evacuation Device
+8363 Core Reinforcement
+8683 Core Blast
+8364 Iron Core Luster
+8225 Reckoned Power
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

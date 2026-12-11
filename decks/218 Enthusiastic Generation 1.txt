@@ -1,0 +1,54 @@
+# RCP218 - Enthusiastic Generation 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7480 Gladiator Beast Octavius
+7365 Gladiator Beast Andal
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7289 Gladiator Beast Secutor
+9505 Gladiator Beast Tygerius
+7285 Gladiator Beast Bestiari
+7287 Gladiator Beast Hoplomus
+7287 Gladiator Beast Hoplomus
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+8025 Gladiator Beast Samnite
+7284 Gladiator Beast Murmillo
+8083 Gladiator Beast Retiari
+7482 Test Tiger
+7482 Test Tiger
+5505 Enemy Controller
+5505 Enemy Controller
+7311 Gladiator Beast's Respite
+7399 Burden of the Mighty
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+8051 Indomitable Gladiator Beast
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5355 Shrink
+5432 Book of Moon
+7519 D.D.R. - Different Dimension Reincarnation
+6078 Return from the Different Dimension
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+5114 Torrential Tribute
+4988 Dust Tornado
+4887 Mirror Force
+
+[extra]  # 6 cards
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+
+[side]  # 0 cards

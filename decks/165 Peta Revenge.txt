@@ -1,0 +1,63 @@
+# RCP165 - Peta Revenge
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3607 Dark Tuner Nightmare Hand
+3607 Dark Tuner Nightmare Hand
+3607 Dark Tuner Nightmare Hand
+8275 Infernity Destroyer
+8274 Infernity Guardian
+8272 Infernity Archfiend
+8272 Infernity Archfiend
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6879 Snipe Hunter
+6879 Snipe Hunter
+8443 Infernity Necromancer
+8443 Infernity Necromancer
+8303 Infernity Beast
+4054 Sangan
+8273 Infernity Dwarf
+4923 Spear Cretin
+4923 Spear Cretin
+3683 Infernity Zero
+8791 Infernity Avenger
+8789 Infernity Randomizer
+8823 Infernity Launcher
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7488 Veil of Darkness
+7488 Veil of Darkness
+7488 Veil of Darkness
+7389 Hand Destruction
+7389 Hand Destruction
+4910 Giant Trunade
+5114 Torrential Tribute
+4887 Mirror Force
+8845 Damage Gate
+7470 Dark Illusion
+7470 Dark Illusion
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8817 Infernity Doom Dragon
+7551 X-Saber Urbellum
+9202 Scrap Archfiend
+8262 Gungnir, Dragon of the Ice Barrier
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7737 Magical Android
+3602 One Hundred-Eyed Dragon
+3602 One Hundred-Eyed Dragon
+3602 One Hundred-Eyed Dragon
+
+[side]  # 0 cards

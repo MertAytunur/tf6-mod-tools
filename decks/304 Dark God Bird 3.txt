@@ -1,0 +1,54 @@
+# RCP304 - Dark God Bird 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6342 Reshef the Dark Being
+7770 Dark Simorgh
+7770 Dark Simorgh
+7770 Dark Simorgh
+6558 Gorz the Emissary of Darkness
+4016 Blackland Fire Dragon
+4016 Blackland Fire Dragon
+4016 Blackland Fire Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+4037 Koumori Dragon
+4037 Koumori Dragon
+4037 Koumori Dragon
+5336 The Dragon Dwelling in the Cave
+5336 The Dragon Dwelling in the Cave
+5336 The Dragon Dwelling in the Cave
+4929 Sonic Bird
+4929 Sonic Bird
+4929 Sonic Bird
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4812 Graceful Charity
+4812 Graceful Charity
+6511 Pot of Avarice
+6782 Future Fusion
+6782 Future Fusion
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 6 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+
+[side]  # 0 cards

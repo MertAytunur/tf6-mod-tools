@@ -1,0 +1,57 @@
+# RCP427 - Dragun Born 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+9729 Galaxy-Eyes Photon Dragon
+5333 Tyrant Dragon
+9046 Dragunity Arma Leyvaten
+7343 White Night Dragon
+6821 Light and Darkness Dragon
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8420 Golem Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7094 Exploder Dragon
+7094 Exploder Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7247 Decoy Dragon
+7247 Decoy Dragon
+8143 Totem Dragon
+8143 Totem Dragon
+5236 Foolish Burial
+4842 Monster Reborn
+8673 Synchro Control
+5345 Stamping Destruction
+5345 Stamping Destruction
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6782 Future Fusion
+9049 Dragon Ravine
+9049 Dragon Ravine
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5348 Burst Breath
+5348 Burst Breath
+
+[extra]  # 9 cards
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+5502 Five-Headed Dragon
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+
+[side]  # 0 cards

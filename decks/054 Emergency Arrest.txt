@@ -1,0 +1,63 @@
+# RCP054 - Emergency Arrest!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+7561 Dark Grepher
+7561 Dark Grepher
+7561 Dark Grepher
+7687 Junk Synchron
+7687 Junk Synchron
+7687 Junk Synchron
+7178 Necro Gardna
+7430 The Immortal Bushi
+7430 The Immortal Bushi
+8170 Torapart
+8170 Torapart
+8170 Torapart
+4900 Confiscation
+5236 Foolish Burial
+4860 Change of Heart
+4860 Change of Heart
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+9122 Tuning
+9122 Tuning
+9122 Tuning
+4821 Card Destruction
+4910 Giant Trunade
+9008 Solemn Warning
+9008 Solemn Warning
+5622 Rivalry of Warlords
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7698 Colossal Fighter
+9801 Crimson Blader
+8860 Junk Destroyer
+7551 X-Saber Urbellum
+8581 Junk Archer
+9508 Junk Berserker
+9219 Driven Daredevil
+8736 Lightning Warrior
+7736 Goyo Guardian
+7736 Goyo Guardian
+7736 Goyo Guardian
+9045 Junk Gardna
+7835 X-Saber Wayne
+7696 Junk Warrior
+9016 Scarred Warrior
+
+[side]  # 0 cards

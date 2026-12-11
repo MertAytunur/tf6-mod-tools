@@ -1,0 +1,58 @@
+# RCP001 - Starting Deck 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9453 Scrap Breaker
+8954 Scrap Golem
+9101 Scrap Soldier
+6400 Summoner Monk
+9438 Scrap Orthros
+8950 Scrap Chimera
+8950 Scrap Chimera
+8950 Scrap Chimera
+9503 Scrap Kong
+9321 Scrap Shark
+8952 Scrap Beast
+6939 Card Trooper
+5318 Marauding Captain
+5318 Marauding Captain
+8951 Scrap Goblin
+8953 Scrap Hunter
+8695 Scrap Recycler
+9320 Scrap Worm
+9102 Scrap Searcher
+9281 Scrap Mind Reader
+8978 Scrapyard
+9126 Scrap Lube
+8979 Scrapstorm
+8979 Scrapstorm
+8980 Scrap Sheen
+8977 Double Cyclone
+5389 Smoke Grenade of the Thief
+5669 Big Bang Shot
+9208 Guts of Steel
+5675 My Body as a Shield
+6619 Karma Cut
+5396 Blast with Chain
+4657 Kunai with Chain
+8859 Wild Tornado
+4988 Dust Tornado
+5544 Raigeki Break
+9001 Scrap Rage
+9150 Scrap Crash
+6279 Phoenix Wing Wind Blast
+4664 Metalmorph
+
+[extra]  # 10 cards
+9334 Atomic Scrap Dragon
+9121 Scrap Twin Dragon
+7549 Mist Wurm
+8974 Scrap Dragon
+7738 Thought Ruler Archfiend
+7900 Psychic Lifetrancer
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7550 Flamvell Uruquizas
+7737 Magical Android
+
+[side]  # 0 cards

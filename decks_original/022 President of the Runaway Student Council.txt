@@ -1,0 +1,63 @@
+# RCP022 - President of the Runaway Student Council
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8525 Psychic Emperor
+7721 Destructotron
+9498 Hushed Psychic Cleric
+9498 Hushed Psychic Cleric
+9498 Hushed Psychic Cleric
+7718 Psychic Commander
+7718 Psychic Commander
+9497 Serene Psychic Witch
+9497 Serene Psychic Witch
+9497 Serene Psychic Witch
+7716 Krebons
+7716 Krebons
+9494 Esper Girl
+9494 Esper Girl
+9494 Esper Girl
+7715 Doctor Cranium
+7715 Doctor Cranium
+7714 Mind Master
+7714 Mind Master
+7747 Emergency Teleport
+7747 Emergency Teleport
+7747 Emergency Teleport
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+4812 Graceful Charity
+4812 Graceful Charity
+6511 Pot of Avarice
+6511 Pot of Avarice
+6511 Pot of Avarice
+8050 Telekinetic Power Well
+8050 Telekinetic Power Well
+8347 Brain Research Lab
+8347 Brain Research Lab
+8347 Brain Research Lab
+4910 Giant Trunade
+8197 One for One
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7738 Thought Ruler Archfiend
+7900 Psychic Lifetrancer
+8578 Naturia Landoise
+7898 Black Rose Dragon
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+9554 T.G. Hyper Librarian
+9554 T.G. Hyper Librarian
+7969 Naturia Beast
+7737 Magical Android
+7987 Armory Arm
+9118 Formula Synchron
+
+[side]  # 0 cards

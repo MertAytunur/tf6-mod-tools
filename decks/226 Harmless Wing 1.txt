@@ -1,0 +1,48 @@
+# RCP226 - Harmless Wing 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7782 Alector, Sovereign of Birds
+7782 Alector, Sovereign of Birds
+7782 Alector, Sovereign of Birds
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4880 Wall of Illusion
+4880 Wall of Illusion
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5661 Des Koala
+5661 Des Koala
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6000 Marshmallon
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4908 Chain Energy
+4908 Chain Energy
+4908 Chain Energy
+5675 My Body as a Shield
+5675 My Body as a Shield
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+9697 Gravelstorm
+9697 Gravelstorm
+4887 Mirror Force
+4956 Ceasefire
+7349 Dark Bribe
+7349 Dark Bribe
+5124 Magic Cylinder
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

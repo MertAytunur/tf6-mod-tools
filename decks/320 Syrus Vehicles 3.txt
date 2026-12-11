@@ -1,0 +1,63 @@
+# RCP320 - Syrus' Vehicles 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+7096 Destiny HERO - Plasma
+7096 Destiny HERO - Plasma
+7096 Destiny HERO - Plasma
+4095 Catapult Turtle
+4095 Catapult Turtle
+4095 Catapult Turtle
+4431 Thunder Dragon
+4431 Thunder Dragon
+4431 Thunder Dragon
+6312 Elemental HERO Clayman
+6393 Elemental HERO Bubbleman
+6311 Elemental HERO Burstinatrix
+6310 Elemental HERO Avian
+5231 Temple of the Kings
+5231 Temple of the Kings
+5231 Temple of the Kings
+4844 Pot of Greed
+4844 Pot of Greed
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+6950 Destiny Draw
+5537 Terraforming
+5537 Terraforming
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+5276 Fusion Gate
+5276 Fusion Gate
+5276 Fusion Gate
+7466 Chain Material
+7466 Chain Material
+7466 Chain Material
+7349 Dark Bribe
+
+[extra]  # 15 cards
+6639 Elemental Hero Electrum
+6639 Elemental Hero Electrum
+6639 Elemental Hero Electrum
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+8129 Elemental HERO Absolute Zero
+8129 Elemental HERO Absolute Zero
+8129 Elemental HERO Absolute Zero
+4619 Twin-Headed Thunder Dragon
+4619 Twin-Headed Thunder Dragon
+4619 Twin-Headed Thunder Dragon
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+
+[side]  # 0 cards

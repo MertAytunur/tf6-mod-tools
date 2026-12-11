@@ -1,0 +1,63 @@
+# RCP030 - Rua's Prayer
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+8801 Wattgiraffe
+8801 Wattgiraffe
+8801 Wattgiraffe
+9746 Watt King Cobra
+9746 Watt King Cobra
+9746 Watt King Cobra
+7574 Honest
+7295 Goblin Black Ops
+7295 Goblin Black Ops
+7295 Goblin Black Ops
+6879 Snipe Hunter
+6879 Snipe Hunter
+6879 Snipe Hunter
+8094 Fabled Gallabas
+8094 Fabled Gallabas
+9103 Wattkiwi
+4054 Sangan
+6042 Night Assailant
+6042 Night Assailant
+6042 Night Assailant
+6770 Neo-Spacian Grand Mole
+7178 Necro Gardna
+8011 Blackwing - Gale the Whirlwind
+6000 Marshmallon
+9105 Wattdragonfly
+9105 Wattdragonfly
+9105 Wattdragonfly
+4597 Morphing Jar
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+3790 Berserker Soul
+3790 Berserker Soul
+3790 Berserker Soul
+4354 Swords of Revealing Light
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7738 Thought Ruler Archfiend
+7372 Light End Dragon
+9335 Watthydra
+9335 Watthydra
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8975 Wattchimera
+8975 Wattchimera
+8652 Drill Warrior
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

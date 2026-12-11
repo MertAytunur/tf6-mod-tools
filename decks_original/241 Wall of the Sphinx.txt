@@ -1,0 +1,65 @@
+# RCP241 - Wall of the Sphinx
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+9729 Galaxy-Eyes Photon Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+9652 Ghost Ship
+9652 Ghost Ship
+7574 Honest
+9730 Daybreaker
+9730 Daybreaker
+9730 Daybreaker
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+9733 Photon Cerberus
+9733 Photon Cerberus
+6000 Marshmallon
+9731 Light Serpent
+9731 Light Serpent
+7594 Lumina, Lightsworn Summoner
+7796 Aurkus, Lightsworn Druid
+7796 Aurkus, Lightsworn Druid
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+4842 Monster Reborn
+4936 Luminous Spark
+4936 Luminous Spark
+7868 Charge of the Light Brigade
+9770 Photon Booster
+9770 Photon Booster
+9768 Photon Veil
+9769 Photon Lead
+9769 Photon Lead
+5544 Raigeki Break
+5544 Raigeki Break
+5991 Solar Ray
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+9788 Lumenize
+9788 Lumenize
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+9661 Tiras, Keeper of Genesis
+9661 Tiras, Keeper of Genesis
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+9759 Number 10: Illumiknight
+9603 Vylon Disigma
+9603 Vylon Disigma
+9760 Number 20: Giga-Brilliant
+9760 Number 20: Giga-Brilliant
+9760 Number 20: Giga-Brilliant
+9836 Super Star Mira
+9836 Super Star Mira
+9836 Super Star Mira
+
+[side]  # 0 cards

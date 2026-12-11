@@ -1,0 +1,51 @@
+# RCP347 - Seppuku 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+9451 Shien's Daredevil
+9500 Shien's Advisor
+9312 Legendary Six Samurai - Enishi
+9311 Legendary Six Samurai - Kizan
+9311 Legendary Six Samurai - Kizan
+9311 Legendary Six Samurai - Kizan
+4582 Giant Scorpion of the Tundra
+9313 Legendary Six Samurai - Kageki
+9313 Legendary Six Samurai - Kageki
+9313 Legendary Six Samurai - Kageki
+9314 Legendary Six Samurai - Shinai
+9314 Legendary Six Samurai - Shinai
+9315 Legendary Six Samurai - Mizuho
+9315 Legendary Six Samurai - Mizuho
+9499 Elder of the Six Samurai
+9316 Kagemusha of the Six Samurai
+9316 Kagemusha of the Six Samurai
+9317 Shien's Squire
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+9528 Shien's Dojo
+9528 Shien's Dojo
+9339 Shien's Smoke Signal
+9339 Shien's Smoke Signal
+9339 Shien's Smoke Signal
+4842 Monster Reborn
+5328 Reinforcement of the Army
+9340 Six Strike - Triple Impact
+7458 Six Samurai United
+7458 Six Samurai United
+7458 Six Samurai United
+8602 Gateway of the Six
+9365 Musakani Magatama
+9365 Musakani Magatama
+7323 Double-Edged Sword Technique
+7323 Double-Edged Sword Technique
+9458 Six Strike - Thunder Blast
+9544 Six Style - Dual Wield
+
+[extra]  # 3 cards
+9332 Legendary Six Samurai - Shi En
+9332 Legendary Six Samurai - Shi En
+9332 Legendary Six Samurai - Shi En
+
+[side]  # 0 cards

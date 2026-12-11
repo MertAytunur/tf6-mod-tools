@@ -1,0 +1,48 @@
+# RCP128 - Insomnia
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6939 Card Trooper
+6939 Card Trooper
+3670 Machine Emperor Granel ∞
+3670 Machine Emperor Granel ∞
+3672 Grannel Attack
+3672 Grannel Attack
+3673 Grannel Guard
+3673 Grannel Guard
+3674 Grannel Carrier
+3674 Grannel Carrier
+3671 Grannel Top
+3671 Grannel Top
+3659 Grand Core
+3659 Grand Core
+3659 Grand Core
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8197 One for One
+5114 Torrential Tribute
+3701 Convert Ghost
+4887 Mirror Force
+6439 Spiritual Earth Art – Kurogane
+3695 Twin Vortex
+3695 Twin Vortex
+5994 Draining Shield
+5994 Draining Shield
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+3699 Divergence
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

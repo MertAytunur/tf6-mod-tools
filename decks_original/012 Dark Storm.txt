@@ -1,0 +1,63 @@
+# RCP012 - Dark Storm
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9093 Blackwing - Aurora the Northern Lights
+9094 Blackwing - Abrolhos the Megaquake
+9480 Blackwing - Kogarashi the Wanderer
+8165 Blackwing - Elphin the Raven
+9299 Blackwing - Brisote the Tailwind
+9298 Blackwing - Boreas the Sharp
+9479 Blackwing - Hillen the Tengu-wind
+9300 Blackwing - Calima the Haze
+9242 Blackwing - Kochi the Daybreak
+9244 Blackwing - Zephyros the Elite
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8779 Blackwing - Breeze the Zephyr
+9092 Blackwing - Etesian of Two Swords
+8777 Blackwing - Ghibli the Searing Wind
+8778 Blackwing - Gust the Backblast
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8295 Blackwing - Mistral the Silver Shield
+8297 Blackwing - Fane the Steel Chain
+9437 Blackwing - Jin the Rain Shadow
+9243 Blackwing - Jetstream the Blue Sky
+8296 Blackwing - Vayu the Emblem of Honor
+8202 Against the Wind
+8203 Black Whirlwind
+8821 Cards for Black Feathers
+7488 Veil of Darkness
+7488 Veil of Darkness
+8378 Swallow's Nest
+8043 Raptor Wing Strike
+8820 Black-Winged Strafe
+9245 Black Feather Beacon
+8222 Fake Feather
+8841 Black Thunder
+9142 Blackback
+9356 Blackboost
+8840 Blackwing - Bombardment
+8839 Blackwing - Backlash
+9145 Blackwing - Boobytrap
+9246 Black Return
+
+[extra]  # 15 cards
+8476 Blackwing - Silverwind the Ascendant
+8476 Blackwing - Silverwind the Ascendant
+8476 Blackwing - Silverwind the Ascendant
+8815 Black-Winged Dragon
+8815 Black-Winged Dragon
+8815 Black-Winged Dragon
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+9449 Vortex the Whirlwind
+9449 Vortex the Whirlwind
+9449 Vortex the Whirlwind
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP274 - Shiny Cool Men 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5899 Guardian Angel Joan
+5951 The Agent of Judgment - Saturn
+5951 The Agent of Judgment - Saturn
+5951 The Agent of Judgment - Saturn
+5023 Airknight Parshath
+5952 The Agent of Wisdom - Mercury
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+7052 Gellenduo
+7052 Gellenduo
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7109 Zeradia, Herald of Heaven
+5953 The Agent of Creation - Venus
+5953 The Agent of Creation - Venus
+5953 The Agent of Creation - Venus
+5954 The Agent of Force - Mars
+5954 The Agent of Force - Mars
+5949 Mystical Shine Ball
+5949 Mystical Shine Ball
+5949 Mystical Shine Ball
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4842 Monster Reborn
+8827 The Fountain in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+6511 Pot of Avarice
+5630 Spell Absorption
+4887 Mirror Force
+8223 Trap Stun
+8223 Trap Stun
+5994 Draining Shield
+5994 Draining Shield
+7053 Aegis of Gaia
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

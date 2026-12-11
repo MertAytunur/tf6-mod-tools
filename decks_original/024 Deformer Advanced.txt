@@ -1,0 +1,63 @@
+# RCP024 - Deformer Advanced
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7881 Gadget Hauler
+9482 Morphtronic Staplen
+9482 Morphtronic Staplen
+9482 Morphtronic Staplen
+8016 Morphtronic Slingen
+8167 Morphtronic Videon
+8168 Morphtronic Scopen
+7876 Morphtronic Datatron
+7875 Morphtronic Magnen
+7875 Morphtronic Magnen
+7875 Morphtronic Magnen
+8166 Morphtronic Remoten
+8169 Gadget Arms
+7878 Morphtronic Cameran
+7880 Morphtronic Clocken
+8793 Morphtronic Vacuumen
+7874 Morphtronic Celfon
+9481 Morphtronic Lantron
+4842 Monster Reborn
+3639 Central Shield
+7907 Morphtronic Cord
+7906 Morphtronic Accelerator
+7906 Morphtronic Accelerator
+7908 Morphtronic Engine
+8045 Morphtronic Map
+8206 Morphtronic Repair Unit
+8044 Morphtronic Rusty Engine
+3637 Double Ripple
+3638 Power Converter
+5610 Raregold Armor
+7927 Morphtronic Transition
+8850 Morphtronics, Scramble!
+8224 Morphtronic Bind
+8224 Morphtronic Bind
+8224 Morphtronic Bind
+8067 Morphtronic Forcefield
+7926 Morphtransition
+9535 Power-up Adapter
+8068 Morphtronic Mix-up
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+7836 Ally of Justice Light Gazer
+8917 Vylon Epsilon
+9509 Life Stream Dragon
+9509 Life Stream Dragon
+9509 Life Stream Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8916 Vylon Sigma
+9188 Vylon Delta
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

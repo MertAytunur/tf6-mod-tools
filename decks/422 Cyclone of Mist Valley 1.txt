@@ -1,0 +1,55 @@
+# RCP422 - Cyclone of Mist Valley 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+7807 Genex Controller
+7840 Ally of Justice Cyclone Creator
+7840 Ally of Justice Cyclone Creator
+4054 Sangan
+7808 Genex Undine
+7808 Genex Undine
+8391 Dragunity Darkspear
+8391 Dragunity Darkspear
+7531 Mist Valley Shaman
+8469 Swap Frog
+6603 Treeborn Frog
+4968 Prohibition
+4909 Mystical Space Typhoon
+8378 Swallow's Nest
+8378 Swallow's Nest
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5669 Big Bang Shot
+6268 Swords of Concealing Light
+9549 Safe Zone
+5399 Royal Oppression
+4657 Kunai with Chain
+4657 Kunai with Chain
+6709 Icarus Attack
+6709 Icarus Attack
+9368 Xing Zhen Hu Replica
+7349 Dark Bribe
+7349 Dark Bribe
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 7 cards
+8121 Mist Valley Thunder Lord
+8121 Mist Valley Thunder Lord
+8121 Mist Valley Thunder Lord
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP295 - Alternate Dimension 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7659 Kuraz the Light Monarch
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+7423 Armageddon Knight
+7423 Armageddon Knight
+5932 D.D. Assailant
+5932 D.D. Assailant
+5323 Exiled Force
+5323 Exiled Force
+6111 Ninja Grandmaster Sasuke
+9653 Absolute Crusader
+9653 Absolute Crusader
+5318 Marauding Captain
+5318 Marauding Captain
+4592 Greenkappa
+7178 Necro Gardna
+7430 The Immortal Bushi
+7430 The Immortal Bushi
+6103 Mystic Swordsman LV2
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+5605 Kaiser Colosseum
+5605 Kaiser Colosseum
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+5432 Book of Moon
+4910 Giant Trunade
+5399 Royal Oppression
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

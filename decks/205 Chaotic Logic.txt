@@ -1,0 +1,63 @@
+# RCP205 - Chaotic Logic
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+7516 Caius the Shadow Monarch
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6390 Cyber Dragon
+6390 Cyber Dragon
+7838 Sphere of Chaos
+7838 Sphere of Chaos
+7838 Sphere of Chaos
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+4924 Shining Angel
+4924 Shining Angel
+7351 Phantom of Chaos
+5655 Breaker the Magical Warrior
+8709 Genex Ally Birdman
+8549 Genex Ally Remote
+7837 Chaos-End Master
+7837 Chaos-End Master
+7837 Chaos-End Master
+4054 Sangan
+6000 Marshmallon
+7849 Plaguespreader Zombie
+5505 Enemy Controller
+5505 Enemy Controller
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+7454 Fires of Doomsday
+4817 Mind Control
+5432 Book of Moon
+7519 D.D.R. - Different Dimension Reincarnation
+7570 Allure of Darkness
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+7470 Dark Illusion
+7470 Dark Illusion
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8261 Locomotion R-Genex
+8763 Genex Ally Axel
+7698 Colossal Fighter
+8974 Scrap Dragon
+7371 Dark End Dragon
+8038 Arcanite Magician
+8729 Genex Ally Triforce
+8574 Genex Ally Triarm
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7851 Revived King Ha Des
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

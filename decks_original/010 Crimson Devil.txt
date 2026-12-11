@@ -1,0 +1,63 @@
+# RCP010 - Crimson Devil
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5860 Chaos Emperor Dragon - Envoy of the End
+5860 Chaos Emperor Dragon - Envoy of the End
+5860 Chaos Emperor Dragon - Envoy of the End
+6558 Gorz the Emissary of Darkness
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+9652 Ghost Ship
+9652 Ghost Ship
+7991 Vice Dragon
+7991 Vice Dragon
+8633 Apocatequil
+8633 Apocatequil
+8633 Apocatequil
+9478 Clock Resonator
+9478 Clock Resonator
+7708 Dark Resonator
+7708 Dark Resonator
+7708 Dark Resonator
+3796 Chain Resonator
+3796 Chain Resonator
+3796 Chain Resonator
+4898 Snatch Steal
+9518 Resonator Call
+9518 Resonator Call
+9518 Resonator Call
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4842 Monster Reborn
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9119 Red Nova Dragon
+8732 Trishula, Dragon of the Ice Barrier
+8817 Infernity Doom Dragon
+8974 Scrap Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7735 Red Demon's Dragon
+8816 Chaos King Archfiend
+7898 Black Rose Dragon
+7899 Iron Chain Dragon
+9718 Heavenly Wolf King Blue Sirius
+7548 Brionac, Dragon of the Ice Barrier
+9661 Tiras, Keeper of Genesis
+9660 Leviaair the Sea Dragon
+9656 Number 17: Leviathan Dragon
+
+[side]  # 0 cards

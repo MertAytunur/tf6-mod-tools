@@ -1,0 +1,63 @@
+# RCP011 - Black Gale
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+9479 Blackwing - Hillen the Tengu-wind
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+9244 Blackwing - Zephyros the Elite
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8164 Blackwing - Kalut the Moon Shadow
+8011 Blackwing - Gale the Whirlwind
+8779 Blackwing - Breeze the Zephyr
+8778 Blackwing - Gust the Backblast
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+6980 D.D. Crow
+9243 Blackwing - Jetstream the Blue Sky
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8202 Against the Wind
+8203 Black Whirlwind
+8821 Cards for Black Feathers
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+5432 Book of Moon
+4910 Giant Trunade
+8820 Black-Winged Strafe
+7570 Allure of Darkness
+6709 Icarus Attack
+6709 Icarus Attack
+8220 Delta Crow - Anti Reverse
+8220 Delta Crow - Anti Reverse
+8223 Trap Stun
+8223 Trap Stun
+9793 Dark Flash
+9793 Dark Flash
+
+[extra]  # 15 cards
+8476 Blackwing - Silverwind the Ascendant
+8476 Blackwing - Silverwind the Ascendant
+8476 Blackwing - Silverwind the Ascendant
+8815 Black-Winged Dragon
+8815 Black-Winged Dragon
+8815 Black-Winged Dragon
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+8193 Blackwing Armed Wing
+9449 Vortex the Whirlwind
+9449 Vortex the Whirlwind
+9449 Vortex the Whirlwind
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP007 - Burning Soul
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8007 Red Demon's Dragon/Assault Mode
+8007 Red Demon's Dragon/Assault Mode
+7991 Vice Dragon
+7991 Vice Dragon
+7991 Vice Dragon
+8022 Assault Beast
+8022 Assault Beast
+8022 Assault Beast
+9086 Lancer Archfiend
+9086 Lancer Archfiend
+9086 Lancer Archfiend
+9800 Influence Dragon
+9800 Influence Dragon
+9800 Influence Dragon
+8784 Dread Dragon
+8784 Dread Dragon
+8784 Dread Dragon
+8617 Battle Fader
+8617 Battle Fader
+3794 Red Nova
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8047 Assault Teleport
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+8058 Assault Mode Activate
+8058 Assault Mode Activate
+7922 Prideful Roar
+7922 Prideful Roar
+4989 Call of the Haunted
+7636 Limit Reverse
+
+[extra]  # 15 cards
+9119 Red Nova Dragon
+9119 Red Nova Dragon
+9801 Crimson Blader
+9801 Crimson Blader
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+9040 Dark Highlander
+9040 Dark Highlander
+9718 Heavenly Wolf King Blue Sirius
+9718 Heavenly Wolf King Blue Sirius
+
+[side]  # 0 cards

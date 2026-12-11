@@ -1,0 +1,48 @@
+# RCP416 - Rocky Mountain 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+8937 Stronghold Guardian
+8937 Stronghold Guardian
+8937 Stronghold Guardian
+4757 Gear Golem the Moving Fortress
+4757 Gear Golem the Moving Fortress
+4757 Gear Golem the Moving Fortress
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+7611 The Lady in Wight
+7611 The Lady in Wight
+5755 Unity
+5755 Unity
+5755 Unity
+4844 Pot of Greed
+4844 Pot of Greed
+4844 Pot of Greed
+8482 Savage Colosseum
+8482 Savage Colosseum
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5328 Reinforcement of the Army
+4812 Graceful Charity
+4812 Graceful Charity
+5738 Ojama Trio
+5738 Ojama Trio
+6275 Cross Counter
+9140 D2 Shield
+9140 D2 Shield
+9140 D2 Shield
+7918 Battle Mania
+7918 Battle Mania
+7918 Battle Mania
+5686 Metal Reflect Slime
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

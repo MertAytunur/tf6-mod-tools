@@ -1,0 +1,63 @@
+# RCP458 - Hell Kaiser Junior 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8106 Genex Army
+8106 Genex Army
+8711 Genex Ally Crusher
+8711 Genex Ally Crusher
+8546 Genex Ally Duradark
+7810 Genex Searcher
+7810 Genex Searcher
+7839 Genex Neutron
+7839 Genex Neutron
+7951 Genex Turbine
+7951 Genex Turbine
+8402 R-Genex Accelerator
+8402 R-Genex Accelerator
+7807 Genex Controller
+7807 Genex Controller
+7807 Genex Controller
+8551 Genex Ally Changer
+8709 Genex Ally Birdman
+8549 Genex Ally Remote
+8549 Genex Ally Remote
+8708 Genex Ally Chemistrer
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+7256 Swing of Memories
+7256 Swing of Memories
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+7223 Symbols of Duty
+7219 Double Summon
+4910 Giant Trunade
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+4851 Ultimate Offering
+4851 Ultimate Offering
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+5003 Alligator's Sword Dragon
+4021 Flame Swordsman
+4049 Karbonala Warrior
+4278 Mavelus
+4036 Zombie Warrior
+4195 Fusionist
+4300 Dragoness The Wicked Knight
+8261 Locomotion R-Genex
+8763 Genex Ally Axel
+7971 Thermal Genex
+8416 Vindikite R-Genex
+8729 Genex Ally Triforce
+8120 Windmill Genex
+8574 Genex Ally Triarm
+7972 Geo Genex
+
+[side]  # 0 cards

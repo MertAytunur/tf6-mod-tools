@@ -1,0 +1,48 @@
+# RCP040 - Remarkable Mechanic
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6308 Machina Force
+5804 Perfect Machine King
+9434 Machina Cannon
+4413 Machine King
+6307 Commander Covington
+6307 Commander Covington
+6304 Machina Sniper
+6304 Machina Sniper
+6304 Machina Sniper
+6302 Machina Soldier
+6302 Machina Soldier
+6302 Machina Soldier
+6303 Machina Defender
+6303 Machina Defender
+6303 Machina Defender
+6939 Card Trooper
+6939 Card Trooper
+6590 Machine King Prototype
+6590 Machine King Prototype
+8647 Oilman
+8647 Oilman
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+5129 Limiter Removal
+8685 Machine King - 3000 B.C.
+8685 Machine King - 3000 B.C.
+4887 Mirror Force
+4989 Call of the Haunted
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

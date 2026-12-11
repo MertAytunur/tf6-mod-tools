@@ -1,0 +1,57 @@
+# RCP217 - Enthusiastic Generation
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7283 Gladiator Beast Spartacus
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
+7285 Gladiator Beast Bestiari
+7287 Gladiator Beast Hoplomus
+7287 Gladiator Beast Hoplomus
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+9436 Gladiator Beast Lanista
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+7284 Gladiator Beast Murmillo
+8083 Gladiator Beast Retiari
+7482 Test Tiger
+7311 Gladiator Beast's Respite
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+8051 Indomitable Gladiator Beast
+7309 Gladiator Beast's Battle Gladius
+7459 Gladiator Beast's Battle Archfiend Shield
+7310 Gladiator Beast's Battle Manica
+7310 Gladiator Beast's Battle Manica
+4909 Mystical Space Typhoon
+5355 Shrink
+5432 Book of Moon
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+4887 Mirror Force
+7320 Disarm
+7320 Disarm
+7321 Parry
+7321 Parry
+4886 Waboku
+
+[extra]  # 9 cards
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7302 Gladiator Beast Gaiodiaz
+7302 Gladiator Beast Gaiodiaz
+7302 Gladiator Beast Gaiodiaz
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+
+[side]  # 0 cards

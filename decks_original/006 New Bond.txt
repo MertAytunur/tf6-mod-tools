@@ -1,0 +1,63 @@
+# RCP006 - New Bond
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5835 Black Luster Soldier - Envoy of the Beginning
+5835 Black Luster Soldier - Envoy of the Beginning
+7421 Dark Armed Dragon
+8005 Debris Dragon
+8005 Debris Dragon
+6939 Card Trooper
+6939 Card Trooper
+7687 Junk Synchron
+7687 Junk Synchron
+7687 Junk Synchron
+6654 Dandylion
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+9293 Doppelwarrior
+9293 Doppelwarrior
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8933 Effect Veiler
+8933 Effect Veiler
+9095 Glow-Up Bulb
+8795 Spore
+8440 Level Eater
+5236 Foolish Burial
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+9122 Tuning
+9122 Tuning
+6511 Pot of Avarice
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4910 Giant Trunade
+7868 Charge of the Light Brigade
+8197 One for One
+8197 One for One
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+9709 Shooting Quasar Dragon
+9117 Shooting Star Dragon
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+7734 Stardust Dragon
+8090 Ancient Fairy Dragon
+7898 Black Rose Dragon
+7899 Iron Chain Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+9554 T.G. Hyper Librarian
+9554 T.G. Hyper Librarian
+7987 Armory Arm
+9118 Formula Synchron
+9118 Formula Synchron
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP154 - Scales of Death
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8733 The Tyrant Neptune
+8733 The Tyrant Neptune
+8733 The Tyrant Neptune
+8459 Earthbound Immortal Ccarayhua
+8459 Earthbound Immortal Ccarayhua
+8459 Earthbound Immortal Ccarayhua
+8629 Reptilianne Vaskii
+8629 Reptilianne Vaskii
+8629 Reptilianne Vaskii
+8374 Hardened Armed Dragon
+8374 Hardened Armed Dragon
+8374 Hardened Armed Dragon
+8627 Reptilianne Gardna
+8627 Reptilianne Gardna
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+9264 Machine Emperor Wisel ∞
+9264 Machine Emperor Wisel ∞
+9264 Machine Emperor Wisel ∞
+8628 Reptilianne Naga
+8628 Reptilianne Naga
+8628 Reptilianne Naga
+4965 The Shallow Grave
+4965 The Shallow Grave
+4911 Painful Choice
+4911 Painful Choice
+4911 Painful Choice
+6615 Symbol of Heritage
+6615 Symbol of Heritage
+4842 Monster Reborn
+4818 Scapegoat
+4818 Scapegoat
+4818 Scapegoat
+4910 Giant Trunade
+4342 Dark Hole
+5114 Torrential Tribute
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP077 - Sword of Betrayal
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7498 Ice Queen
+9446 Sorciere de Fleur
+9446 Sorciere de Fleur
+9446 Sorciere de Fleur
+8891 Blizzard Princess
+8891 Blizzard Princess
+8891 Blizzard Princess
+8088 Violet Witch
+8088 Violet Witch
+8088 Violet Witch
+4054 Sangan
+8078 Seed of Flame
+8078 Seed of Flame
+3770 Dark Psycho Eye
+3770 Dark Psycho Eye
+9445 Necro Fleur
+9445 Necro Fleur
+9445 Necro Fleur
+3712 École de Zone
+3712 École de Zone
+3712 École de Zone
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5752 Magical Dimension
+5752 Magical Dimension
+5537 Terraforming
+5537 Terraforming
+9348 Token Sundae
+4910 Giant Trunade
+8197 One for One
+5114 Torrential Tribute
+4887 Mirror Force
+3719 Chain Close
+3719 Chain Close
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+3717 Fleur de vertige
+3717 Fleur de vertige
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

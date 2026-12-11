@@ -1,0 +1,63 @@
+# RCP023 - Deformer Apprentice
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9482 Morphtronic Staplen
+9482 Morphtronic Staplen
+9482 Morphtronic Staplen
+8167 Morphtronic Videon
+8167 Morphtronic Videon
+8167 Morphtronic Videon
+7877 Morphtronic Boomboxen
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8015 Morphtronic Boarden
+8166 Morphtronic Remoten
+8166 Morphtronic Remoten
+7878 Morphtronic Cameran
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+9481 Morphtronic Lantron
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8204 Junk Box
+8204 Junk Box
+3639 Central Shield
+8205 Double Tool C&D
+8045 Morphtronic Map
+8045 Morphtronic Map
+8206 Morphtronic Repair Unit
+3637 Double Ripple
+4910 Giant Trunade
+8664 Power Pickaxe
+8663 Break! Draw!
+3640 Pain to Power
+8662 Rocket Pilder
+5857 Zero Gravity
+5857 Zero Gravity
+9535 Power-up Adapter
+9535 Power-up Adapter
+8851 Power Break
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+8917 Vylon Epsilon
+8917 Vylon Epsilon
+9509 Life Stream Dragon
+9509 Life Stream Dragon
+9509 Life Stream Dragon
+8090 Ancient Fairy Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+8916 Vylon Sigma
+9188 Vylon Delta
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

@@ -1,0 +1,51 @@
+# RCP336 - Endless Dream 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+6176 The Creator
+6176 The Creator
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+7343 White Night Dragon
+6558 Gorz the Emissary of Darkness
+7659 Kuraz the Light Monarch
+4758 Jinzo
+4758 Jinzo
+6390 Cyber Dragon
+6390 Cyber Dragon
+5323 Exiled Force
+5323 Exiled Force
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+6603 Treeborn Frog
+6603 Treeborn Frog
+6941 Burial from a Different Dimension
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+7389 Hand Destruction
+4821 Card Destruction
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5980 Monster Gate
+5980 Monster Gate
+5980 Monster Gate
+8086 Treacherous Trap Hole
+
+[extra]  # 3 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

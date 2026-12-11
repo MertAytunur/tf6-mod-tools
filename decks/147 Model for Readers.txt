@@ -1,0 +1,48 @@
+# RCP147 - Model for Readers
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6982 Silent Abyss
+5871 Giga Gagagigo
+9327 Majioshaleon
+9327 Majioshaleon
+9327 Majioshaleon
+5759 Gagagigo
+5759 Gagagigo
+5759 Gagagigo
+9506 Jar Turtle
+9506 Jar Turtle
+9506 Jar Turtle
+5025 Serpentine Princess
+5025 Serpentine Princess
+5818 Gale Lizard
+5818 Gale Lizard
+8471 Oshaleon
+8471 Oshaleon
+8471 Oshaleon
+8344 Solidarity
+8344 Solidarity
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+5537 Terraforming
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5114 Torrential Tribute
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+4887 Mirror Force
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

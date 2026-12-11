@@ -1,0 +1,48 @@
+# RCP394 - Original Xyz Summon 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5664 Koitsu
+5664 Koitsu
+5664 Koitsu
+5642 Aitsu
+5642 Aitsu
+5642 Aitsu
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+6423 Doitsu
+6423 Doitsu
+6423 Doitsu
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+6411 Soitsu
+6411 Soitsu
+6411 Soitsu
+4054 Sangan
+7436 The Calculator
+7436 The Calculator
+7573 Valhalla, Hall of the Fallen
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+6705 Celestial Transformation
+6705 Celestial Transformation
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5357 Cestus of Dagla
+4910 Giant Trunade
+6521 Roll Out!
+6521 Roll Out!
+4887 Mirror Force
+6582 Damage Condenser
+6582 Damage Condenser
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,54 @@
+# RCP352 - Magical Love Hero 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6400 Summoner Monk
+6400 Summoner Monk
+6400 Summoner Monk
+5476 Toon Gemini Elf
+7799 Magical Exemplar
+7799 Magical Exemplar
+7799 Magical Exemplar
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7716 Krebons
+7716 Krebons
+8084 Night's End Sorcerer
+8084 Night's End Sorcerer
+6901 Instant Fusion
+6901 Instant Fusion
+7747 Emergency Teleport
+7747 Emergency Teleport
+7747 Emergency Teleport
+4842 Monster Reborn
+4842 Monster Reborn
+7219 Double Summon
+7219 Double Summon
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+6511 Pot of Avarice
+8135 Magical Citadel of Endymion
+8135 Magical Citadel of Endymion
+8135 Magical Citadel of Endymion
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 6 cards
+4121 Kamionwizard
+4121 Kamionwizard
+4121 Kamionwizard
+8085 Tempest Magician
+8085 Tempest Magician
+8085 Tempest Magician
+
+[side]  # 0 cards

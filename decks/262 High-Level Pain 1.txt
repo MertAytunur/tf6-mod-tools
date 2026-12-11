@@ -1,0 +1,48 @@
+# RCP262 - High-Level Pain 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6540 Armed Dragon LV10
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+6107 Armed Dragon LV7
+6107 Armed Dragon LV7
+6107 Armed Dragon LV7
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+8176 Koa'ki Meiru Drago
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+5345 Stamping Destruction
+5345 Stamping Destruction
+5345 Stamping Destruction
+4354 Swords of Revealing Light
+6135 The Graveyard in the Fourth Dimension
+6133 Level Up!
+6133 Level Up!
+6133 Level Up!
+6907 Level Down!?
+6907 Level Down!?
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+6442 Spiritual Wind Art – Miyabi
+6442 Spiritual Wind Art – Miyabi
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

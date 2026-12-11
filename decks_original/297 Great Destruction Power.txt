@@ -1,0 +1,54 @@
+# RCP297 - Great Destruction Power
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5923 Twinheaded Beast
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5810 Chiron the Mage
+5810 Chiron the Mage
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+5374 Inaba White Rabbit
+5526 Spirit Reaper
+5526 Spirit Reaper
+8564 Jurrac Gallim
+8564 Jurrac Gallim
+9744 Wind-Up Kitten
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5505 Enemy Controller
+9352 Forbidden Lance
+9352 Forbidden Lance
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+4910 Giant Trunade
+5669 Big Bang Shot
+5669 Big Bang Shot
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+5446 Trap Dustshoot
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5133 Magic Drain
+5133 Magic Drain
+
+[extra]  # 6 cards
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+9605 Daigusto Phoenix
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

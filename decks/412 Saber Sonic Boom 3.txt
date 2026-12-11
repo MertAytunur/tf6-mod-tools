@@ -1,0 +1,63 @@
+# RCP412 - Saber Sonic Boom 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+8326 XX-Saber Faultroll
+6400 Summoner Monk
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+9031 XX-Saber Darksoul
+9031 XX-Saber Darksoul
+9031 XX-Saber Darksoul
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7823 X-Saber Palomuro
+9095 Glow-Up Bulb
+8327 XX-Saber Ragigura
+8327 XX-Saber Ragigura
+8327 XX-Saber Ragigura
+5236 Foolish Burial
+4842 Monster Reborn
+8348 Saber Slash
+8348 Saber Slash
+8348 Saber Slash
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4910 Giant Trunade
+5671 Mass Driver
+5671 Mass Driver
+8197 One for One
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+8282 Gottoms' Emergency Call
+4861 Solemn Judgment
+8684 Saber Hole
+8684 Saber Hole
+
+[extra]  # 15 cards
+8334 XX-Saber Gottoms
+8334 XX-Saber Gottoms
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+7734 Stardust Dragon
+8035 Dark Strike Fighter
+8578 Naturia Landoise
+7898 Black Rose Dragon
+8655 XX-Saber Hyunlei
+8655 XX-Saber Hyunlei
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7835 X-Saber Wayne
+7969 Naturia Beast
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP301 - Dark God Bird
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+9454 Chaos Hunter
+7770 Dark Simorgh
+7770 Dark Simorgh
+7770 Dark Simorgh
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+6150 The Tricky
+9723 Kagetokage
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+9283 Psi-Blocker
+9278 Skull Meister
+9278 Skull Meister
+5334 Spear Dragon
+9632 Wind-Up Juggler
+9632 Wind-Up Juggler
+9651 Blue-Blooded Oni
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+7111 Harpie Queen
+7111 Harpie Queen
+7111 Harpie Queen
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+5522 Winged Sage Falcos
+5522 Winged Sage Falcos
+5248 Kycoo the Ghost Destroyer
+8709 Genex Ally Birdman
+5972 Lady Ninja Yae
+5972 Lady Ninja Yae
+4054 Sangan
+5526 Spirit Reaper
+6042 Night Assailant
+6769 Neo-Spacian Air Hummingbird
+7849 Plaguespreader Zombie
+4597 Morphing Jar
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7738 Thought Ruler Archfiend
+9202 Scrap Archfiend
+9207 Psychic Nightmare
+7552 Ally of Justice Catastor
+9449 Vortex the Whirlwind
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+9660 Leviaair the Sea Dragon
+9660 Leviaair the Sea Dragon
+9658 Number 34: Terror-Byte
+9837 Shine Elf
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

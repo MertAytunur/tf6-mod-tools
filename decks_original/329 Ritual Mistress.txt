@@ -1,0 +1,51 @@
+# RCP329 - Ritual Mistress
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9179 Evigishki Soul Ogre
+9597 Evigishki Gustkraken
+9597 Evigishki Gustkraken
+9597 Evigishki Gustkraken
+9389 Evigishki Tetrogre
+9178 Evigishki Mind Augus
+9163 Gishki Shadow
+9163 Gishki Shadow
+9163 Gishki Shadow
+9162 Gishki Erial
+9161 Gishki Chain
+9443 Gishki Beast
+9443 Gishki Beast
+9443 Gishki Beast
+9160 Gishki Marker
+9591 Vision Gishki
+9591 Vision Gishki
+9591 Vision Gishki
+9158 Gishki Abyss
+9158 Gishki Abyss
+9158 Gishki Abyss
+9159 Gishki Vanity
+8671 Ritual Cage
+8492 Preparation of Rites
+6272 Fulfillment of the Contract
+8493 Moray of Greed
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+5908 Salvage
+8670 Ascending Soul
+9666 Surface
+9666 Surface
+9182 Gishki Aquamirror
+9182 Gishki Aquamirror
+9182 Gishki Aquamirror
+9610 Ceremonial Mirror of Illusion
+9185 Ceremonial Mirror Meditation
+
+[extra]  # 3 cards
+9604 Evigishki Merrowgeist
+9604 Evigishki Merrowgeist
+9604 Evigishki Merrowgeist
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP464 - Uria in Wonderland 3 
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+6563 Uria, Lord of Searing Flames
+7599 Judgment Dragon
+7574 Honest
+7574 Honest
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+7868 Charge of the Light Brigade
+7868 Charge of the Light Brigade
+7868 Charge of the Light Brigade
+5399 Royal Oppression
+5399 Royal Oppression
+5627 Final Attack Orders
+5627 Final Attack Orders
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+7644 Glorious Illusion
+7644 Glorious Illusion
+8230 Grave of the Super Ancient Organism
+8675 Fiendish Chain
+8675 Fiendish Chain
+5113 Fairy Box
+5113 Fairy Box
+7764 Lightsworn Barrier
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

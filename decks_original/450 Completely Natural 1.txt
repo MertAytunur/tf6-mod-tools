@@ -1,0 +1,57 @@
+# RCP450 - Completely Natural 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9109 Naturia Stag Beetle
+9109 Naturia Stag Beetle
+8244 Naturia Cliff
+8244 Naturia Cliff
+8244 Naturia Cliff
+8242 Naturia Dragonfly
+8242 Naturia Dragonfly
+8242 Naturia Dragonfly
+8399 Naturia Horneedle
+8399 Naturia Horneedle
+8721 Naturia Mantis
+8720 Naturia Stinkbug
+8720 Naturia Stinkbug
+8567 Naturia Butterfly
+8567 Naturia Butterfly
+8400 Naturia Fruitfly
+8400 Naturia Fruitfly
+8400 Naturia Fruitfly
+8958 Naturia Mosquito
+8568 Naturia Ladybug
+5236 Foolish Burial
+4932 Gaia Power
+4932 Gaia Power
+9130 Leodrake's Mane
+9130 Leodrake's Mane
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+8055 Verdant Sanctuary
+8055 Verdant Sanctuary
+5537 Terraforming
+5537 Terraforming
+8982 Naturia Forest
+4910 Giant Trunade
+9152 Exterio's Fang
+8682 Lair Wire
+8682 Lair Wire
+6542 Inferno Reckless Summon
+6542 Inferno Reckless Summon
+
+[extra]  # 9 cards
+8578 Naturia Landoise
+8578 Naturia Landoise
+8578 Naturia Landoise
+8260 Naturia Barkion
+8260 Naturia Barkion
+8260 Naturia Barkion
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

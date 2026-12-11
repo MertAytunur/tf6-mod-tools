@@ -1,0 +1,63 @@
+# RCP110 - Arcane Sun
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+6342 Reshef the Dark Being
+6991 Lycanthrope
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+7574 Honest
+7574 Honest
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+6992 Cú Chulainn the Awakened
+5600 Paladin of White Dragon
+7807 Genex Controller
+7807 Genex Controller
+7807 Genex Controller
+7535 Flamvell Guard
+7535 Flamvell Guard
+7535 Flamvell Guard
+6995 Ancient Rules
+7256 Swing of Memories
+7256 Swing of Memories
+7256 Swing of Memories
+8492 Preparation of Rites
+6272 Fulfillment of the Contract
+6272 Fulfillment of the Contract
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+9008 Solemn Warning
+9008 Solemn Warning
+7013 Birthright
+7013 Birthright
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+7734 Stardust Dragon
+8729 Genex Ally Triforce
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+9762 Thunder End Dragon
+9612 Steelswarm Roach
+9839 Kachi Kochi Dragon
+9601 Gem-Knight Pearl
+9575 Number 39: Utopia
+9603 Vylon Disigma
+9660 Leviaair the Sea Dragon
+9656 Number 17: Leviathan Dragon
+
+[side]  # 0 cards

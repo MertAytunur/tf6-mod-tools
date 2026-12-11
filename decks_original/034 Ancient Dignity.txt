@@ -1,0 +1,48 @@
+# RCP034 - Ancient Dignity
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3465 Temporal Machine God Michion
+3465 Temporal Machine God Michion
+3465 Temporal Machine God Michion
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7352 Nurse Reficule the Fallen One
+7352 Nurse Reficule the Fallen One
+7352 Nurse Reficule the Fallen One
+4054 Sangan
+6000 Marshmallon
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+4901 Delinquent Duo
+4901 Delinquent Duo
+4898 Snatch Steal
+4898 Snatch Steal
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5743 Soul Taker
+5743 Soul Taker
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+7234 Gift Card
+7234 Gift Card
+7234 Gift Card
+4694 Bad Reaction to Simochi
+4694 Bad Reaction to Simochi
+4694 Bad Reaction to Simochi
+5124 Magic Cylinder
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

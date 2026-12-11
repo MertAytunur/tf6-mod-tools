@@ -1,0 +1,63 @@
+# RCP142 - Magician of Fortune
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3625 Fortune Fairy Chee
+3624 Fortune Fairy Ann
+3623 Fortune Fairy Swee
+3622 Fortune Fairy Hu
+3622 Fortune Fairy Hu
+3622 Fortune Fairy Hu
+6413 Jerry Beans Man
+6413 Jerry Beans Man
+6413 Jerry Beans Man
+5643 Sonic Duck
+5643 Sonic Duck
+5643 Sonic Duck
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+6412 Mad Lobster
+6412 Mad Lobster
+6412 Mad Lobster
+3621 Fortune Fairy En
+3621 Fortune Fairy En
+3621 Fortune Fairy En
+3620 Fortune Fairy Hikari
+3620 Fortune Fairy Hikari
+3620 Fortune Fairy Hikari
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4343 Raigeki
+4343 Raigeki
+4343 Raigeki
+4842 Monster Reborn
+4842 Monster Reborn
+4842 Monster Reborn
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6055 Enchanting Fitting Room
+6055 Enchanting Fitting Room
+6055 Enchanting Fitting Room
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+4537 Mystical Sand
+9577 Grenosaurus
+9660 Leviaair the Sea Dragon
+9657 Submersible Carrier Aeroshark
+9658 Number 34: Terror-Byte
+9656 Number 17: Leviathan Dragon
+9760 Number 20: Giga-Brilliant
+9758 Black Ray Lancer
+9602 Lavalval Ignis
+9576 Gachi Gachi Gantetsu
+9837 Shine Elf
+9605 Daigusto Phoenix
+9836 Super Star Mira
+9757 Number 83: Galaxy Queen
+9756 Baby Tiragon
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP028 - Rua's Desire
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8957 Wattpheasant
+8801 Wattgiraffe
+9746 Watt King Cobra
+4051 Wattkid
+9103 Wattkiwi
+9103 Wattkiwi
+9106 Wattsquirrel
+8803 Wattwoodpecker
+9322 Wattberyx
+9323 Wattmole
+8802 Wattfox
+8802 Wattfox
+8956 Wattlemur
+9105 Wattdragonfly
+9105 Wattdragonfly
+9105 Wattdragonfly
+8955 Wattbetta
+9104 Watthopper
+9104 Watthopper
+9104 Watthopper
+9345 Wattkey
+9128 Wattjustment
+9127 Wattcastle
+8981 Wattcine
+8829 Wattcube
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+9769 Photon Lead
+9769 Photon Lead
+9769 Photon Lead
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+9151 Wattkeeper
+9151 Wattkeeper
+9151 Wattkeeper
+9002 Wattcannon
+9791 Watt Cancel
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9335 Watthydra
+9335 Watthydra
+9335 Watthydra
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8975 Wattchimera
+8975 Wattchimera
+8975 Wattchimera
+7737 Magical Android
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

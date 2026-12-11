@@ -1,0 +1,63 @@
+# RCP365 - Zombified
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7340 Il Blud
+5902 Ryu Kokki
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7359 Mezuki
+8709 Genex Ally Birdman
+5526 Spirit Reaper
+5526 Spirit Reaper
+7726 Beast of the Pharaoh
+7726 Beast of the Pharaoh
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+7849 Plaguespreader Zombie
+7812 Reese the Ice Mistress
+6941 Burial from a Different Dimension
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4910 Giant Trunade
+4342 Dark Hole
+7570 Allure of Darkness
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8974 Scrap Dragon
+7371 Dark End Dragon
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7848 Doomkaiser Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7851 Revived King Ha Des
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

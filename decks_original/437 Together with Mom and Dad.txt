@@ -1,0 +1,48 @@
+# RCP437 - Together with Mom and Dad
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7359 Mezuki
+6939 Card Trooper
+6939 Card Trooper
+7611 The Lady in Wight
+7611 The Lady in Wight
+7611 The Lady in Wight
+4597 Morphing Jar
+4030 Skull Servent
+4030 Skull Servent
+4030 Skull Servent
+7728 Kinka-byo
+8315 Shiny Black "C"
+8315 Shiny Black "C"
+5595 Neko Mane King
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+7348 Mad Reloader
+7348 Mad Reloader
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+9476 Mystic Piper
+9476 Mystic Piper
+9476 Mystic Piper
+6603 Treeborn Frog
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+9112 Wightmare
+9112 Wightmare
+9112 Wightmare
+4842 Monster Reborn
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4821 Card Destruction
+4910 Giant Trunade
+8197 One for One
+8086 Treacherous Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

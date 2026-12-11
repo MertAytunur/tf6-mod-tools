@@ -1,0 +1,51 @@
+# RCP068 - The Lying Giant
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9306 Svartalf of the Nordic Alfar
+9306 Svartalf of the Nordic Alfar
+9306 Svartalf of the Nordic Alfar
+9305 Ljosalf of the Nordic Alfar
+9305 Ljosalf of the Nordic Alfar
+9305 Ljosalf of the Nordic Alfar
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+9307 Dverg of the Nordic Alfar
+9307 Dverg of the Nordic Alfar
+9307 Dverg of the Nordic Alfar
+7385 Grave Squirmer
+7385 Grave Squirmer
+7385 Grave Squirmer
+9337 Gotterdammerung
+5162 Creature Swap
+5162 Creature Swap
+9456 The Nordic Lights
+9456 The Nordic Lights
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+5537 Terraforming
+4910 Giant Trunade
+9008 Solemn Warning
+9008 Solemn Warning
+9364 Gleipnir, the Fetters of Fenrir
+9364 Gleipnir, the Fetters of Fenrir
+4861 Solemn Judgment
+9360 Nordic Relic Laevateinn
+4887 Mirror Force
+9362 The Golden Apples
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+9330 Loki, Lord of the Aesir
+9330 Loki, Lord of the Aesir
+9330 Loki, Lord of the Aesir
+
+[side]  # 0 cards

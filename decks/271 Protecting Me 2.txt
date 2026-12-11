@@ -1,0 +1,54 @@
+# RCP271 - Protecting Me 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+5333 Tyrant Dragon
+5333 Tyrant Dragon
+7343 White Night Dragon
+7343 White Night Dragon
+7343 White Night Dragon
+7210 Frost and Flame Dragon
+7210 Frost and Flame Dragon
+7484 Dragon Ice
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7247 Decoy Dragon
+7247 Decoy Dragon
+8143 Totem Dragon
+8143 Totem Dragon
+8344 Solidarity
+9352 Forbidden Lance
+9352 Forbidden Lance
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+7389 Hand Destruction
+7389 Hand Destruction
+4342 Dark Hole
+5217 Lightning Vortex
+5675 My Body as a Shield
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 6 cards
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+
+[side]  # 0 cards

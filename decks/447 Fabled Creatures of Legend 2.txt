@@ -1,0 +1,63 @@
+# RCP447 - Fabled Creatures of Legend 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6150 The Tricky
+7574 Honest
+8094 Fabled Gallabas
+8093 Fabled Grimro
+8093 Fabled Grimro
+8095 Fabled Kushano
+8095 Fabled Kushano
+8095 Fabled Kushano
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8234 Fabled Krus
+8234 Fabled Krus
+8234 Fabled Krus
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8558 The Fabled Nozoochee
+8558 The Fabled Nozoochee
+8558 The Fabled Nozoochee
+4597 Morphing Jar
+8554 The Fabled Chawa
+8554 The Fabled Chawa
+8554 The Fabled Chawa
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4817 Mind Control
+6511 Pot of Avarice
+6511 Pot of Avarice
+5217 Lightning Vortex
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+6217 Divine Wrath
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 15 cards
+8258 Fabled Leviathan
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7864 Avenging Knight Parshath
+8117 Fabled Valkyrus
+8333 Ancient Sacred Wyvern
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+8415 Fabled Ragin
+8575 The Fabled Unicore
+
+[side]  # 0 cards

@@ -1,0 +1,57 @@
+# RCP451 - Completely Natural 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8960 Naturia Bamboo Shoot
+8960 Naturia Bamboo Shoot
+8960 Naturia Bamboo Shoot
+8244 Naturia Cliff
+8244 Naturia Cliff
+8244 Naturia Cliff
+8567 Naturia Butterfly
+8567 Naturia Butterfly
+9440 Naturia Eggplant
+9440 Naturia Eggplant
+9440 Naturia Eggplant
+9204 Naturia Pineapple
+9204 Naturia Pineapple
+8959 Naturia Beans
+8959 Naturia Beans
+9107 Naturia Cherries
+9107 Naturia Cherries
+9107 Naturia Cherries
+5236 Foolish Burial
+4932 Gaia Power
+4932 Gaia Power
+9130 Leodrake's Mane
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+7671 Miracle Fertilizer
+7671 Miracle Fertilizer
+5537 Terraforming
+5537 Terraforming
+8982 Naturia Forest
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8983 Landoise's Luminous Moss
+8983 Landoise's Luminous Moss
+9152 Exterio's Fang
+6217 Divine Wrath
+6217 Divine Wrath
+
+[extra]  # 9 cards
+8578 Naturia Landoise
+8578 Naturia Landoise
+8578 Naturia Landoise
+8260 Naturia Barkion
+8260 Naturia Barkion
+8260 Naturia Barkion
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

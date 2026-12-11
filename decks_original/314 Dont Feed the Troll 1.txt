@@ -1,0 +1,48 @@
+# RCP314 - Don't Feed the Troll 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5594 Spell Canceller
+5594 Spell Canceller
+5594 Spell Canceller
+4757 Gear Golem the Moving Fortress
+4757 Gear Golem the Moving Fortress
+4757 Gear Golem the Moving Fortress
+4742 Blast Sphere
+4742 Blast Sphere
+4762 Reflect Bounder
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+5687 Bowganian
+5687 Bowganian
+5687 Bowganian
+7724 Mecha Bunny
+7724 Mecha Bunny
+7724 Mecha Bunny
+5738 Ojama Trio
+5738 Ojama Trio
+9008 Solemn Warning
+4861 Solemn Judgment
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+4865 Just Desserts
+4865 Just Desserts
+5543 Barrel Behind the Door
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+6915 Chain Detonation
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+5124 Magic Cylinder
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP264 - High-Level Pain 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6319 Ultimate Insect LV7
+6319 Ultimate Insect LV7
+6238 Ultimate Insect LV5
+6238 Ultimate Insect LV5
+6238 Ultimate Insect LV5
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5037 Slate Warrior
+5037 Slate Warrior
+5037 Slate Warrior
+6178 Ultimate Insect LV3
+6178 Ultimate Insect LV3
+6178 Ultimate Insect LV3
+6117 Howling Insect
+6117 Howling Insect
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4343 Raigeki
+4343 Raigeki
+6003 Shield Crush
+6003 Shield Crush
+4935 Rising Air Current
+4935 Rising Air Current
+4935 Rising Air Current
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4963 Nobleman of Crossout
+4963 Nobleman of Crossout
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+8223 Trap Stun
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

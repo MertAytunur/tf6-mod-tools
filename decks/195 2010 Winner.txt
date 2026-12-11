@@ -1,0 +1,79 @@
+# RCP195 - 2010 Winner
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+6424 Des Frog
+6424 Des Frog
+6604 Beelze Frog
+8809 Ronintoadin
+8809 Ronintoadin
+7943 Flip Flop Frog
+7943 Flip Flop Frog
+7943 Flip Flop Frog
+7602 Unifrog
+7602 Unifrog
+7602 Unifrog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6426 Poison Draw Frog
+6426 Poison Draw Frog
+6426 Poison Draw Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7601 Substitoad
+7601 Substitoad
+7601 Substitoad
+8318 Fishborg Blaster
+6603 Treeborn Frog
+6603 Treeborn Frog
+4891 Heavy Storm
+8493 Moray of Greed
+8493 Moray of Greed
+8493 Moray of Greed
+5908 Salvage
+5908 Salvage
+5908 Salvage
+7389 Hand Destruction
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4910 Giant Trunade
+5671 Mass Driver
+5671 Mass Driver
+8197 One for One
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7698 Colossal Fighter
+8860 Junk Destroyer
+7734 Stardust Dragon
+8581 Junk Archer
+7733 Nitro Warrior
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7897 Turbo Warrior
+7970 Dewloren, Tiger King of the Ice Barrier
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7987 Armory Arm
+7987 Armory Arm
+
+[side]  # 15 cards
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+8439 Quickdraw Synchron
+8439 Quickdraw Synchron
+6390 Cyber Dragon
+6390 Cyber Dragon
+7661 Hanewata
+7661 Hanewata
+8318 Fishborg Blaster
+4909 Mystical Space Typhoon
+4803 Brain Control
+5127 Cold Wave
+4866 Royal Decree
+4866 Royal Decree
+8086 Treacherous Trap Hole

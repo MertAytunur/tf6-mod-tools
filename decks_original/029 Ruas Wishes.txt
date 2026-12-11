@@ -1,0 +1,63 @@
+# RCP029 - Rua's Wishes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8801 Wattgiraffe
+8801 Wattgiraffe
+8801 Wattgiraffe
+9746 Watt King Cobra
+9746 Watt King Cobra
+9746 Watt King Cobra
+7574 Honest
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+9105 Wattdragonfly
+9105 Wattdragonfly
+9105 Wattdragonfly
+8955 Wattbetta
+8955 Wattbetta
+8955 Wattbetta
+9104 Watthopper
+9104 Watthopper
+9104 Watthopper
+8829 Wattcube
+8829 Wattcube
+8829 Wattcube
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+9151 Wattkeeper
+9151 Wattkeeper
+9151 Wattkeeper
+9791 Watt Cancel
+8355 Pixie Ring
+8355 Pixie Ring
+4887 Mirror Force
+9788 Lumenize
+9788 Lumenize
+9788 Lumenize
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7864 Avenging Knight Parshath
+7738 Thought Ruler Archfiend
+7372 Light End Dragon
+9335 Watthydra
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8975 Wattchimera
+8975 Wattchimera
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

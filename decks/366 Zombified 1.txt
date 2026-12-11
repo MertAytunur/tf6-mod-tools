@@ -1,0 +1,54 @@
+# RCP366 - Zombified 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7854 Red-Eyes Zombie Dragon
+7854 Red-Eyes Zombie Dragon
+7854 Red-Eyes Zombie Dragon
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+8373 Immortal Ruler
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+7561 Dark Grepher
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+7359 Mezuki
+6979 Marionette Mite
+5526 Spirit Reaper
+7849 Plaguespreader Zombie
+7857 Zombie World
+7857 Zombie World
+7857 Zombie World
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+5430 Book of Life
+5430 Book of Life
+5537 Terraforming
+5537 Terraforming
+4342 Dark Hole
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5114 Torrential Tribute
+4887 Mirror Force
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+
+[side]  # 0 cards

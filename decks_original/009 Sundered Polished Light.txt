@@ -1,0 +1,63 @@
+# RCP009 - Sundered Polished Light
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7991 Vice Dragon
+7991 Vice Dragon
+7991 Vice Dragon
+9711 Endless Decay
+9711 Endless Decay
+9711 Endless Decay
+9087 Power Breaker
+9087 Power Breaker
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7359 Mezuki
+9478 Clock Resonator
+9478 Clock Resonator
+9478 Clock Resonator
+7708 Dark Resonator
+7708 Dark Resonator
+7708 Dark Resonator
+3796 Chain Resonator
+3796 Chain Resonator
+3796 Chain Resonator
+8617 Battle Fader
+9519 Resonant Destruction
+9518 Resonator Call
+9518 Resonator Call
+9518 Resonator Call
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+3656 Powerful Rebirth
+5114 Torrential Tribute
+9534 Red Carpet
+9141 Red Screen
+9141 Red Screen
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9119 Red Nova Dragon
+9119 Red Nova Dragon
+9801 Crimson Blader
+9801 Crimson Blader
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+8192 Exploder Dragonwing
+8192 Exploder Dragonwing
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+9040 Dark Highlander
+9718 Heavenly Wolf King Blue Sirius
+9718 Heavenly Wolf King Blue Sirius
+
+[side]  # 0 cards

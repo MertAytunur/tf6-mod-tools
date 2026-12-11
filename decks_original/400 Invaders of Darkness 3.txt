@@ -1,0 +1,54 @@
+# RCP400 - Invaders of Darkness 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5902 Ryu Kokki
+5902 Ryu Kokki
+5561 Goblin Zombie
+5561 Goblin Zombie
+7358 Shutendoji
+7358 Shutendoji
+7358 Shutendoji
+7215 Zombie Master
+7215 Zombie Master
+6075 Necroface
+6075 Necroface
+6075 Necroface
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7359 Mezuki
+7359 Mezuki
+7849 Plaguespreader Zombie
+4597 Morphing Jar
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+6941 Burial from a Different Dimension
+6941 Burial from a Different Dimension
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+5278 Miracle Dig
+5278 Miracle Dig
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+5430 Book of Life
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+7570 Allure of Darkness
+6054 Level Limit - Area B
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+
+[side]  # 0 cards

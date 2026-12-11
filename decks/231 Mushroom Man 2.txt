@@ -1,0 +1,48 @@
+# RCP231 - Mushroom Man 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+9711 Endless Decay
+9711 Endless Decay
+5719 D.D. Warrior Lady
+7574 Honest
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6879 Snipe Hunter
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4054 Sangan
+5526 Spirit Reaper
+5827 Chaos Necromancer
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+4988 Dust Tornado
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

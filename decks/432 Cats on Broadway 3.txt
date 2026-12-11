@@ -1,0 +1,63 @@
+# RCP432 - Cats on Broadway 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+8753 XX-Saber Emmersblade
+9031 XX-Saber Darksoul
+9031 XX-Saber Darksoul
+9031 XX-Saber Darksoul
+5661 Des Koala
+8965 Elephun
+7437 Sea Koala
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4343 Raigeki
+4343 Raigeki
+5905 Smashing Ground
+4842 Monster Reborn
+4342 Dark Hole
+9008 Solemn Warning
+9008 Solemn Warning
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8974 Scrap Dragon
+8974 Scrap Dragon
+9202 Scrap Archfiend
+8578 Naturia Landoise
+8655 XX-Saber Hyunlei
+8655 XX-Saber Hyunlei
+8655 XX-Saber Hyunlei
+8260 Naturia Barkion
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

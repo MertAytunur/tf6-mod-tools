@@ -1,0 +1,48 @@
+# RCP144 - Fortune Cookie
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8171 Earthbound Immortal Aslla piscu
+8171 Earthbound Immortal Aslla piscu
+8447 Fortune Lady Earth
+8447 Fortune Lady Earth
+8446 Fortune Lady Dark
+8446 Fortune Lady Dark
+8449 Catoblepas and the Witch of Fate
+8449 Catoblepas and the Witch of Fate
+8448 Solitaire Magician
+8445 Fortune Lady Water
+8445 Fortune Lady Water
+8445 Fortune Lady Water
+8444 Fortune Lady Wind
+8444 Fortune Lady Wind
+8302 Fortune Lady Fire
+8302 Fortune Lady Fire
+8301 Fortune Lady Light
+8301 Fortune Lady Light
+8301 Fortune Lady Light
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8487 Time Passage
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+8486 Fortune's Future
+8486 Fortune's Future
+8341 Future Visions
+8341 Future Visions
+9662 Wonder Wand
+9662 Wonder Wand
+8197 One for One
+5560 Interdimensional Matter Transporter
+5914 Compulsory Evacuation Device
+8502 Inherited Fortune
+8359 Slip of Fortune
+8359 Slip of Fortune
+8500 Enlightenment
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,51 @@
+# RCP094 - Superdreadnought Director
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9042 Malefic Truth Dragon
+8171 Earthbound Immortal Aslla piscu
+8171 Earthbound Immortal Aslla piscu
+8171 Earthbound Immortal Aslla piscu
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+8865 Malefic Stardust Dragon
+8865 Malefic Stardust Dragon
+8865 Malefic Stardust Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+8617 Battle Fader
+8617 Battle Fader
+8617 Battle Fader
+8440 Level Eater
+7683 Geartown
+7683 Geartown
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4898 Snatch Steal
+4844 Pot of Greed
+4844 Pot of Greed
+4860 Change of Heart
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+7454 Fires of Doomsday
+5537 Terraforming
+5537 Terraforming
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+7570 Allure of Darkness
+5560 Interdimensional Matter Transporter
+4667 Crush Card Virus
+6284 Deck Devastation Virus
+7153 Eradicator Epidemic Virus
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+
+[side]  # 0 cards

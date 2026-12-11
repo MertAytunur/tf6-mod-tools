@@ -1,0 +1,48 @@
+# RCP370 - Impenetrable Wall 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4041 Dark Magician
+4041 Dark Magician
+4041 Dark Magician
+4766 Dark Magician Girl
+4766 Dark Magician Girl
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+4795 Copycat
+8344 Solidarity
+6995 Ancient Rules
+4830 Dark Magic Curtain
+4830 Dark Magic Curtain
+5758 Sage's Stone
+5166 Thousand Knives
+4842 Monster Reborn
+3725 Bond Between Teacher and Student
+3725 Bond Between Teacher and Student
+5752 Magical Dimension
+5752 Magical Dimension
+3726 Dark Magic Twin Burst
+6057 Dark Magic Attack
+6057 Dark Magic Attack
+4822 Dark Renewal
+4822 Dark Renewal
+7013 Birthright
+7013 Birthright
+7013 Birthright
+3728 Dark Spiral Force
+7153 Eradicator Epidemic Virus
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

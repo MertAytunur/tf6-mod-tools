@@ -1,0 +1,55 @@
+# RCP446 - Fabled Creatures of Legend 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+8094 Fabled Gallabas
+8094 Fabled Gallabas
+8093 Fabled Grimro
+8093 Fabled Grimro
+8095 Fabled Kushano
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8234 Fabled Krus
+8234 Fabled Krus
+8234 Fabled Krus
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8558 The Fabled Nozoochee
+8558 The Fabled Nozoochee
+8558 The Fabled Nozoochee
+8554 The Fabled Chawa
+8554 The Fabled Chawa
+8554 The Fabled Chawa
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4817 Mind Control
+6511 Pot of Avarice
+6511 Pot of Avarice
+4342 Dark Hole
+5217 Lightning Vortex
+5210 Jar of Greed
+5210 Jar of Greed
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+6217 Divine Wrath
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+
+[extra]  # 7 cards
+8258 Fabled Leviathan
+8258 Fabled Leviathan
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+
+[side]  # 0 cards

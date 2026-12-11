@@ -1,0 +1,63 @@
+# RCP186 - Black Feather Ghost 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8711 Genex Ally Crusher
+8711 Genex Ally Crusher
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+8164 Blackwing - Kalut the Moon Shadow
+8011 Blackwing - Gale the Whirlwind
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+8162 Blackwing - Blizzard the Far North
+6980 D.D. Crow
+8296 Blackwing - Vayu the Emblem of Honor
+8296 Blackwing - Vayu the Emblem of Honor
+8203 Black Whirlwind
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7453 Dark Eruption
+4910 Giant Trunade
+7570 Allure of Darkness
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5114 Torrential Tribute
+6709 Icarus Attack
+6709 Icarus Attack
+4887 Mirror Force
+8220 Delta Crow - Anti Reverse
+8223 Trap Stun
+8223 Trap Stun
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6284 Deck Devastation Virus
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+7973 Ally of Justice Field Marshal
+8732 Trishula, Dragon of the Ice Barrier
+7836 Ally of Justice Light Gazer
+8763 Genex Ally Axel
+8974 Scrap Dragon
+8476 Blackwing - Silverwind the Ascendant
+8815 Black-Winged Dragon
+8729 Genex Ally Triforce
+8036 Blackwing Armor Master
+7548 Brionac, Dragon of the Ice Barrier
+8193 Blackwing Armed Wing
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+9449 Vortex the Whirlwind
+
+[side]  # 0 cards

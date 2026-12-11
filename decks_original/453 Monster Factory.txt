@@ -1,0 +1,51 @@
+# RCP453 - Monster Factory
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9740 Wind-Up Warrior
+9740 Wind-Up Warrior
+9632 Wind-Up Juggler
+9632 Wind-Up Juggler
+9630 Wind-Up Soldier
+9630 Wind-Up Soldier
+9630 Wind-Up Soldier
+9741 Wind-Up Knight
+9741 Wind-Up Knight
+9741 Wind-Up Knight
+9631 Wind-Up Magician
+9631 Wind-Up Magician
+9631 Wind-Up Magician
+9742 Wind-Up Hunter
+9744 Wind-Up Kitten
+9744 Wind-Up Kitten
+9634 Wind-Up Snail
+9634 Wind-Up Snail
+9743 Wind-Up Bat
+9743 Wind-Up Bat
+9671 Wind-Up Factory
+9671 Wind-Up Factory
+9671 Wind-Up Factory
+5328 Reinforcement of the Army
+6999 Twister
+6999 Twister
+5432 Book of Moon
+9670 Legendary Wind-Up Key
+4910 Giant Trunade
+9773 Overwound Spring
+9773 Overwound Spring
+8197 One for One
+9684 Overwind
+9684 Overwind
+9684 Overwind
+4887 Mirror Force
+9790 Spring Rewinding
+9790 Spring Rewinding
+8230 Grave of the Super Ancient Organism
+8230 Grave of the Super Ancient Organism
+
+[extra]  # 3 cards
+9659 Wind-Up Zenmaister
+9659 Wind-Up Zenmaister
+9659 Wind-Up Zenmaister
+
+[side]  # 0 cards

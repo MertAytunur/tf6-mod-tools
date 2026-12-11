@@ -1,0 +1,63 @@
+# RCP384 - Virtuous Virgin 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7599 Judgment Dragon
+7599 Judgment Dragon
+7597 Celestia, Lightsworn Angel
+7574 Honest
+7574 Honest
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7178 Necro Gardna
+7594 Lumina, Lightsworn Summoner
+7594 Lumina, Lightsworn Summoner
+7796 Aurkus, Lightsworn Druid
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+7701 Quillbolt Hedgehog
+7701 Quillbolt Hedgehog
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+9095 Glow-Up Bulb
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+7625 Solar Recharge
+7625 Solar Recharge
+7868 Charge of the Light Brigade
+7868 Charge of the Light Brigade
+4342 Dark Hole
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7549 Mist Wurm
+7698 Colossal Fighter
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

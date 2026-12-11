@@ -1,0 +1,63 @@
+# RCP051 - Alibi Break!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7712 Montage Dragon
+7711 Handcuffs Dragon
+5828 Chaosrider Gustaph
+5828 Chaosrider Gustaph
+7608 Diskblade Rider
+7608 Diskblade Rider
+8740 Stygian Street Patrol
+8740 Stygian Street Patrol
+8740 Stygian Street Patrol
+7713 Gonogo
+7713 Gonogo
+7884 Pursuit Chaser
+9721 Rai-Rider
+9721 Rai-Rider
+7710 Jutte Fighter
+7710 Jutte Fighter
+8170 Torapart
+8738 Stygian Security
+8738 Stygian Security
+8738 Stygian Security
+7752 Book of Eclipse
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6003 Shield Crush
+5328 Reinforcement of the Army
+5432 Book of Moon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+9134 Darkworld Shackles
+4963 Nobleman of Crossout
+6268 Swords of Concealing Light
+7765 Intercept
+5114 Torrential Tribute
+6746 No Entry!!
+6746 No Entry!!
+4887 Mirror Force
+7489 Security Orb
+7489 Security Orb
+3779 Climactic Barricade
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+7551 X-Saber Urbellum
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+9219 Driven Daredevil
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7835 X-Saber Wayne
+8739 Stygian Sergeants
+8739 Stygian Sergeants
+8739 Stygian Sergeants
+
+[side]  # 0 cards

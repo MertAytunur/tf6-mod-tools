@@ -1,0 +1,79 @@
+# RCP196 - 2009 Winner
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+7421 Dark Armed Dragon
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8013 Blackwing - Sirocco the Dawn
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8012 Blackwing - Bora the Spear
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8163 Blackwing - Shura the Blue Flame
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8164 Blackwing - Kalut the Moon Shadow
+8011 Blackwing - Gale the Whirlwind
+8011 Blackwing - Gale the Whirlwind
+8011 Blackwing - Gale the Whirlwind
+8162 Blackwing - Blizzard the Far North
+4891 Heavy Storm
+8203 Black Whirlwind
+8203 Black Whirlwind
+8203 Black Whirlwind
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4817 Mind Control
+4803 Brain Control
+4910 Giant Trunade
+7570 Allure of Darkness
+7570 Allure of Darkness
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5114 Torrential Tribute
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+4887 Mirror Force
+5446 Trap Dustshoot
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+7698 Colossal Fighter
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7735 Red Demon's Dragon
+8038 Arcanite Magician
+8035 Dark Strike Fighter
+8035 Dark Strike Fighter
+8036 Blackwing Armor Master
+8036 Blackwing Armor Master
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+8193 Blackwing Armed Wing
+8196 Sea Dragon Lord Gishilnodon
+7737 Magical Android
+
+[side]  # 15 cards
+6980 D.D. Crow
+6980 D.D. Crow
+6278 Threatening Roar
+6278 Threatening Roar
+5399 Royal Oppression
+5399 Royal Oppression
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+8232 Mirror of Oaths
+8232 Mirror of Oaths
+7318 Light-Imprisoning Mirror
+7318 Light-Imprisoning Mirror
+8220 Delta Crow - Anti Reverse
+8220 Delta Crow - Anti Reverse
+6284 Deck Devastation Virus

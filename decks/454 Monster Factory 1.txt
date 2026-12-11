@@ -1,0 +1,54 @@
+# RCP454 - Monster Factory 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6315 Ancient Gear Golem
+6315 Ancient Gear Golem
+6315 Ancient Gear Golem
+6933 Ancient Gear Gadjiltron Chimera
+6316 Ancient Gear Beast
+6316 Ancient Gear Beast
+6841 Ancient Gear Engineer
+6841 Ancient Gear Engineer
+6317 Ancient Gear Soldier
+6317 Ancient Gear Soldier
+6317 Ancient Gear Soldier
+7294 Ancient Gear Knight
+7294 Ancient Gear Knight
+7294 Ancient Gear Knight
+4915 Giant Rat
+4915 Giant Rat
+8695 Scrap Recycler
+6935 Ancient Gear Workshop
+7683 Geartown
+7683 Geartown
+7683 Geartown
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+6398 Power Bond
+6398 Power Bond
+4354 Swords of Revealing Light
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+5129 Limiter Removal
+5675 My Body as a Shield
+5675 My Body as a Shield
+8086 Treacherous Trap Hole
+
+[extra]  # 6 cards
+7616 Ultimate Ancient Gear Golem
+7616 Ultimate Ancient Gear Golem
+7616 Ultimate Ancient Gear Golem
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+
+[side]  # 0 cards

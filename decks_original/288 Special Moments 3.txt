@@ -1,0 +1,51 @@
+# RCP288 - Special Moments 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5478 Toon Goblin Attack Force
+4054 Sangan
+5247 Jowgen the Spiritualist
+5247 Jowgen the Spiritualist
+5247 Jowgen the Spiritualist
+4426 Cyber-Stein
+4426 Cyber-Stein
+4426 Cyber-Stein
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4597 Morphing Jar
+9778 One Day of Peace
+9778 One Day of Peace
+9778 One Day of Peace
+6541 Magical Mallet
+6541 Magical Mallet
+4967 Inspection
+4967 Inspection
+4967 Inspection
+4842 Monster Reborn
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4861 Solemn Judgment
+5990 Wall of Revealing Light
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+5406 Last Turn
+5406 Last Turn
+
+[extra]  # 3 cards
+4785 The Last Warrior from Another Planet
+4785 The Last Warrior from Another Planet
+4785 The Last Warrior from Another Planet
+
+[side]  # 0 cards

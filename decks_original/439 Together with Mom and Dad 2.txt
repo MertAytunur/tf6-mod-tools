@@ -1,0 +1,52 @@
+# RCP439 - Together with Mom and Dad 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7359 Mezuki
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7797 Ehren, Lightsworn Monk
+7797 Ehren, Lightsworn Monk
+7594 Lumina, Lightsworn Summoner
+7611 The Lady in Wight
+7611 The Lady in Wight
+7611 The Lady in Wight
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+4030 Skull Servent
+4030 Skull Servent
+4030 Skull Servent
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+9112 Wightmare
+9112 Wightmare
+9112 Wightmare
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+9777 Tri-Wight Zone
+9777 Tri-Wight Zone
+4910 Giant Trunade
+7868 Charge of the Light Brigade
+8197 One for One
+8370 A Major Upset
+8230 Grave of the Super Ancient Organism
+8230 Grave of the Super Ancient Organism
+9782 Burning Fighting Spirit
+9782 Burning Fighting Spirit
+
+[extra]  # 2 cards
+9756 Baby Tiragon
+9756 Baby Tiragon
+
+[side]  # 0 cards

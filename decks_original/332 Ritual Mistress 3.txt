@@ -1,0 +1,48 @@
+# RCP332 - Ritual Mistress 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5835 Black Luster Soldier - Envoy of the Beginning
+5835 Black Luster Soldier - Envoy of the Beginning
+6602 Doom Dozer
+6602 Doom Dozer
+6602 Doom Dozer
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6235 Insect Knight
+6235 Insect Knight
+6235 Insect Knight
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+4786 Dunames Dark Witch
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+4929 Sonic Bird
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4663 Megamorph
+4663 Megamorph
+4663 Megamorph
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4910 Giant Trunade
+5675 My Body as a Shield
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

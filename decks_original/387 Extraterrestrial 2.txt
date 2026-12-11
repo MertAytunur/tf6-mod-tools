@@ -1,0 +1,48 @@
+# RCP387 - Extraterrestrial 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7833 Worm King
+7833 Worm King
+7833 Worm King
+8115 Worm Queen
+8115 Worm Queen
+8115 Worm Queen
+8257 Worm Victory
+7574 Honest
+7545 Worm Cartaros
+7545 Worm Cartaros
+7545 Worm Cartaros
+8411 Worm Xex
+8411 Worm Xex
+8411 Worm Xex
+8412 Worm Yagan
+8412 Worm Yagan
+8412 Worm Yagan
+7832 Worm Jetelikpse
+7832 Worm Jetelikpse
+6615 Symbol of Heritage
+6615 Symbol of Heritage
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7166 Snake Rain
+7166 Snake Rain
+7166 Snake Rain
+4910 Giant Trunade
+8660 Viper's Rebirth
+8660 Viper's Rebirth
+8660 Viper's Rebirth
+9768 Photon Veil
+9768 Photon Veil
+9551 W Nebula Meteorite
+9551 W Nebula Meteorite
+9551 W Nebula Meteorite
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

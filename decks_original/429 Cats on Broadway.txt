@@ -1,0 +1,63 @@
+# RCP429 - Cats on Broadway
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+9111 Chain Dog
+9111 Chain Dog
+9111 Chain Dog
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8557 The Fabled Ganashia
+8964 Lock Cat
+8964 Lock Cat
+8964 Lock Cat
+9744 Wind-Up Kitten
+6243 Catnipped Kitty
+8812 Key Mouse
+8812 Key Mouse
+8812 Key Mouse
+7728 Kinka-byo
+8555 The Fabled Catsith
+8555 The Fabled Catsith
+5190 Ayers Rock Sunrise
+5190 Ayers Rock Sunrise
+5505 Enemy Controller
+5505 Enemy Controller
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+4910 Giant Trunade
+5134 Gravity Bind
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+5544 Raigeki Break
+5544 Raigeki Break
+6746 No Entry!!
+6746 No Entry!!
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+9248 Grizzly, the Red Star Beast
+7969 Naturia Beast
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+9839 Kachi Kochi Dragon
+9601 Gem-Knight Pearl
+9659 Wind-Up Zenmaister
+9575 Number 39: Utopia
+9660 Leviaair the Sea Dragon
+9660 Leviaair the Sea Dragon
+9656 Number 17: Leviathan Dragon
+9605 Daigusto Phoenix
+9836 Super Star Mira
+9757 Number 83: Galaxy Queen
+
+[side]  # 0 cards

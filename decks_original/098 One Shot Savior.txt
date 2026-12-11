@@ -1,0 +1,63 @@
+# RCP098 - One Shot Savior
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8091 Stardust Dragon/Assault Mode
+8007 Red Demon's Dragon/Assault Mode
+9621 Goblindbergh
+9621 Goblindbergh
+9621 Goblindbergh
+6400 Summoner Monk
+6400 Summoner Monk
+6400 Summoner Monk
+8022 Assault Beast
+8022 Assault Beast
+8022 Assault Beast
+8077 Rose, Warrior of Revenge
+8077 Rose, Warrior of Revenge
+8077 Rose, Warrior of Revenge
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+7532 Mist Valley Soldier
+8306 One Shot Rocket
+8436 Savior Dragon
+9294 Stardust Phantom
+3794 Red Nova
+8440 Level Eater
+7699 One Shot Booster
+6541 Magical Mallet
+9516 Scarlet Security
+4842 Monster Reborn
+4818 Scapegoat
+5328 Reinforcement of the Army
+6511 Pot of Avarice
+4910 Giant Trunade
+4342 Dark Hole
+8197 One for One
+3650 Cursed Prison
+3650 Cursed Prison
+3650 Cursed Prison
+8609 Starlight Road
+8058 Assault Mode Activate
+8058 Assault Mode Activate
+8058 Assault Mode Activate
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9119 Red Nova Dragon
+9119 Red Nova Dragon
+9117 Shooting Star Dragon
+9117 Shooting Star Dragon
+8475 Savior Star Dragon
+8651 Savior Demon Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+7735 Red Demon's Dragon
+8331 One Shot Cannon
+9118 Formula Synchron
+9118 Formula Synchron
+
+[side]  # 0 cards

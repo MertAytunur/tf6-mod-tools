@@ -1,0 +1,57 @@
+# RCP349 - Magical Love Hero
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5658 Royal Magical Library
+5658 Royal Magical Library
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5511 Gravekeeper's Guard
+7799 Magical Exemplar
+7799 Magical Exemplar
+7799 Magical Exemplar
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+8108 Geomancer of the Ice Barrier
+8108 Geomancer of the Ice Barrier
+8084 Night's End Sorcerer
+8084 Night's End Sorcerer
+7690 Frequency Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4835 Fissure
+5752 Magical Dimension
+5537 Terraforming
+4354 Swords of Revealing Light
+4964 Nobleman of Extermination
+8135 Magical Citadel of Endymion
+8135 Magical Citadel of Endymion
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 9 cards
+8038 Arcanite Magician
+8038 Arcanite Magician
+8038 Arcanite Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8085 Tempest Magician
+8085 Tempest Magician
+8085 Tempest Magician
+
+[side]  # 0 cards

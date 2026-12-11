@@ -1,0 +1,63 @@
+# RCP376 - Scholarship of Fire 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8138 Colossal Fighter/Assault Mode
+8138 Colossal Fighter/Assault Mode
+8707 Neo Flamvell Sabre
+8707 Neo Flamvell Sabre
+8022 Assault Beast
+8022 Assault Beast
+7958 Flamvell Grunika
+7958 Flamvell Grunika
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+8328 Flamvell Firedog
+7534 Flamvell Magician
+7534 Flamvell Magician
+8704 Neo Flamvell Hedgehog
+8704 Neo Flamvell Hedgehog
+7819 Flamvell Archer
+7819 Flamvell Archer
+8703 Neo Flamvell Origin
+8703 Neo Flamvell Origin
+4597 Morphing Jar
+4597 Morphing Jar
+4597 Morphing Jar
+7818 Flamvell Poun
+7818 Flamvell Poun
+7818 Flamvell Poun
+7959 Flamvell Baby
+7959 Flamvell Baby
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+6901 Instant Fusion
+8350 Rekindling
+8350 Rekindling
+8350 Rekindling
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4342 Dark Hole
+8058 Assault Mode Activate
+8058 Assault Mode Activate
+
+[extra]  # 15 cards
+4479 Vermillion Sparrow
+4174 Darkfire Dragon
+4139 Charubin the Fire Knight
+8732 Trishula, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7698 Colossal Fighter
+8974 Scrap Dragon
+8728 Ancient Flamvell Deity
+9202 Scrap Archfiend
+8035 Dark Strike Fighter
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

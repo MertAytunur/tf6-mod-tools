@@ -1,0 +1,63 @@
+# RCP431 - Cats on Broadway 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8597 Yellow Baboon, Archer of the Forest
+7288 Gladiator Beast Dimacari
+7288 Gladiator Beast Dimacari
+7288 Gladiator Beast Dimacari
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+8025 Gladiator Beast Samnite
+5661 Des Koala
+5661 Des Koala
+6772 Neo-Spacian Dark Panther
+8587 Ape Magician
+5667 Dark Cat with White Tail
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+9668 Infected Mail
+9668 Infected Mail
+9668 Infected Mail
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4354 Swords of Revealing Light
+4861 Solemn Judgment
+4887 Mirror Force
+5990 Wall of Revealing Light
+7349 Dark Bribe
+7349 Dark Bribe
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+5124 Magic Cylinder
+5124 Magic Cylinder
+
+[extra]  # 15 cards
+8119 Naturia Leodrake
+9248 Grizzly, the Red Star Beast
+9202 Scrap Archfiend
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+9839 Kachi Kochi Dragon
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+9660 Leviaair the Sea Dragon
+9660 Leviaair the Sea Dragon
+9658 Number 34: Terror-Byte
+9576 Gachi Gachi Gantetsu
+9837 Shine Elf
+9605 Daigusto Phoenix
+
+[side]  # 0 cards

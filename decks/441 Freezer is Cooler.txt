@@ -1,0 +1,48 @@
+# RCP441 - Freezer is Cooler
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7602 Unifrog
+7602 Unifrog
+4530 Star Boy
+4530 Star Boy
+7529 Cryomancer of the Ice Barrier
+7529 Cryomancer of the Ice Barrier
+8252 Dewdark of the Ice Barrier
+8252 Dewdark of the Ice Barrier
+4608 Penguin Soldier
+4608 Penguin Soldier
+7788 Dupe Frog
+7788 Dupe Frog
+8145 Submarine Frog
+8145 Submarine Frog
+7527 Blizzed, Defender of the Ice Barrier
+7527 Blizzed, Defender of the Ice Barrier
+6603 Treeborn Frog
+6603 Treeborn Frog
+4404 Ooguchi
+4404 Ooguchi
+8344 Solidarity
+8993 Pot of Duality
+8993 Pot of Duality
+8493 Moray of Greed
+5908 Salvage
+5908 Salvage
+7627 Wetlands
+7627 Wetlands
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+4354 Swords of Revealing Light
+9131 Medallion of the Ice Barrier
+9131 Medallion of the Ice Barrier
+7127 Field Barrier
+7127 Field Barrier
+6054 Level Limit - Area B
+8366 Aegis of the Ocean Dragon Lord
+5134 Gravity Bind
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

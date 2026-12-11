@@ -1,0 +1,54 @@
+# RCP221 - Holy License
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7047 Meltiel, Sage of the Sky
+7047 Meltiel, Sage of the Sky
+7047 Meltiel, Sage of the Sky
+7574 Honest
+6696 Voltanis the Adjudicator
+6696 Voltanis the Adjudicator
+6696 Voltanis the Adjudicator
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+7048 Harvest Angel of Wisdom
+7048 Harvest Angel of Wisdom
+7048 Harvest Angel of Wisdom
+7109 Zeradia, Herald of Heaven
+7109 Zeradia, Herald of Heaven
+7109 Zeradia, Herald of Heaven
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6000 Marshmallon
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+6712 Forced Back
+6712 Forced Back
+7473 Drastic Drop Off
+4804 Negate Attack
+4804 Negate Attack
+6918 Black Horn of Heaven
+9291 Divine Punishment
+9291 Divine Punishment
+9547 Debunk
+6217 Divine Wrath
+4863 Seven Tools of the Bandit
+7349 Dark Bribe
+
+[extra]  # 6 cards
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+7864 Avenging Knight Parshath
+
+[side]  # 0 cards

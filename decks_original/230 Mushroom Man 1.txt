@@ -1,0 +1,53 @@
+# RCP230 - Mushroom Man 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 45 cards
+4559 Mushroom Man #2
+4559 Mushroom Man #2
+4559 Mushroom Man #2
+4014 Mushroom Man
+4014 Mushroom Man
+4014 Mushroom Man
+4585 Abyss Flower
+4585 Abyss Flower
+4585 Abyss Flower
+4081 Man-Eating Plant
+4081 Man-Eating Plant
+4081 Man-Eating Plant
+4164 Man Eater
+4164 Man Eater
+4164 Man Eater
+4244 Yashinoki
+4244 Yashinoki
+4244 Yashinoki
+4516 Laughing Flower
+4516 Laughing Flower
+4516 Laughing Flower
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+8281 Pride of the Weak
+6056 The Law of the Normal
+6056 The Law of the Normal
+6056 The Law of the Normal
+7671 Miracle Fertilizer
+6511 Pot of Avarice
+6511 Pot of Avarice
+4316 Vile Germs
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+4887 Mirror Force
+7137 Radiant Mirror Force
+7137 Radiant Mirror Force
+8074 Wall of Thorns
+8074 Wall of Thorns
+8074 Wall of Thorns
+6520 The League of Uniform Nomenclature
+6520 The League of Uniform Nomenclature
+6520 The League of Uniform Nomenclature
+9690 Treaty of Uniform Nomenclature
+9690 Treaty of Uniform Nomenclature
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

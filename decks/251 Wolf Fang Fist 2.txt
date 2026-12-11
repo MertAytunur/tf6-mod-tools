@@ -1,0 +1,48 @@
+# RCP251 - Wolf Fang Fist 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5002 Valkyrion the Magna Warrior
+5002 Valkyrion the Magna Warrior
+9372 Gem-Knight Crystal
+9372 Gem-Knight Crystal
+9372 Gem-Knight Crystal
+4744 Alpha The Magnet Warrior
+4744 Alpha The Magnet Warrior
+4744 Alpha The Magnet Warrior
+4792 Gamma the Magnet Warrior
+4792 Gamma the Magnet Warrior
+4792 Gamma the Magnet Warrior
+4763 Beta The Magnet Warrior
+4763 Beta The Magnet Warrior
+4763 Beta The Magnet Warrior
+8896 Gem-Knight Alexandrite
+8896 Gem-Knight Alexandrite
+8896 Gem-Knight Alexandrite
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7223 Symbols of Duty
+7223 Symbols of Duty
+5212 United We Stand
+4910 Giant Trunade
+6129 Dark Factor of Mass Production
+6129 Dark Factor of Mass Production
+6362 Rock Bombardment
+6362 Rock Bombardment
+6362 Rock Bombardment
+5114 Torrential Tribute
+6912 Justi-Break
+6912 Justi-Break
+6912 Justi-Break
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

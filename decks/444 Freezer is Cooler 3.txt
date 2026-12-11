@@ -1,0 +1,48 @@
+# RCP444 - Freezer is Cooler 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6604 Beelze Frog
+6604 Beelze Frog
+6604 Beelze Frog
+8809 Ronintoadin
+8809 Ronintoadin
+7943 Flip Flop Frog
+7943 Flip Flop Frog
+7943 Flip Flop Frog
+7602 Unifrog
+7602 Unifrog
+7602 Unifrog
+8469 Swap Frog
+8469 Swap Frog
+8469 Swap Frog
+6426 Poison Draw Frog
+6426 Poison Draw Frog
+6426 Poison Draw Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7601 Substitoad
+7601 Substitoad
+6603 Treeborn Frog
+6603 Treeborn Frog
+6603 Treeborn Frog
+8493 Moray of Greed
+8493 Moray of Greed
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4910 Giant Trunade
+5671 Mass Driver
+5671 Mass Driver
+5671 Mass Driver
+8197 One for One
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

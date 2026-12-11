@@ -1,0 +1,57 @@
+# RCP204 - New Paradox
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9042 Malefic Truth Dragon
+9042 Malefic Truth Dragon
+7171 Rainbow Dragon
+9041 Malefic Cyber End Dragon
+9041 Malefic Cyber End Dragon
+9041 Malefic Cyber End Dragon
+9044 Malefic Rainbow Dragon
+4007 Blue-Eyes White Dragon
+8865 Malefic Stardust Dragon
+8865 Malefic Stardust Dragon
+8865 Malefic Stardust Dragon
+8864 Malefic Blue-Eyes White Dragon
+4088 Red Eyes B. Dragon
+8892 Malefic Red-Eyes B. Dragon
+9043 Malefic Parallel Gear
+9043 Malefic Parallel Gear
+9043 Malefic Parallel Gear
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+3733 Malefic Divide
+9232 Malefic World
+9232 Malefic World
+9232 Malefic World
+5432 Book of Moon
+5537 Terraforming
+5537 Terraforming
+5537 Terraforming
+9049 Dragon Ravine
+5544 Raigeki Break
+5544 Raigeki Break
+9233 Malefic Claw Stream
+9233 Malefic Claw Stream
+3736 Malefic Selector
+3736 Malefic Selector
+3735 Malefic Force
+3735 Malefic Force
+4887 Mirror Force
+8223 Trap Stun
+8223 Trap Stun
+
+[extra]  # 9 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+8867 Malefic Paradox Dragon
+8867 Malefic Paradox Dragon
+8867 Malefic Paradox Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+7734 Stardust Dragon
+
+[side]  # 0 cards

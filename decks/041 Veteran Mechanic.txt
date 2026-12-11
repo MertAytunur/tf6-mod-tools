@@ -1,0 +1,63 @@
+# RCP041 - Veteran Mechanic
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6155 Red Gedget
+6155 Red Gedget
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+8695 Scrap Recycler
+8695 Scrap Recycler
+8694 Machina Peacekeeper
+8344 Solidarity
+8344 Solidarity
+7683 Geartown
+7683 Geartown
+7683 Geartown
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4342 Dark Hole
+5129 Limiter Removal
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+8763 Genex Ally Axel
+8763 Genex Ally Axel
+8763 Genex Ally Axel
+8729 Genex Ally Triforce
+8729 Genex Ally Triforce
+8729 Genex Ally Triforce
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

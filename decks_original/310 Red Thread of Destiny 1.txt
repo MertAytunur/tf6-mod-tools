@@ -1,0 +1,48 @@
+# RCP310 - Red Thread of Destiny 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6757 Destiny Hero - Dogma
+6661 Destiny Hero - Dreadmaster
+6661 Destiny Hero - Dreadmaster
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+6784 Elemental Hero Stratos
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6755 Destiny Hero - Defender
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+9057 Phantom Magician
+6752 Destiny Hero - Blade Master
+6752 Destiny Hero - Blade Master
+6658 Destiny Hero - Doom Lord
+6658 Destiny Hero - Doom Lord
+7577 Destiny Hero - Dread Servant
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+5162 Creature Swap
+5905 Smashing Ground
+4818 Scapegoat
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+3759 Destiny Mind
+6950 Destiny Draw
+5537 Terraforming
+7570 Allure of Darkness
+6668 Clock Tower Prison
+6668 Clock Tower Prison
+6668 Clock Tower Prison
+5217 Lightning Vortex
+5217 Lightning Vortex
+6953 Eternal Dread
+6953 Eternal Dread
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

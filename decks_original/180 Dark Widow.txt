@@ -1,0 +1,51 @@
+# RCP180 - Dark Widow
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8460 Earthbound Immortal Uru
+8454 Mother Spider
+8454 Mother Spider
+3608 Dark Tuner Spider Cocoon
+3608 Dark Tuner Spider Cocoon
+3608 Dark Tuner Spider Cocoon
+8635 Informer Spider
+8635 Informer Spider
+8451 Ground Spider
+8451 Ground Spider
+8453 Spyder Spider
+8453 Spyder Spider
+8453 Spyder Spider
+8452 Relinquished Spider
+8452 Relinquished Spider
+8450 Dark Spider
+8450 Dark Spider
+8665 Spiders' Lair
+8665 Spiders' Lair
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8480 Spider Web
+8480 Spider Web
+8480 Spider Web
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+5114 Torrential Tribute
+8506 Roar of the Earthbound
+3641 Altar of the Bound Deity
+6746 No Entry!!
+6746 No Entry!!
+6746 No Entry!!
+8503 Spider Egg
+8503 Spider Egg
+4887 Mirror Force
+8504 Wolf in Sheep's Clothing
+8504 Wolf in Sheep's Clothing
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+3603 Underground Arachnid
+3603 Underground Arachnid
+3603 Underground Arachnid
+
+[side]  # 0 cards

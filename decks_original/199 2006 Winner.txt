@@ -1,0 +1,78 @@
+# RCP199 - 2006 Winner
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+5965 Zaborg the Thunder Monarch
+5381 Asura Priest
+5381 Asura Priest
+5719 D.D. Warrior Lady
+4930 Mystic Tomato
+4930 Mystic Tomato
+5780 Tsukuyomi
+5323 Exiled Force
+5655 Breaker the Magical Warrior
+4054 Sangan
+5526 Spirit Reaper
+5526 Spirit Reaper
+4426 Cyber-Stein
+6103 Mystic Swordsman LV2
+4434 Magician of Faith
+4434 Magician of Faith
+5505 Enemy Controller
+5505 Enemy Controller
+4900 Confiscation
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4818 Scapegoat
+5328 Reinforcement of the Army
+5432 Book of Moon
+4812 Graceful Charity
+4963 Nobleman of Crossout
+4963 Nobleman of Crossout
+4885 Last Will
+4866 Royal Decree
+4866 Royal Decree
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 15 cards
+6397 Cyber End Dragon
+6127 Master of Oz
+6264 Gatling Dragon
+6396 Cyber Twin Dragon
+4785 The Last Warrior from Another Planet
+6265 King Dragun
+6126 Ojama King
+5698 Dark Flare Knight
+5319 Ryu Senshi
+6204 Dark Blade the Dragon Knight
+5338 Fiend Skull Dragon
+5528 Reaper on the Nightmare
+5302 Dark Balter the Terrible
+4174 Darkfire Dragon
+4740 Thousand-Eyes Restrict
+
+[side]  # 15 cards
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6505 Goldd, Wu-Lord of Dark World
+4064 Kuriboh
+4064 Kuriboh
+6603 Treeborn Frog
+5505 Enemy Controller
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5350 Emergency Provisions
+5539 Metamorphosis
+4956 Ceasefire
+4886 Waboku
+4886 Waboku

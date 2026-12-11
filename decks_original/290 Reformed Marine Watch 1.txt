@@ -1,0 +1,48 @@
+# RCP290 - Reformed Marine Watch 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6376 Ocean Dragon Lord - Neo-Daedalus
+5895 Levia-Dragon - Daedalus
+5895 Levia-Dragon - Daedalus
+5895 Levia-Dragon - Daedalus
+9581 Rage of Deep Sea
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+7336 Abyssal Kingshark
+7336 Abyssal Kingshark
+6120 Unshaven Angler
+6120 Unshaven Angler
+6120 Unshaven Angler
+8186 Spined Gillman
+8186 Spined Gillman
+9038 Nimble Sunfish
+9038 Nimble Sunfish
+9038 Nimble Sunfish
+8346 Water Hazard
+8346 Water Hazard
+6137 Big Wave Small Wave
+6137 Big Wave Small Wave
+8493 Moray of Greed
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4910 Giant Trunade
+5114 Torrential Tribute
+4887 Mirror Force
+8687 Forgotten Temple of the Deep
+8687 Forgotten Temple of the Deep
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

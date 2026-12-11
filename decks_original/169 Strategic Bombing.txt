@@ -1,0 +1,54 @@
+# RCP169 - Strategic Bombing
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9022 Sergeant Electro
+9022 Sergeant Electro
+9022 Sergeant Electro
+7487 Royal Firestorm Guards
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+7415 Volcanic Counter
+7415 Volcanic Counter
+7415 Volcanic Counter
+7082 Volcanic Shell
+7082 Volcanic Shell
+7082 Volcanic Shell
+6941 Burial from a Different Dimension
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4910 Giant Trunade
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+6782 Future Fusion
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+4872 Fusion Sage
+4872 Fusion Sage
+7934 Gozen Match
+7934 Gozen Match
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+9256 Blaze Fenix, the Burning Bombardment Bird
+9256 Blaze Fenix, the Burning Bombardment Bird
+9256 Blaze Fenix, the Burning Bombardment Bird
+9195 Ignition Beast Volcannon
+9195 Ignition Beast Volcannon
+9195 Ignition Beast Volcannon
+
+[side]  # 0 cards

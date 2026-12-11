@@ -1,0 +1,48 @@
+# RCP087 - Knowledge of Salvation
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9708 Temporal Machine God Sephylon
+3463 Temporal Machine God Sadion
+3462 Temporal Machine God Zaphion
+3462 Temporal Machine God Zaphion
+3469 Temporal Machine God Sandaion
+3469 Temporal Machine God Sandaion
+3469 Temporal Machine God Sandaion
+3465 Temporal Machine God Michion
+3465 Temporal Machine God Michion
+9698 Temporal Machine God Metaion
+9698 Temporal Machine God Metaion
+9698 Temporal Machine God Metaion
+3461 Temporal Machine God Lazion
+3467 Temporal Machine God Raphion
+3467 Temporal Machine God Raphion
+4054 Sangan
+3460 Temporal Machine Priestess
+3460 Temporal Machine Priestess
+3460 Temporal Machine Priestess
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+4910 Giant Trunade
+4342 Dark Hole
+4861 Solemn Judgment
+3470 Nonexistence Machine - Ain
+3470 Nonexistence Machine - Ain
+3470 Nonexistence Machine - Ain
+5114 Torrential Tribute
+4887 Mirror Force
+5124 Magic Cylinder
+5124 Magic Cylinder
+3471 Endless Machine - Ain Soph
+3471 Endless Machine - Ain Soph
+3472 Infinite Light - Ain Soph Ohr
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

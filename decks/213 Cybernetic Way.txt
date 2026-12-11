@@ -1,0 +1,56 @@
+# RCP213 - Cybernetic Way
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+8646 Cyber Dragon Zwei
+8646 Cyber Dragon Zwei
+8646 Cyber Dragon Zwei
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+8421 Cyber Larva
+8421 Cyber Larva
+8421 Cyber Larva
+7556 Evolution Burst
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+7445 Super Polymerization
+7445 Super Polymerization
+6511 Pot of Avarice
+4910 Giant Trunade
+6398 Power Bond
+6398 Power Bond
+6398 Power Bond
+9770 Photon Booster
+9769 Photon Lead
+9769 Photon Lead
+6782 Future Fusion
+4837 Polymerization
+4837 Polymerization
+5129 Limiter Removal
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+9788 Lumenize
+9788 Lumenize
+7349 Dark Bribe
+7349 Dark Bribe
+7463 Rainbow Life
+
+[extra]  # 8 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

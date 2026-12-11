@@ -1,0 +1,54 @@
+# RCP080 - Sword of Revenge 
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+7574 Honest
+9201 Sacred Knight Joan
+9201 Sacred Knight Joan
+9201 Sacred Knight Joan
+3711 Sacred Knight's Shield Bearer
+3711 Sacred Knight's Shield Bearer
+3711 Sacred Knight's Shield Bearer
+3710 Horse of the Floral Knights
+3710 Horse of the Floral Knights
+3710 Horse of the Floral Knights
+3709 Sacred Knight's Spearholder
+3709 Sacred Knight's Spearholder
+3709 Sacred Knight's Spearholder
+9198 Fleur Synchron
+9198 Fleur Synchron
+9198 Fleur Synchron
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5328 Reinforcement of the Army
+5432 Book of Moon
+4910 Giant Trunade
+6782 Future Fusion
+4837 Polymerization
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5114 Torrential Tribute
+9200 Liberty at Last!
+9200 Liberty at Last!
+4887 Mirror Force
+3719 Chain Close
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+3718 Floral Shield
+3716 For our Dreams
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+3714 Centaur Mina
+3714 Centaur Mina
+3714 Centaur Mina
+9199 Chevalier de Fleur
+9199 Chevalier de Fleur
+9199 Chevalier de Fleur
+
+[side]  # 0 cards

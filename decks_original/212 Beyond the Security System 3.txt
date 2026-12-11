@@ -1,0 +1,63 @@
+# RCP212 - Beyond the Security System 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7258 Evil HERO Malicious Edge
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6239 Granmarg the Rock Monarch
+6239 Granmarg the Rock Monarch
+6784 Elemental Hero Stratos
+6784 Elemental Hero Stratos
+6784 Elemental Hero Stratos
+5831 Gigantes
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+4054 Sangan
+7708 Dark Resonator
+6770 Neo-Spacian Grand Mole
+4597 Morphing Jar
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7381 Dark Calling
+7381 Dark Calling
+7381 Dark Calling
+7445 Super Polymerization
+4910 Giant Trunade
+6432 Miracle Fusion
+6432 Miracle Fusion
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7471 Escape from the Dark Dimension
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7261 Evil HERO Dark Gaia
+7261 Evil HERO Dark Gaia
+7261 Evil HERO Dark Gaia
+7380 Evil HERO Malicious Fiend
+7380 Evil HERO Malicious Fiend
+8129 Elemental HERO Absolute Zero
+9838 Elemental HERO Escuridao
+9838 Elemental HERO Escuridao
+8592 Elemental Hero Great Tornado
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+9439 Elemental HERO Nova Master
+8122 Elemental HERO Gaia
+8122 Elemental HERO Gaia
+7736 Goyo Guardian
+
+[side]  # 0 cards

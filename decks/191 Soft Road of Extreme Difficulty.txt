@@ -1,0 +1,48 @@
+# RCP191 - Soft Road of Extreme Difficulty
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+5016 King Tiger Wanghu
+6387 Drillroid
+6387 Drillroid
+6387 Drillroid
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5505 Enemy Controller
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+5355 Shrink
+5399 Royal Oppression
+4861 Solemn Judgment
+5914 Compulsory Evacuation Device
+7400 Dimensional Prison
+4957 Light of Intervention
+4957 Light of Intervention
+4887 Mirror Force
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP240 - Destiny of Endymion 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8283 Archlord Kristya
+8283 Archlord Kristya
+6166 Silent Swordsman LV7
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+5719 D.D. Warrior Lady
+7574 Honest
+7574 Honest
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+6162 Silent Swordsman LV3
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+6511 Pot of Avarice
+4354 Swords of Revealing Light
+4342 Dark Hole
+4342 Dark Hole
+4342 Dark Hole
+6133 Level Up!
+6133 Level Up!
+6133 Level Up!
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

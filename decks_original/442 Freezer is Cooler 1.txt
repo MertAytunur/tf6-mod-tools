@@ -1,0 +1,48 @@
+# RCP442 - Freezer is Cooler 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+8809 Ronintoadin
+8809 Ronintoadin
+7943 Flip Flop Frog
+7943 Flip Flop Frog
+7943 Flip Flop Frog
+7602 Unifrog
+7602 Unifrog
+7602 Unifrog
+8469 Swap Frog
+7788 Dupe Frog
+7788 Dupe Frog
+7788 Dupe Frog
+9504 Tradetoad
+9504 Tradetoad
+6603 Treeborn Frog
+6603 Treeborn Frog
+8346 Water Hazard
+8493 Moray of Greed
+8493 Moray of Greed
+5908 Salvage
+5908 Salvage
+6542 Inferno Reckless Summon
+6542 Inferno Reckless Summon
+6435 Des Croaking
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+7754 Graceful Revival
+8366 Aegis of the Ocean Dragon Lord
+8366 Aegis of the Ocean Dragon Lord
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+7934 Gozen Match
+7646 Froggy Forcefield
+7646 Froggy Forcefield
+7646 Froggy Forcefield
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

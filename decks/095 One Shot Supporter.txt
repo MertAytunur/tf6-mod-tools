@@ -1,0 +1,51 @@
+# RCP095 - One Shot Supporter
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7839 Genex Neutron
+7839 Genex Neutron
+7839 Genex Neutron
+4054 Sangan
+8306 One Shot Rocket
+8306 One Shot Rocket
+8306 One Shot Rocket
+7986 Tuningware
+7986 Tuningware
+4875 The Unhappy Maiden
+9237 Big One Warrior
+9237 Big One Warrior
+9234 Boost Warrior
+9234 Boost Warrior
+9234 Boost Warrior
+9476 Mystic Piper
+9476 Mystic Piper
+7686 Roadrunner
+7699 One Shot Booster
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8197 One for One
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
+5114 Torrential Tribute
+4887 Mirror Force
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+5124 Magic Cylinder
+4989 Call of the Haunted
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 3 cards
+8331 One Shot Cannon
+8331 One Shot Cannon
+8331 One Shot Cannon
+
+[side]  # 0 cards

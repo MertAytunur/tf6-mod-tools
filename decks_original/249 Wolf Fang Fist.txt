@@ -1,0 +1,54 @@
+# RCP249 - Wolf Fang Fist
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8431 Phoenix Gearfried
+7427 Gigaplant
+7427 Gigaplant
+7196 Chthonian Emperor Dragon
+7199 Grasschopper
+8432 Evocator Chevalier
+8432 Evocator Chevalier
+7341 Blazewing Butterfly
+7341 Blazewing Butterfly
+7341 Blazewing Butterfly
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+7600 Dark Valkyria
+7600 Dark Valkyria
+8464 Tuned Magician
+7332 Gemini Summoner
+7332 Gemini Summoner
+7369 Gemini Lancer
+8466 Woodland Archer
+8434 Gemini Soldier
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+8435 Supervise
+8435 Supervise
+8435 Supervise
+7219 Double Summon
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+4910 Giant Trunade
+6782 Future Fusion
+6129 Dark Factor of Mass Production
+7013 Birthright
+7013 Birthright
+8511 Gemini Booster
+8511 Gemini Booster
+7472 Gemini Trap Hole
+7472 Gemini Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 6 cards
+7301 Superalloy Beast Raptinus
+7301 Superalloy Beast Raptinus
+7301 Superalloy Beast Raptinus
+8478 Black Brutdrago
+8478 Black Brutdrago
+8478 Black Brutdrago
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP016 - Black Rose Internship
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8159 Phoenixian Cluster Amaryllis
+8159 Phoenixian Cluster Amaryllis
+9420 Fallen Angel of Roses
+9420 Fallen Angel of Roses
+9420 Fallen Angel of Roses
+9062 Queen Angel of Roses
+9062 Queen Angel of Roses
+9062 Queen Angel of Roses
+8003 Rose Tentacles
+8756 Cactus Bouncer
+8792 Revival Rose
+8792 Revival Rose
+9060 Rose Witch
+9060 Rose Witch
+8160 Hedge Guard
+7568 Lonefire Blossom
+7568 Lonefire Blossom
+9435 Snap Dragon
+9435 Snap Dragon
+8161 Evil Thorn
+8161 Evil Thorn
+8161 Evil Thorn
+9095 Glow-Up Bulb
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8199 Thorn of Malice
+5789 Archfiend's Oath
+4910 Giant Trunade
+7904 Black Garden
+7904 Black Garden
+7904 Black Garden
+8074 Wall of Thorns
+8074 Wall of Thorns
+8074 Wall of Thorns
+8849 Blossom Bombardment
+7929 Pollinosis
+7929 Pollinosis
+7929 Pollinosis
+
+[extra]  # 15 cards
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+8818 Splendid Rose
+8818 Splendid Rose
+8818 Splendid Rose
+7668 Queen of Thorns
+7668 Queen of Thorns
+7668 Queen of Thorns
+7737 Magical Android
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

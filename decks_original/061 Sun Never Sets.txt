@@ -1,0 +1,63 @@
+# RCP061 - Sun Never Sets
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7574 Honest
+7281 Cloudian - Turbulence
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7109 Zeradia, Herald of Heaven
+7109 Zeradia, Herald of Heaven
+5953 The Agent of Creation - Venus
+6000 Marshmallon
+5949 Mystical Shine Ball
+5949 Mystical Shine Ball
+5949 Mystical Shine Ball
+7277 Cloudian - Smoke Ball
+7277 Cloudian - Smoke Ball
+7277 Cloudian - Smoke Ball
+6018 Mokey Mokey
+6018 Mokey Mokey
+6018 Mokey Mokey
+6211 Mokey Mokey Smackdown
+6211 Mokey Mokey Smackdown
+6211 Mokey Mokey Smackdown
+4842 Monster Reborn
+6056 The Law of the Normal
+5982 The Sanctuary in the Sky
+9777 Tri-Wight Zone
+9777 Tri-Wight Zone
+6511 Pot of Avarice
+4910 Giant Trunade
+8370 A Major Upset
+6912 Justi-Break
+6912 Justi-Break
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+4887 Mirror Force
+6520 The League of Uniform Nomenclature
+9690 Treaty of Uniform Nomenclature
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9604 Evigishki Merrowgeist
+9612 Steelswarm Roach
+9839 Kachi Kochi Dragon
+9601 Gem-Knight Pearl
+9575 Number 39: Utopia
+9603 Vylon Disigma
+9576 Gachi Gachi Gantetsu
+9576 Gachi Gachi Gantetsu
+9837 Shine Elf
+9605 Daigusto Phoenix
+9836 Super Star Mira
+9757 Number 83: Galaxy Queen
+9757 Number 83: Galaxy Queen
+9756 Baby Tiragon
+9756 Baby Tiragon
+
+[side]  # 0 cards

@@ -1,0 +1,54 @@
+# RCP046 - Forbidden Technology
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8535 Orichalcos Shunoros
+8535 Orichalcos Shunoros
+8535 Orichalcos Shunoros
+9041 Malefic Cyber End Dragon
+9041 Malefic Cyber End Dragon
+9041 Malefic Cyber End Dragon
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6939 Card Trooper
+6939 Card Trooper
+8694 Machina Peacekeeper
+7413 Cyber Valley
+7413 Cyber Valley
+7151 Recurring Nightmare
+7151 Recurring Nightmare
+4842 Monster Reborn
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+5129 Limiter Removal
+5622 Rivalry of Warlords
+5622 Rivalry of Warlords
+5544 Raigeki Break
+5544 Raigeki Break
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP315 - Don't Feed the Troll 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+9778 One Day of Peace
+9778 One Day of Peace
+9778 One Day of Peace
+9763 Attack Regulation
+9763 Attack Regulation
+9775 Shard of Greed
+9775 Shard of Greed
+9775 Shard of Greed
+7453 Dark Eruption
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5855 Spatial Collapse
+5855 Spatial Collapse
+5855 Spatial Collapse
+5738 Ojama Trio
+5738 Ojama Trio
+4861 Solemn Judgment
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5990 Wall of Revealing Light
+5124 Magic Cylinder
+5124 Magic Cylinder
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

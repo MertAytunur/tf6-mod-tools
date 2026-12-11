@@ -1,0 +1,63 @@
+# RCP138 - Clown's Staff
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5780 Tsukuyomi
+5780 Tsukuyomi
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+5713 Gyaku-Gire Panda
+4126 Dream Clown
+4126 Dream Clown
+8945 Mine Mole
+8945 Mine Mole
+8965 Elephun
+8965 Elephun
+6248 Blade Rabbit
+6248 Blade Rabbit
+6248 Blade Rabbit
+5505 Enemy Controller
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6003 Shield Crush
+4842 Monster Reborn
+5726 Gravity Axe - Grarl
+5432 Book of Moon
+5840 Stumbling
+5840 Stumbling
+5840 Stumbling
+4910 Giant Trunade
+4963 Nobleman of Crossout
+6268 Swords of Concealing Light
+6746 No Entry!!
+6746 No Entry!!
+4887 Mirror Force
+4823 Tragedy
+4823 Tragedy
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8974 Scrap Dragon
+7734 Stardust Dragon
+8578 Naturia Landoise
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7697 Gaia Knight, the Force of Earth
+8260 Naturia Barkion
+8260 Naturia Barkion
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

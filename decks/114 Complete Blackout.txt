@@ -1,0 +1,65 @@
+# RCP114 - Complete Blackout
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7574 Honest
+7574 Honest
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+9755 Rescue Rabbit
+9755 Rescue Rabbit
+9755 Rescue Rabbit
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+5811 Ojama Yellow
+5811 Ojama Yellow
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+8265 Ojama Blue
+8265 Ojama Blue
+8264 Ojama Red
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+6901 Instant Fusion
+6901 Instant Fusion
+8266 Ojama Country
+8266 Ojama Country
+5839 Ojama Delta Hurricane!!
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+5537 Terraforming
+9777 Tri-Wight Zone
+9777 Tri-Wight Zone
+6511 Pot of Avarice
+4910 Giant Trunade
+5276 Fusion Gate
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+6126 Ojama King
+7179 Ojama Knight
+7179 Ojama Knight
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+7734 Stardust Dragon
+8035 Dark Strike Fighter
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+8575 The Fabled Unicore
+9575 Number 39: Utopia
+9576 Gachi Gachi Gantetsu
+9576 Gachi Gachi Gantetsu
+9837 Shine Elf
+
+[side]  # 0 cards

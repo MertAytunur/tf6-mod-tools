@@ -1,0 +1,63 @@
+# RCP272 - Protecting Me 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+5333 Tyrant Dragon
+7343 White Night Dragon
+7343 White Night Dragon
+7343 White Night Dragon
+7210 Frost and Flame Dragon
+7210 Frost and Flame Dragon
+7484 Dragon Ice
+8280 Powered Tuner
+8280 Powered Tuner
+8280 Powered Tuner
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7247 Decoy Dragon
+8784 Dread Dragon
+8784 Dread Dragon
+8143 Totem Dragon
+6941 Burial from a Different Dimension
+5905 Smashing Ground
+5906 Dimension Fusion
+5906 Dimension Fusion
+5906 Dimension Fusion
+4842 Monster Reborn
+4842 Monster Reborn
+4842 Monster Reborn
+5345 Stamping Destruction
+5345 Stamping Destruction
+5432 Book of Moon
+7519 D.D.R. - Different Dimension Reincarnation
+4342 Dark Hole
+6782 Future Fusion
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+5502 Five-Headed Dragon
+8195 Trident Dragion
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+7734 Stardust Dragon
+8192 Exploder Dragonwing
+8090 Ancient Fairy Dragon
+8262 Gungnir, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7899 Iron Chain Dragon
+9839 Kachi Kochi Dragon
+9839 Kachi Kochi Dragon
+9656 Number 17: Leviathan Dragon
+9656 Number 17: Leviathan Dragon
+
+[side]  # 0 cards

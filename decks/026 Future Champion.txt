@@ -1,0 +1,63 @@
+# RCP026 - Future Champion
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8016 Morphtronic Slingen
+8016 Morphtronic Slingen
+7879 Morphtronic Radion
+7879 Morphtronic Radion
+7879 Morphtronic Radion
+7877 Morphtronic Boomboxen
+7877 Morphtronic Boomboxen
+7877 Morphtronic Boomboxen
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8168 Morphtronic Scopen
+8015 Morphtronic Boarden
+8015 Morphtronic Boarden
+8166 Morphtronic Remoten
+8166 Morphtronic Remoten
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+7874 Morphtronic Celfon
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8204 Junk Box
+8204 Junk Box
+8204 Junk Box
+5212 United We Stand
+5212 United We Stand
+5212 United We Stand
+7906 Morphtronic Accelerator
+7906 Morphtronic Accelerator
+7906 Morphtronic Accelerator
+4966 Premature Burial
+4966 Premature Burial
+4966 Premature Burial
+4910 Giant Trunade
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5129 Limiter Removal
+5129 Limiter Removal
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7734 Stardust Dragon
+8333 Ancient Sacred Wyvern
+8137 Power Tool Dragon
+8137 Power Tool Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+9554 T.G. Hyper Librarian
+7987 Armory Arm
+7987 Armory Arm
+9660 Leviaair the Sea Dragon
+
+[side]  # 0 cards

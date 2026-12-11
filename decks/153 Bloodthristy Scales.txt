@@ -1,0 +1,63 @@
+# RCP153 - Bloodthristy Scales
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8625 Dragon Queen of Tragic Endings
+8625 Dragon Queen of Tragic Endings
+8625 Dragon Queen of Tragic Endings
+8177 Koa'ki Meiru Ice
+8177 Koa'ki Meiru Ice
+8177 Koa'ki Meiru Ice
+9443 Gishki Beast
+9443 Gishki Beast
+9443 Gishki Beast
+9644 Gishki Diviner
+9644 Gishki Diviner
+9644 Gishki Diviner
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+9158 Gishki Abyss
+9158 Gishki Abyss
+9158 Gishki Abyss
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+4842 Monster Reborn
+5789 Archfiend's Oath
+5789 Archfiend's Oath
+5789 Archfiend's Oath
+5392 Convulsion of Nature
+5392 Convulsion of Nature
+5392 Convulsion of Nature
+4910 Giant Trunade
+5786 Falling Down
+5786 Falling Down
+9666 Surface
+9666 Surface
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+9202 Scrap Archfiend
+8262 Gungnir, Dragon of the Ice Barrier
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7970 Dewloren, Tiger King of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+8196 Sea Dragon Lord Gishilnodon
+8196 Sea Dragon Lord Gishilnodon
+
+[side]  # 0 cards

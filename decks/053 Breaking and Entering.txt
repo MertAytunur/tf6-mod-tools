@@ -1,0 +1,63 @@
+# RCP053 - Breaking and Entering!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3642 Assault Dog
+3642 Assault Dog
+3642 Assault Dog
+7883 Search Striker
+7883 Search Striker
+7883 Search Striker
+8737 Samurai Sword Baron
+8737 Samurai Sword Baron
+6879 Snipe Hunter
+6879 Snipe Hunter
+6879 Snipe Hunter
+8740 Stygian Street Patrol
+8740 Stygian Street Patrol
+8740 Stygian Street Patrol
+4054 Sangan
+7710 Jutte Fighter
+7710 Jutte Fighter
+8170 Torapart
+8170 Torapart
+8738 Stygian Security
+8738 Stygian Security
+8738 Stygian Security
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+5432 Book of Moon
+4910 Giant Trunade
+9008 Solemn Warning
+9008 Solemn Warning
+5114 Torrential Tribute
+6746 No Entry!!
+4887 Mirror Force
+7489 Security Orb
+9695 Attention!
+9695 Attention!
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7551 X-Saber Urbellum
+9202 Scrap Archfiend
+8816 Chaos King Archfiend
+8816 Chaos King Archfiend
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7835 X-Saber Wayne
+8739 Stygian Sergeants
+8739 Stygian Sergeants
+
+[side]  # 0 cards

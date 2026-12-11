@@ -1,0 +1,63 @@
+# RCP343 - Perfect Temperament 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+6390 Cyber Dragon
+6390 Cyber Dragon
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+7532 Mist Valley Soldier
+8709 Genex Ally Birdman
+7718 Psychic Commander
+7718 Psychic Commander
+8188 Mermaid Archer
+6654 Dandylion
+7726 Beast of the Pharaoh
+7093 Spell Striker
+7366 Atlantean Pikeman
+7716 Krebons
+7716 Krebons
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+8187 Deep Sea Diva
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+7849 Plaguespreader Zombie
+9107 Naturia Cherries
+9107 Naturia Cherries
+9107 Naturia Cherries
+6901 Instant Fusion
+6901 Instant Fusion
+7747 Emergency Teleport
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4818 Scapegoat
+4817 Mind Control
+7400 Dimensional Prison
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+5528 Reaper on the Nightmare
+4049 Karbonala Warrior
+4195 Fusionist
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+8974 Scrap Dragon
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

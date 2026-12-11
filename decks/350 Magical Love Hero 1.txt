@@ -1,0 +1,57 @@
+# RCP350 - Magical Love Hero 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6555 Dark Red Enchanter
+6555 Dark Red Enchanter
+5653 Magical Marionette
+5653 Magical Marionette
+5658 Royal Magical Library
+5658 Royal Magical Library
+5658 Royal Magical Library
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+8465 Crusader of Endymion
+5476 Toon Gemini Elf
+7799 Magical Exemplar
+7799 Magical Exemplar
+8134 Defender, the Magical Knight
+8134 Defender, the Magical Knight
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+5752 Magical Dimension
+5752 Magical Dimension
+5537 Terraforming
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+4354 Swords of Revealing Light
+8135 Magical Citadel of Endymion
+8135 Magical Citadel of Endymion
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+8136 Spell Power Grasp
+5677 Mega Ton Magical Cannon
+5668 Pitch-Black Power Stone
+5668 Pitch-Black Power Stone
+9697 Gravelstorm
+9697 Gravelstorm
+
+[extra]  # 9 cards
+8038 Arcanite Magician
+8038 Arcanite Magician
+8038 Arcanite Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8479 Explosive Magician
+8085 Tempest Magician
+8085 Tempest Magician
+8085 Tempest Magician
+
+[side]  # 0 cards

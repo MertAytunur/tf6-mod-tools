@@ -1,0 +1,48 @@
+# RCP321 - Hyper GoGo!! Tenjin
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5964 Blowback Dragon
+5964 Blowback Dragon
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+4373 Jirai Gumo
+4373 Jirai Gumo
+7675 Twin-Barrel Dragon
+7675 Twin-Barrel Dragon
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5426 Don Zaloog
+5426 Don Zaloog
+5662 Dark Scorpion - Cliff the Trap Remover
+5662 Dark Scorpion - Cliff the Trap Remover
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5391 Second Coin Toss
+5391 Second Coin Toss
+5391 Second Coin Toss
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4905 Rush Recklessly
+4905 Rush Recklessly
+8357 Imperial Custom
+8357 Imperial Custom
+4887 Mirror Force
+7349 Dark Bribe
+7349 Dark Bribe
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

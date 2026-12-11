@@ -1,0 +1,51 @@
+# RCP385 - Extraterrestrial 
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8257 Worm Victory
+7547 Worm Erokin
+8410 Worm Warlord
+7831 Worm Illidan
+7574 Honest
+7545 Worm Cartaros
+7545 Worm Cartaros
+7829 Worm Gulse
+8411 Worm Xex
+8411 Worm Xex
+8254 Worm Solid
+7546 Worm Dimikles
+8255 Worm Tentacles
+7967 Worm Millidith
+8412 Worm Yagan
+8412 Worm Yagan
+8116 Worm Rakuyeh
+7544 Worm Barses
+8113 Worm Opera
+7828 Worm Falco
+7543 Worm Apocalypse
+4965 The Shallow Grave
+4965 The Shallow Grave
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5432 Book of Moon
+4821 Card Destruction
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6782 Future Fusion
+8831 Worm Call
+8831 Worm Call
+4887 Mirror Force
+9551 W Nebula Meteorite
+9551 W Nebula Meteorite
+6582 Damage Condenser
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7636 Limit Reverse
+
+[extra]  # 3 cards
+8413 Worm Zero
+8413 Worm Zero
+8413 Worm Zero
+
+[side]  # 0 cards

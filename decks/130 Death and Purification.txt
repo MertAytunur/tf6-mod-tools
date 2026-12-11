@@ -1,0 +1,63 @@
+# RCP130 - Death and Purification
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9438 Scrap Orthros
+9438 Scrap Orthros
+8950 Scrap Chimera
+8950 Scrap Chimera
+8950 Scrap Chimera
+9503 Scrap Kong
+9503 Scrap Kong
+9503 Scrap Kong
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+4054 Sangan
+8951 Scrap Goblin
+8951 Scrap Goblin
+8938 Playful Possum
+8938 Playful Possum
+8938 Playful Possum
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+9265 Machine Emperor Granel ∞
+9265 Machine Emperor Granel ∞
+9265 Machine Emperor Granel ∞
+8315 Shiny Black "C"
+8315 Shiny Black "C"
+4907 The Forceful Sentry
+4907 The Forceful Sentry
+4907 The Forceful Sentry
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+8978 Scrapyard
+8978 Scrapyard
+8978 Scrapyard
+8979 Scrapstorm
+8979 Scrapstorm
+4910 Giant Trunade
+4342 Dark Hole
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+9334 Atomic Scrap Dragon
+9121 Scrap Twin Dragon
+8974 Scrap Dragon
+8974 Scrap Dragon
+9202 Scrap Archfiend
+9202 Scrap Archfiend
+8578 Naturia Landoise
+8578 Naturia Landoise
+7736 Goyo Guardian
+7736 Goyo Guardian
+8260 Naturia Barkion
+8260 Naturia Barkion
+7969 Naturia Beast
+7969 Naturia Beast
+7969 Naturia Beast
+
+[side]  # 0 cards

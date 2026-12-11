@@ -1,0 +1,48 @@
+# RCP058 - Wrath of God
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+7425 Obsidian Dragon
+7425 Obsidian Dragon
+7425 Obsidian Dragon
+6610 Sand Moth
+6610 Sand Moth
+6610 Sand Moth
+3490 Holding-Hands Majin
+3490 Holding-Hands Majin
+3490 Holding-Hands Majin
+4901 Delinquent Duo
+4901 Delinquent Duo
+5755 Unity
+5755 Unity
+5755 Unity
+4842 Monster Reborn
+5355 Shrink
+5212 United We Stand
+6642 Canyon
+5754 Yu-Jo Friendship
+5754 Yu-Jo Friendship
+5754 Yu-Jo Friendship
+9008 Solemn Warning
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+3497 Thousand Crisscross
+3497 Thousand Crisscross
+3497 Thousand Crisscross
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7918 Battle Mania
+7918 Battle Mania
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

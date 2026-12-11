@@ -1,0 +1,63 @@
+# RCP047 - Horror of Overtechnology
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+6390 Cyber Dragon
+6390 Cyber Dragon
+9492 T.G. Rush Rhino
+9492 T.G. Rush Rhino
+9492 T.G. Rush Rhino
+9491 T.G. Warwolf
+9491 T.G. Warwolf
+9491 T.G. Warwolf
+9488 T.G. Striker
+9488 T.G. Striker
+9488 T.G. Striker
+3484 T.G. Metal Skeleton
+7728 Kinka-byo
+3485 T.G. Gear Zombie
+9487 T.G. Cyber Magician
+9487 T.G. Cyber Magician
+9487 T.G. Cyber Magician
+3486 T.G. Drill Fish
+3486 T.G. Drill Fish
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+9525 TGX300
+9525 TGX300
+9525 TGX300
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+8197 One for One
+9008 Solemn Warning
+9008 Solemn Warning
+5114 Torrential Tribute
+4887 Mirror Force
+5124 Magic Cylinder
+5124 Magic Cylinder
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+9514 T.G. Halberd Cannon
+8417 Ally of Justice Decisive Armor
+9513 T.G. Blade Blaster
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+9202 Scrap Archfiend
+7548 Brionac, Dragon of the Ice Barrier
+9554 T.G. Hyper Librarian
+9554 T.G. Hyper Librarian
+9512 T.G. Power Gladiator
+9511 T.G. Wonder Magician
+9511 T.G. Wonder Magician
+9510 T.G. Recipro Dragonfly
+9510 T.G. Recipro Dragonfly
+
+[side]  # 0 cards

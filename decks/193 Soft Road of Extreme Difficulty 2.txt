@@ -1,0 +1,48 @@
+# RCP193 - Soft Road of Extreme Difficulty 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8536 Guardian Eatos
+8536 Guardian Eatos
+8536 Guardian Eatos
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+5932 D.D. Assailant
+5932 D.D. Assailant
+5932 D.D. Assailant
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+4914 Banisher of the Light
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5355 Shrink
+5355 Shrink
+4857 Soul Release
+4857 Soul Release
+5432 Book of Moon
+4910 Giant Trunade
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+6682 Macro Cosmos
+6682 Macro Cosmos
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

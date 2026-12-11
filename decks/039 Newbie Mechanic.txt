@@ -1,0 +1,63 @@
+# RCP039 - Newbie Mechanic
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6308 Machina Force
+9434 Machina Cannon
+8692 Machina Fortress
+8692 Machina Fortress
+8692 Machina Fortress
+6307 Commander Covington
+8693 Machina Gearframe
+8693 Machina Gearframe
+8693 Machina Gearframe
+6304 Machina Sniper
+6304 Machina Sniper
+6302 Machina Soldier
+6302 Machina Soldier
+6303 Machina Defender
+6303 Machina Defender
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+8695 Scrap Recycler
+8695 Scrap Recycler
+8694 Machina Peacekeeper
+8694 Machina Peacekeeper
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+8417 Ally of Justice Decisive Armor
+8763 Genex Ally Axel
+8763 Genex Ally Axel
+8763 Genex Ally Axel
+8729 Genex Ally Triforce
+8729 Genex Ally Triforce
+8729 Genex Ally Triforce
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+
+[side]  # 0 cards

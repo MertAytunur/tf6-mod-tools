@@ -1,0 +1,48 @@
+# RCP275 - Shiny Cool Men 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9287 Master Hyperion
+9287 Master Hyperion
+9287 Master Hyperion
+7574 Honest
+9289 The Agent of Miracles - Jupiter
+9289 The Agent of Miracles - Jupiter
+9289 The Agent of Miracles - Jupiter
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+7052 Gellenduo
+7052 Gellenduo
+7109 Zeradia, Herald of Heaven
+7109 Zeradia, Herald of Heaven
+7572 Hecatrice
+7572 Hecatrice
+9288 The Agent of Mystery - Earth
+9288 The Agent of Mystery - Earth
+9288 The Agent of Mystery - Earth
+7673 Herald of Orange Light
+7673 Herald of Orange Light
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+9290 Cards from the Sky
+9290 Cards from the Sky
+4910 Giant Trunade
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5114 Torrential Tribute
+9291 Divine Punishment
+9291 Divine Punishment
+4887 Mirror Force
+6217 Divine Wrath
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

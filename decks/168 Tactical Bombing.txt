@@ -1,0 +1,54 @@
+# RCP168 - Tactical Bombing
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6190 Thestalos the Firestorm Monarch
+6172 Woodborg Inpachi
+6172 Woodborg Inpachi
+5876 Blazing Inpachi
+5876 Blazing Inpachi
+5876 Blazing Inpachi
+5702 Battle Footballer
+5702 Battle Footballer
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+4423 Blast Juggler
+4423 Blast Juggler
+4738 Jigen Bakudan
+6093 Charcoal Inpachi
+6093 Charcoal Inpachi
+6093 Charcoal Inpachi
+6273 Re-Fusion
+4842 Monster Reborn
+4910 Giant Trunade
+8696 Machina Armored Unit
+6782 Future Fusion
+5367 Silent Doom
+5367 Silent Doom
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+4872 Fusion Sage
+4872 Fusion Sage
+5129 Limiter Removal
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+9256 Blaze Fenix, the Burning Bombardment Bird
+9256 Blaze Fenix, the Burning Bombardment Bird
+9256 Blaze Fenix, the Burning Bombardment Bird
+9195 Ignition Beast Volcannon
+9195 Ignition Beast Volcannon
+9195 Ignition Beast Volcannon
+
+[side]  # 0 cards

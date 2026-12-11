@@ -1,0 +1,48 @@
+# RCP173 - Army of Illusions
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8308 Earthbound Immortal Chacu Challhua
+8308 Earthbound Immortal Chacu Challhua
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+5041 Timeater
+5041 Timeater
+5041 Timeater
+5964 Blowback Dragon
+8000 Trap Reactor・Y FI
+8000 Trap Reactor・Y FI
+8002 Spell Reactor・RE
+8002 Spell Reactor・RE
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+7454 Fires of Doomsday
+5355 Shrink
+5355 Shrink
+5355 Shrink
+8042 Star Blast
+8042 Star Blast
+9353 Terminal World
+9353 Terminal World
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+8696 Machina Armored Unit
+5129 Limiter Removal
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

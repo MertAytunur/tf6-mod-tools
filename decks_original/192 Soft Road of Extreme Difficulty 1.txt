@@ -1,0 +1,48 @@
+# RCP192 - Soft Road of Extreme Difficulty 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7790 Beast Machine King Barbaros Ür
+7790 Beast Machine King Barbaros Ür
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+9452 Karakuri Muso mdl 818 "Haipa"
+9452 Karakuri Muso mdl 818 "Haipa"
+9452 Karakuri Muso mdl 818 "Haipa"
+5810 Chiron the Mage
+5810 Chiron the Mage
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+9135 Axe Of Fools
+9135 Axe Of Fools
+9135 Axe Of Fools
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5432 Book of Moon
+7400 Dimensional Prison
+7400 Dimensional Prison
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

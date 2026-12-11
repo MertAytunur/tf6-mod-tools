@@ -1,0 +1,48 @@
+# RCP282 - Evolution Saurus 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+7802 Super-Ancient Dinobeast
+7802 Super-Ancient Dinobeast
+7802 Super-Ancient Dinobeast
+6816 Super Conductor Tyranno
+6961 Frostosaurus
+6796 Sabersaurus
+6796 Sabersaurus
+6796 Sabersaurus
+6480 Oxygeddon
+7108 Destroyersaurus
+7108 Destroyersaurus
+7108 Destroyersaurus
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5256 Gilasaurus
+5256 Gilasaurus
+8344 Solidarity
+8344 Solidarity
+8344 Solidarity
+8352 Fossil Dig
+8352 Fossil Dig
+8352 Fossil Dig
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4842 Monster Reborn
+6823 Jurassic World
+6823 Jurassic World
+6823 Jurassic World
+6819 Big Evolution Pill
+6819 Big Evolution Pill
+7248 Trade-In
+7248 Trade-In
+4342 Dark Hole
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP235 - Hip-Hop Turtle 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4095 Catapult Turtle
+4095 Catapult Turtle
+4095 Catapult Turtle
+5146 Island Turtle
+5146 Island Turtle
+9506 Jar Turtle
+9506 Jar Turtle
+9506 Jar Turtle
+9639 Wingtortoise
+9639 Wingtortoise
+9639 Wingtortoise
+5411 Gora Turtle
+5411 Gora Turtle
+5411 Gora Turtle
+7075 Crystal Beast Emerald Tortoise
+8808 Testudo erat Numen
+8808 Testudo erat Numen
+8808 Testudo erat Numen
+5099 Soul Exchange
+5099 Soul Exchange
+8493 Moray of Greed
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+4899 Chorus of Sanctuary
+4899 Chorus of Sanctuary
+5537 Terraforming
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+5134 Gravity Bind
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+8687 Forgotten Temple of the Deep
+8687 Forgotten Temple of the Deep
+8687 Forgotten Temple of the Deep
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

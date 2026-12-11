@@ -1,0 +1,48 @@
+# RCP277 - Light and Dark Phoenix
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+4054 Sangan
+6000 Marshmallon
+9646 Saambell the Summoner
+9646 Saambell the Summoner
+9646 Saambell the Summoner
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+7581 Arcana Force 0 - The Fool
+8213 Forbidden Chalice
+8213 Forbidden Chalice
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+6511 Pot of Avarice
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+4863 Seven Tools of the Bandit
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,51 @@
+# RCP358 - Skilless Deck 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+5414 Dark Dust Spirit
+5414 Dark Dust Spirit
+5414 Dark Dust Spirit
+9751 Fenghuang
+9751 Fenghuang
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5381 Asura Priest
+5381 Asura Priest
+5381 Asura Priest
+7677 Izanami
+7574 Honest
+8645 Gundari
+9328 Yaksha
+9328 Yaksha
+9328 Yaksha
+5379 Otohime
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+5168 Mystic Box
+5168 Mystic Box
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4342 Dark Hole
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+5124 Magic Cylinder
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 3 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

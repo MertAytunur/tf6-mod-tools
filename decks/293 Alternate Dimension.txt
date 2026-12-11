@@ -1,0 +1,48 @@
+# RCP293 - Alternate Dimension
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8962 Amazoness Trainee
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+5719 D.D. Warrior Lady
+4262 D.D. Warrior
+4262 D.D. Warrior
+4262 D.D. Warrior
+8516 Koa'ki Meiru Bergzak
+8516 Koa'ki Meiru Bergzak
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5017 Command Knight
+5017 Command Knight
+5932 D.D. Assailant
+5932 D.D. Assailant
+5932 D.D. Assailant
+5323 Exiled Force
+6111 Ninja Grandmaster Sasuke
+9653 Absolute Crusader
+9653 Absolute Crusader
+5318 Marauding Captain
+5318 Marauding Captain
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4835 Fissure
+4835 Fissure
+5328 Reinforcement of the Army
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+4910 Giant Trunade
+6078 Return from the Different Dimension
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

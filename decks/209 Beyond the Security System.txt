@@ -1,0 +1,63 @@
+# RCP209 - Beyond the Security System
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+6190 Thestalos the Firestorm Monarch
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6239 Granmarg the Rock Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+5965 Zaborg the Thunder Monarch
+6770 Neo-Spacian Grand Mole
+4597 Morphing Jar
+4064 Kuriboh
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+6901 Instant Fusion
+6901 Instant Fusion
+6901 Instant Fusion
+5505 Enemy Controller
+5505 Enemy Controller
+6636 The Flute of Summoning Kuriboh
+6636 The Flute of Summoning Kuriboh
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7381 Dark Calling
+7381 Dark Calling
+4910 Giant Trunade
+6432 Miracle Fusion
+6432 Miracle Fusion
+9008 Solemn Warning
+9008 Solemn Warning
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7261 Evil HERO Dark Gaia
+7261 Evil HERO Dark Gaia
+8129 Elemental HERO Absolute Zero
+8129 Elemental HERO Absolute Zero
+9838 Elemental HERO Escuridao
+9838 Elemental HERO Escuridao
+9838 Elemental HERO Escuridao
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+9439 Elemental HERO Nova Master
+8122 Elemental HERO Gaia
+6535 Elemental Hero Steam Healer
+6535 Elemental Hero Steam Healer
+6657 Elemental Hero Mariner
+
+[side]  # 0 cards

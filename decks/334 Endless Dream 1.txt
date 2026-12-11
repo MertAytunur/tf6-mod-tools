@@ -1,0 +1,48 @@
+# RCP334 - Endless Dream 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6087 Andro Sphinx
+6087 Andro Sphinx
+6087 Andro Sphinx
+6089 Theinen the Great Sphinx
+6088 Sphinx Teleia
+6088 Sphinx Teleia
+6088 Sphinx Teleia
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5810 Chiron the Mage
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5505 Enemy Controller
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6213 Monster Reincarnation
+5432 Book of Moon
+5537 Terraforming
+5537 Terraforming
+4910 Giant Trunade
+5350 Emergency Provisions
+5838 Wild Nature's Release
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+4887 Mirror Force
+6079 Pyramid of Light
+6079 Pyramid of Light
+6079 Pyramid of Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

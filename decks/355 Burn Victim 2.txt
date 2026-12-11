@@ -1,0 +1,48 @@
+# RCP355 - Burn Victim 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5496 Lava Golem
+4742 Blast Sphere
+4742 Blast Sphere
+4742 Blast Sphere
+5198 Lady Assailant of Flames
+4272 Princess of Tsurugi
+4272 Princess of Tsurugi
+4272 Princess of Tsurugi
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+6770 Neo-Spacian Grand Mole
+6000 Marshmallon
+4608 Penguin Soldier
+4597 Morphing Jar
+4108 Mask of Darkness
+4965 The Shallow Grave
+4965 The Shallow Grave
+5225 The Dark Door
+5225 The Dark Door
+7453 Dark Eruption
+7453 Dark Eruption
+5432 Book of Moon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+7400 Dimensional Prison
+7400 Dimensional Prison
+4865 Just Desserts
+4865 Just Desserts
+7641 Tour of Doom
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+4887 Mirror Force
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP413 - Rocky Mountain
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7558 Gaia Plate the Earth Giant
+7558 Gaia Plate the Earth Giant
+6239 Granmarg the Rock Monarch
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+5831 Gigantes
+5831 Gigantes
+4915 Giant Rat
+4915 Giant Rat
+9284 Koa'ki Meiru Wall
+9284 Koa'ki Meiru Wall
+8175 Koa'ki Meiru Guardian
+8175 Koa'ki Meiru Guardian
+8804 Koa'ki Meiru Sandman
+8804 Koa'ki Meiru Sandman
+7425 Obsidian Dragon
+6254 Golem Sentry
+6254 Golem Sentry
+6320 Lost Guardian
+6770 Neo-Spacian Grand Mole
+4597 Morphing Jar
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+7519 D.D.R. - Different Dimension Reincarnation
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6362 Rock Bombardment
+6362 Rock Bombardment
+7317 Release from Stone
+7317 Release from Stone
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

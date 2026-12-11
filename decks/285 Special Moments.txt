@@ -1,0 +1,48 @@
+# RCP285 - Special Moments
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7052 Gellenduo
+7052 Gellenduo
+5526 Spirit Reaper
+5526 Spirit Reaper
+6000 Marshmallon
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+9778 One Day of Peace
+9778 One Day of Peace
+9778 One Day of Peace
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4818 Scapegoat
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4342 Dark Hole
+6668 Clock Tower Prison
+6668 Clock Tower Prison
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+5114 Torrential Tribute
+4887 Mirror Force
+5793 Frozen Soul
+5793 Frozen Soul
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

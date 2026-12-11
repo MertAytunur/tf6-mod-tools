@@ -1,0 +1,63 @@
+# RCP097 - One Shot Controller
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5496 Lava Golem
+5496 Lava Golem
+7839 Genex Neutron
+7839 Genex Neutron
+7839 Genex Neutron
+7807 Genex Controller
+7807 Genex Controller
+7807 Genex Controller
+4054 Sangan
+7808 Genex Undine
+7808 Genex Undine
+7808 Genex Undine
+8306 One Shot Rocket
+8306 One Shot Rocket
+8306 One Shot Rocket
+6603 Treeborn Frog
+7686 Roadrunner
+7686 Roadrunner
+7699 One Shot Booster
+7699 One Shot Booster
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8197 One for One
+7754 Graceful Revival
+7754 Graceful Revival
+7694 Scrap-Iron Scarecrow
+7694 Scrap-Iron Scarecrow
+5114 Torrential Tribute
+4887 Mirror Force
+4956 Ceasefire
+5124 Magic Cylinder
+5124 Magic Cylinder
+4989 Call of the Haunted
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8261 Locomotion R-Genex
+8763 Genex Ally Axel
+8974 Scrap Dragon
+8729 Genex Ally Triforce
+9202 Scrap Archfiend
+8574 Genex Ally Triarm
+7834 Hydro Genex
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7737 Magical Android
+7987 Armory Arm
+8331 One Shot Cannon
+8331 One Shot Cannon
+8331 One Shot Cannon
+
+[side]  # 0 cards

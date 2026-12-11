@@ -1,0 +1,48 @@
+# RCP359 - Skilless Deck 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+8283 Archlord Kristya
+6689 Majestic Mech - Goryu
+6689 Majestic Mech - Goryu
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6390 Cyber Dragon
+6390 Cyber Dragon
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+6687 Majestic Mech - Senku
+5162 Creature Swap
+5162 Creature Swap
+8993 Pot of Duality
+8993 Pot of Duality
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+5905 Smashing Ground
+6511 Pot of Avarice
+4910 Giant Trunade
+4354 Swords of Revealing Light
+8357 Imperial Custom
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5993 Beckoning Light
+5993 Beckoning Light
+5918 Begone, Knave!
+5918 Begone, Knave!
+5918 Begone, Knave!
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

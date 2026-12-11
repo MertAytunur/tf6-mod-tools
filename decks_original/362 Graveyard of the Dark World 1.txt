@@ -1,0 +1,48 @@
+# RCP362 - Graveyard of the Dark World 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9712 Grapha, Dragon Lord of Dark World
+9712 Grapha, Dragon Lord of Dark World
+6973 Reign-Beaux, Overlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+9713 Snoww, Unlight of Dark World
+9713 Snoww, Unlight of Dark World
+6501 Beiige, Vanguard of Dark World
+6502 Broww, Huntsman of Dark World
+6975 Gren, Tactician of Dark World
+6975 Gren, Tactician of Dark World
+6974 Kahkki, Guerilla of Dark World
+6974 Kahkki, Guerilla of Dark World
+6506 Scarr, Scout of Dark World
+4597 Morphing Jar
+9714 Ceruli, Guru of Dark World
+9714 Ceruli, Guru of Dark World
+6515 Gateway to Dark World
+6515 Gateway to Dark World
+6515 Gateway to Dark World
+6512 Dark World Lightning
+6512 Dark World Lightning
+6512 Dark World Lightning
+7002 Dark World Dealings
+7002 Dark World Dealings
+7002 Dark World Dealings
+9715 The Gates of Dark World
+9715 The Gates of Dark World
+9715 The Gates of Dark World
+4821 Card Destruction
+9716 Dark Scheme
+9716 Dark Scheme
+9716 Dark Scheme
+6516 The Forces of Darkness
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

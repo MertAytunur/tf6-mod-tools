@@ -1,0 +1,51 @@
+# RCP396 - Original Xyz Summon 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5504 X-Head Cannon
+5504 X-Head Cannon
+5504 X-Head Cannon
+5555 Z-Metal Tank
+5555 Z-Metal Tank
+5555 Z-Metal Tank
+5552 Y-Dragon Head
+5552 Y-Dragon Head
+5552 Y-Dragon Head
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+4597 Morphing Jar
+4860 Change of Heart
+4860 Change of Heart
+4860 Change of Heart
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6003 Shield Crush
+5905 Smashing Ground
+4842 Monster Reborn
+5602 Frontline Base
+5602 Frontline Base
+4803 Brain Control
+4803 Brain Control
+6511 Pot of Avarice
+4910 Giant Trunade
+5914 Compulsory Evacuation Device
+5114 Torrential Tribute
+6521 Roll Out!
+6521 Roll Out!
+6521 Roll Out!
+4887 Mirror Force
+
+[extra]  # 3 cards
+5556 XYZ-Dragon Cannon
+5625 XZ-Tank Cannon
+5553 XY-Dragon Cannon
+
+[side]  # 0 cards

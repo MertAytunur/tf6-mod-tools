@@ -1,0 +1,63 @@
+# RCP337 - Hero of My Dreams
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6927 Elemental Hero Heat
+6927 Elemental Hero Heat
+6728 Elemental Hero Woodsman
+6728 Elemental Hero Woodsman
+6728 Elemental Hero Woodsman
+8543 Elemental Hero Flash
+7058 Elemental Hero Voltic
+7024 Elemental Hero Lady Heat
+8126 Elemental HERO Ice Edge
+6863 Elemental Hero Knospe
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+7445 Super Polymerization
+7942 Parallel World Fusion
+7942 Parallel World Fusion
+4910 Giant Trunade
+7187 A Hero Lives
+9066 Mask Change
+9066 Mask Change
+9066 Mask Change
+6432 Miracle Fusion
+6432 Miracle Fusion
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+4887 Mirror Force
+6356 Hero Signal
+
+[extra]  # 15 cards
+8129 Elemental HERO Absolute Zero
+8129 Elemental HERO Absolute Zero
+9838 Elemental HERO Escuridao
+8592 Elemental Hero Great Tornado
+8545 Elemental Hero The Shining
+8545 Elemental Hero The Shining
+6731 Elemental Hero Terra Firma
+9439 Elemental HERO Nova Master
+9439 Elemental HERO Nova Master
+8122 Elemental HERO Gaia
+9067 Masked HERO Goka
+9067 Masked HERO Goka
+9069 Masked HERO Vapor
+9069 Masked HERO Vapor
+9575 Number 39: Utopia
+
+[side]  # 0 cards

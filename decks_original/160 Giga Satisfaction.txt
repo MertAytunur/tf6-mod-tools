@@ -1,0 +1,48 @@
+# RCP160 - Giga Satisfaction
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5996 Mazera DeVille
+5996 Mazera DeVille
+7370 Imprisoned Queen Archfiend
+9277 Archfiend Empress
+5778 Skull Archfiend of Lightning
+6960 Gene-Warped Warwolf
+5947 Warrior of Zera
+5947 Warrior of Zera
+5947 Warrior of Zera
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5776 Infernalqueen Archfiend
+7110 Archfiend General
+7110 Archfiend General
+7110 Archfiend General
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5773 Shadowknight Archfiend
+5773 Shadowknight Archfiend
+5774 Darkbishop Archfiend
+5775 Desrook Archfiend
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5328 Reinforcement of the Army
+5787 Checkmate
+4310 Axe of Despair
+4310 Axe of Despair
+5789 Archfiend's Oath
+5791 Pandemonium
+5791 Pandemonium
+5791 Pandemonium
+5786 Falling Down
+5786 Falling Down
+5858 Dark Mirror Force
+5794 Battle-Scarred
+5796 Archfiend's Roar
+7465 Hate Buster
+7465 Hate Buster
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

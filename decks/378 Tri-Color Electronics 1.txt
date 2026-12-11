@@ -1,0 +1,63 @@
+# RCP378 - Tri-Color Electronics 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6155 Red Gedget
+6155 Red Gedget
+6155 Red Gedget
+6541 Magical Mallet
+6541 Magical Mallet
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+7389 Hand Destruction
+7389 Hand Destruction
+7389 Hand Destruction
+6511 Pot of Avarice
+6511 Pot of Avarice
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4910 Giant Trunade
+4342 Dark Hole
+5217 Lightning Vortex
+5217 Lightning Vortex
+5129 Limiter Removal
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+4851 Ultimate Offering
+4851 Ultimate Offering
+4851 Ultimate Offering
+
+[extra]  # 15 cards
+9604 Evigishki Merrowgeist
+9604 Evigishki Merrowgeist
+9612 Steelswarm Roach
+9612 Steelswarm Roach
+9839 Kachi Kochi Dragon
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+9659 Wind-Up Zenmaister
+9575 Number 39: Utopia
+9575 Number 39: Utopia
+9759 Number 10: Illumiknight
+9759 Number 10: Illumiknight
+9603 Vylon Disigma
+9603 Vylon Disigma
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP457 - Hell Kaiser Junior
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9042 Malefic Truth Dragon
+7406 Rainbow Dark Dragon
+7562 Darklord Zerato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+6879 Snipe Hunter
+7561 Dark Grepher
+7561 Dark Grepher
+7193 Hunter Dragon
+7193 Hunter Dragon
+4054 Sangan
+6783 Overload Fusion
+6783 Overload Fusion
+5236 Foolish Burial
+7452 The Beginning of the End
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+7217 Cyberdark Impact!
+7217 Cyberdark Impact!
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+7453 Dark Eruption
+7453 Dark Eruption
+5537 Terraforming
+4910 Giant Trunade
+7570 Allure of Darkness
+5129 Limiter Removal
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7471 Escape from the Dark Dimension
+7153 Eradicator Epidemic Virus
+
+[extra]  # 2 cards
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+
+[side]  # 0 cards

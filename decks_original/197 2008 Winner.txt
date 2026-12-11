@@ -1,0 +1,71 @@
+# RCP197 - 2008 Winner
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+7365 Gladiator Beast Andal
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7432 Gladiator Beast Darius
+7285 Gladiator Beast Bestiari
+7285 Gladiator Beast Bestiari
+7285 Gladiator Beast Bestiari
+7284 Gladiator Beast Murmillo
+7287 Gladiator Beast Hoplomus
+5526 Spirit Reaper
+6980 D.D. Crow
+6980 D.D. Crow
+6980 D.D. Crow
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+5328 Reinforcement of the Army
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5217 Lightning Vortex
+5905 Smashing Ground
+4842 Monster Reborn
+4966 Premature Burial
+5432 Book of Moon
+5432 Book of Moon
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+6217 Divine Wrath
+6217 Divine Wrath
+5446 Trap Dustshoot
+
+[extra]  # 7 cards
+6397 Cyber End Dragon
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+6396 Cyber Twin Dragon
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+
+[side]  # 15 cards
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5719 D.D. Warrior Lady
+5127 Cold Wave
+5127 Cold Wave
+4963 Nobleman of Crossout
+4803 Brain Control
+4817 Mind Control
+4817 Mind Control
+4817 Mind Control
+6619 Karma Cut
+4988 Dust Tornado
+4988 Dust Tornado
+7010 The Transmigration Prophecy

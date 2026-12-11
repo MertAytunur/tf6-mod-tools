@@ -1,0 +1,63 @@
+# RCP045 - Future Technology
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+9492 T.G. Rush Rhino
+9492 T.G. Rush Rhino
+9492 T.G. Rush Rhino
+6155 Red Gedget
+6155 Red Gedget
+9491 T.G. Warwolf
+9491 T.G. Warwolf
+9491 T.G. Warwolf
+9488 T.G. Striker
+9488 T.G. Striker
+9488 T.G. Striker
+7728 Kinka-byo
+7728 Kinka-byo
+9487 T.G. Cyber Magician
+9487 T.G. Cyber Magician
+9487 T.G. Cyber Magician
+3486 T.G. Drill Fish
+9493 Buster Blaster
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+9525 TGX300
+9525 TGX300
+9525 TGX300
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+4342 Dark Hole
+8197 One for One
+9008 Solemn Warning
+9008 Solemn Warning
+5114 Torrential Tribute
+4887 Mirror Force
+9540 TG-SX1
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+9514 T.G. Halberd Cannon
+8417 Ally of Justice Decisive Armor
+9513 T.G. Blade Blaster
+9513 T.G. Blade Blaster
+8732 Trishula, Dragon of the Ice Barrier
+8974 Scrap Dragon
+9202 Scrap Archfiend
+7548 Brionac, Dragon of the Ice Barrier
+9554 T.G. Hyper Librarian
+9554 T.G. Hyper Librarian
+9512 T.G. Power Gladiator
+9511 T.G. Wonder Magician
+9511 T.G. Wonder Magician
+9510 T.G. Recipro Dragonfly
+9510 T.G. Recipro Dragonfly
+
+[side]  # 0 cards

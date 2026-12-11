@@ -1,0 +1,48 @@
+# RCP207 - Chaotic Logic 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+7599 Judgment Dragon
+7599 Judgment Dragon
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+7516 Caius the Shadow Monarch
+7598 Gragonith, Lightsworn Dragon
+7597 Celestia, Lightsworn Angel
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+4054 Sangan
+5526 Spirit Reaper
+5526 Spirit Reaper
+7178 Necro Gardna
+7594 Lumina, Lightsworn Summoner
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6980 D.D. Crow
+6980 D.D. Crow
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+4910 Giant Trunade
+7868 Charge of the Light Brigade
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

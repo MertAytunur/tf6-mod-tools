@@ -1,0 +1,48 @@
+# RCP406 - Bawnji's Ray of Light 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6591 B.E.S. Covered Core
+6591 B.E.S. Covered Core
+6591 B.E.S. Covered Core
+6498 B.E.S. Tetran
+6498 B.E.S. Tetran
+6498 B.E.S. Tetran
+6199 Big Core
+6199 Big Core
+6199 Big Core
+7678 B.E.S. Big Core MK-2
+7678 B.E.S. Big Core MK-2
+7678 B.E.S. Big Core MK-2
+6419 B.E.S. Crystal Core
+6419 B.E.S. Crystal Core
+6419 B.E.S. Crystal Core
+3749 B.E.S. Assault Core
+3749 B.E.S. Assault Core
+3749 B.E.S. Assault Core
+8344 Solidarity
+7001 Card Trader
+7001 Card Trader
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+4910 Giant Trunade
+5350 Emergency Provisions
+5350 Emergency Provisions
+6161 Gold Sarcophagus
+6514 Boss Rush
+6514 Boss Rush
+6514 Boss Rush
+8668 Machine Assembly Line
+8668 Machine Assembly Line
+5688 Magical Stone Excavation
+5129 Limiter Removal
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP033 - Ancient Majesty
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3598 Armored White Bear
+3598 Armored White Bear
+5201 Dancing Fairy
+5201 Dancing Fairy
+5197 Fire Princess
+5197 Fire Princess
+5197 Fire Princess
+5204 Cure Mermaid
+5204 Cure Mermaid
+5204 Cure Mermaid
+6000 Marshmallon
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+7609 Golden Ladybug
+7609 Golden Ladybug
+8338 Ancient Forest
+8338 Ancient Forest
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+3638 Power Converter
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+5125 Solemn Wishes
+5125 Solemn Wishes
+5134 Gravity Bind
+9683 Damage Vaccine Ω MAX
+5994 Draining Shield
+5990 Wall of Revealing Light
+
+[extra]  # 15 cards
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8090 Ancient Fairy Dragon
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8333 Ancient Sacred Wyvern
+8137 Power Tool Dragon
+7737 Magical Android
+7737 Magical Android
+8730 The Fabled Kudabbi
+8730 The Fabled Kudabbi
+8575 The Fabled Unicore
+8575 The Fabled Unicore
+
+[side]  # 0 cards

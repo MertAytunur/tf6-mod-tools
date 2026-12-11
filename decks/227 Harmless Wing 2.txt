@@ -1,0 +1,51 @@
+# RCP227 - Harmless Wing 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5021 Birdface
+5021 Birdface
+7111 Harpie Queen
+7111 Harpie Queen
+7111 Harpie Queen
+6186 Harpie Lady 1
+6186 Harpie Lady 1
+6186 Harpie Lady 1
+8109 Mist Valley Falcon
+8109 Mist Valley Falcon
+8391 Dragunity Darkspear
+8391 Dragunity Darkspear
+8391 Dragunity Darkspear
+6615 Symbol of Heritage
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5537 Terraforming
+6207 Harpies' Hunting Ground
+6207 Harpies' Hunting Ground
+6207 Harpies' Hunting Ground
+8357 Imperial Custom
+8357 Imperial Custom
+6709 Icarus Attack
+6709 Icarus Attack
+7400 Dimensional Prison
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+9368 Xing Zhen Hu Replica
+4887 Mirror Force
+6722 Hysteric Party
+6722 Hysteric Party
+7349 Dark Bribe
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+
+[extra]  # 3 cards
+8121 Mist Valley Thunder Lord
+8121 Mist Valley Thunder Lord
+8121 Mist Valley Thunder Lord
+
+[side]  # 0 cards

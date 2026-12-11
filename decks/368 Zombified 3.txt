@@ -1,0 +1,63 @@
+# RCP368 - Zombified 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5833 Chaos Sorcerer
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+7359 Mezuki
+7359 Mezuki
+7359 Mezuki
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7797 Ehren, Lightsworn Monk
+7594 Lumina, Lightsworn Summoner
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+6941 Burial from a Different Dimension
+6941 Burial from a Different Dimension
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+5430 Book of Life
+5430 Book of Life
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+7471 Escape from the Dark Dimension
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+8817 Infernity Doom Dragon
+7698 Colossal Fighter
+8974 Scrap Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7848 Doomkaiser Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7851 Revived King Ha Des
+7552 Ally of Justice Catastor
+9554 T.G. Hyper Librarian
+
+[side]  # 0 cards

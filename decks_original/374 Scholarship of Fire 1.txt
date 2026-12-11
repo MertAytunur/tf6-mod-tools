@@ -1,0 +1,57 @@
+# RCP374 - Scholarship of Fire 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8396 Jurrac Titano
+8396 Jurrac Titano
+8241 Jurrac Spinos
+8099 Jurrac Tyrannus
+8566 Jurrac Herra
+8397 Jurrac Guaiba
+8397 Jurrac Guaiba
+8397 Jurrac Guaiba
+8097 Jurrac Velo
+8097 Jurrac Velo
+8563 Jurrac Dino
+8563 Jurrac Dino
+8240 Jurrac Brachis
+8098 Jurrac Monoloph
+8098 Jurrac Monoloph
+8398 Jurrac Stauriko
+8398 Jurrac Stauriko
+8565 Jurrac Aeolo
+8565 Jurrac Aeolo
+8565 Jurrac Aeolo
+8352 Fossil Dig
+8352 Fossil Dig
+8352 Fossil Dig
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+6819 Big Evolution Pill
+6819 Big Evolution Pill
+6822 Tail Swipe
+6822 Tail Swipe
+5537 Terraforming
+4905 Rush Recklessly
+4905 Rush Recklessly
+4934 Molten Destruction
+4934 Molten Destruction
+4910 Giant Trunade
+6811 Fossil Excavation
+6817 Hunting Instinct
+6817 Hunting Instinct
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 9 cards
+8577 Jurrac Meteor
+8577 Jurrac Meteor
+8577 Jurrac Meteor
+8118 Jurrac Giganoto
+8118 Jurrac Giganoto
+8118 Jurrac Giganoto
+8259 Jurrac Velphito
+8259 Jurrac Velphito
+8259 Jurrac Velphito
+
+[side]  # 0 cards

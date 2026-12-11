@@ -1,0 +1,62 @@
+# RCP445 - Fabled Creatures of Legend
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6150 The Tricky
+6150 The Tricky
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5511 Gravekeeper's Guard
+8093 Fabled Grimro
+8093 Fabled Grimro
+8093 Fabled Grimro
+8095 Fabled Kushano
+8095 Fabled Kushano
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+7894 Fabled Raven
+7894 Fabled Raven
+4597 Morphing Jar
+8554 The Fabled Chawa
+8554 The Fabled Chawa
+8092 Fabled Lurrie
+8092 Fabled Lurrie
+5540 Royal Tribute
+5540 Royal Tribute
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+4909 Mystical Space Typhoon
+4817 Mind Control
+4821 Card Destruction
+6511 Pot of Avarice
+6511 Pot of Avarice
+4342 Dark Hole
+5217 Lightning Vortex
+5114 Torrential Tribute
+5544 Raigeki Break
+4887 Mirror Force
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+
+[extra]  # 14 cards
+8258 Fabled Leviathan
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+8117 Fabled Valkyrus
+8117 Fabled Valkyrus
+8038 Arcanite Magician
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+8415 Fabled Ragin
+8415 Fabled Ragin
+
+[side]  # 0 cards

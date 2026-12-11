@@ -1,0 +1,48 @@
+# RCP303 - Dark God Bird 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+7770 Dark Simorgh
+7770 Dark Simorgh
+7770 Dark Simorgh
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6150 The Tricky
+8742 Armored Bee
+8742 Armored Bee
+7111 Harpie Queen
+7111 Harpie Queen
+7111 Harpie Queen
+5655 Breaker the Magical Warrior
+5655 Breaker the Magical Warrior
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5972 Lady Ninja Yae
+4054 Sangan
+6770 Neo-Spacian Grand Mole
+6980 D.D. Crow
+6980 D.D. Crow
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4354 Swords of Revealing Light
+7570 Allure of Darkness
+6709 Icarus Attack
+6709 Icarus Attack
+6217 Divine Wrath
+6217 Divine Wrath
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

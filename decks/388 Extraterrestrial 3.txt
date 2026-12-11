@@ -1,0 +1,48 @@
+# RCP388 - Extraterrestrial 3 
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7833 Worm King
+7833 Worm King
+7833 Worm King
+8115 Worm Queen
+7574 Honest
+7574 Honest
+7574 Honest
+7545 Worm Cartaros
+7545 Worm Cartaros
+7545 Worm Cartaros
+8411 Worm Xex
+8411 Worm Xex
+8411 Worm Xex
+8255 Worm Tentacles
+8255 Worm Tentacles
+8412 Worm Yagan
+8412 Worm Yagan
+8412 Worm Yagan
+7832 Worm Jetelikpse
+7832 Worm Jetelikpse
+7832 Worm Jetelikpse
+4965 The Shallow Grave
+4965 The Shallow Grave
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+5432 Book of Moon
+5432 Book of Moon
+4910 Giant Trunade
+8686 Alien Brain
+8686 Alien Brain
+5114 Torrential Tribute
+4887 Mirror Force
+9551 W Nebula Meteorite
+9551 W Nebula Meteorite
+9551 W Nebula Meteorite
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

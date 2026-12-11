@@ -1,0 +1,48 @@
+# RCP316 - Don't Feed the Troll 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4915 Giant Rat
+4054 Sangan
+7398 Deep Diver
+4568 Needle Worm
+4568 Needle Worm
+4597 Morphing Jar
+4597 Morphing Jar
+4597 Morphing Jar
+8936 A/D Changer
+8936 A/D Changer
+8936 A/D Changer
+4965 The Shallow Grave
+4965 The Shallow Grave
+4965 The Shallow Grave
+9778 One Day of Peace
+9778 One Day of Peace
+9778 One Day of Peace
+5236 Foolish Burial
+7752 Book of Eclipse
+7752 Book of Eclipse
+7752 Book of Eclipse
+5431 Book of Taiyou
+5431 Book of Taiyou
+5431 Book of Taiyou
+5432 Book of Moon
+5432 Book of Moon
+7389 Hand Destruction
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4678 Harpie's Feather Duster
+4910 Giant Trunade
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+8824 Into the Void
+8824 Into the Void
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

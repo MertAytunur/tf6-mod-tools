@@ -1,0 +1,63 @@
+# RCP459 - Hell Kaiser Junior 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7244 Felgrand Dragon
+4930 Mystic Tomato
+4930 Mystic Tomato
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+7193 Hunter Dragon
+5030 Twin-Headed Behemoth
+8001 Black Salvo
+8001 Black Salvo
+7094 Exploder Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+9048 Dragunity Aklys
+8392 Dragunity Phalanx
+8392 Dragunity Phalanx
+6783 Overload Fusion
+6783 Overload Fusion
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+7217 Cyberdark Impact!
+7217 Cyberdark Impact!
+7453 Dark Eruption
+7389 Hand Destruction
+4821 Card Destruction
+4910 Giant Trunade
+6782 Future Fusion
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6284 Deck Devastation Virus
+7153 Eradicator Epidemic Virus
+
+[extra]  # 15 cards
+5502 Five-Headed Dragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+8732 Trishula, Dragon of the Ice Barrier
+7371 Dark End Dragon
+7551 X-Saber Urbellum
+9120 Karakuri Shogun mdl 00 "Burei"
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7899 Iron Chain Dragon
+7552 Ally of Justice Catastor
+7737 Magical Android
+
+[side]  # 0 cards

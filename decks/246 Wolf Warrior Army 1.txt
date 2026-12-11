@@ -1,0 +1,48 @@
+# RCP246 - Wolf Warrior Army 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6322 Criosphinx
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+5703 Arsenal Summoner
+6330 Guardian Statue
+6330 Guardian Statue
+6330 Guardian Statue
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+4054 Sangan
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6770 Neo-Spacian Grand Mole
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+6908 Degenerate Circuit
+6908 Degenerate Circuit
+4354 Swords of Revealing Light
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4887 Mirror Force
+5439 Ordeal of a Traveler
+5439 Ordeal of a Traveler
+5439 Ordeal of a Traveler
+6279 Phoenix Wing Wind Blast
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

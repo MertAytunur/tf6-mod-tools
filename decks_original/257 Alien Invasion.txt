@@ -1,0 +1,48 @@
+# RCP257 - Alien Invasion
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8033 Alien Overlord
+8033 Alien Overlord
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+6804 Alien Warrior
+6804 Alien Warrior
+8142 Alien Kid
+8142 Alien Kid
+6802 Alien Skull
+6802 Alien Skull
+7299 Alien Telepath
+7299 Alien Telepath
+7300 Alien Hypno
+7300 Alien Hypno
+7300 Alien Hypno
+8185 Alien Dog
+8185 Alien Dog
+6800 Alien Grey
+6800 Alien Grey
+8146 Code A Ancient Ruins
+8146 Code A Ancient Ruins
+4842 Monster Reborn
+8435 Supervise
+8435 Supervise
+8435 Supervise
+8057 Mysterious Triangle
+8057 Mysterious Triangle
+4354 Swords of Revealing Light
+8686 Alien Brain
+8686 Alien Brain
+7013 Birthright
+7013 Birthright
+4956 Ceasefire
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+8075 Planet Pollutant Virus
+8075 Planet Pollutant Virus
+8075 Planet Pollutant Virus
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

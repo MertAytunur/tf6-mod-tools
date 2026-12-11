@@ -1,0 +1,63 @@
+# RCP392 - Sparkling Friends 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8893 Gem-Knight Garnet
+8893 Gem-Knight Garnet
+8893 Gem-Knight Garnet
+8894 Gem-Knight Sapphire
+8894 Gem-Knight Sapphire
+8895 Gem-Knight Tourmaline
+9583 Gem-Knight Iolite
+9583 Gem-Knight Iolite
+9583 Gem-Knight Iolite
+8896 Gem-Knight Alexandrite
+8896 Gem-Knight Alexandrite
+8896 Gem-Knight Alexandrite
+9584 Gem-Knight Amber
+9584 Gem-Knight Amber
+9584 Gem-Knight Amber
+8897 Gem-Armadillo
+8897 Gem-Armadillo
+8897 Gem-Armadillo
+8918 Gem-Knight Fusion
+8918 Gem-Knight Fusion
+8918 Gem-Knight Fusion
+8490 Gemini Spark
+8490 Gemini Spark
+8490 Gemini Spark
+4678 Harpie's Feather Duster
+4678 Harpie's Feather Duster
+4342 Dark Hole
+5399 Royal Oppression
+5399 Royal Oppression
+5399 Royal Oppression
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+9598 Gem-Knight Amethyst
+9598 Gem-Knight Amethyst
+9391 Gem-Knight Prism Aura
+9391 Gem-Knight Prism Aura
+9391 Gem-Knight Prism Aura
+9390 Gem-Knight Citrine
+9390 Gem-Knight Citrine
+8912 Gem-Knight Aquamarine
+8913 Gem-Knight Topaz
+8911 Gem-Knight Ruby
+8911 Gem-Knight Ruby
+8911 Gem-Knight Ruby
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+9601 Gem-Knight Pearl
+
+[side]  # 0 cards

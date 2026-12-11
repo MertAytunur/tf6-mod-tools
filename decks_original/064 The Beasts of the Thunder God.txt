@@ -1,0 +1,51 @@
+# RCP064 - The Beasts of the Thunder God
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+9303 Garmr of the Nordic Beasts
+9303 Garmr of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+9302 Guldfaxe of the Nordic Beasts
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+8755 Super-Nimble Mega Hamster
+9304 Tanngnjostr of the Nordic Beasts
+9304 Tanngnjostr of the Nordic Beasts
+9304 Tanngnjostr of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+9301 Tanngrisnir of the Nordic Beasts
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+9456 The Nordic Lights
+9456 The Nordic Lights
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+9338 March Towards Ragnarok
+4842 Monster Reborn
+4910 Giant Trunade
+9358 Solemn Authority
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+9359 Nordic Relic Brisingamen
+9359 Nordic Relic Brisingamen
+9359 Nordic Relic Brisingamen
+9457 Nordic Relic Megingjord
+9006 Horn of the Phantom Beast
+9006 Horn of the Phantom Beast
+4887 Mirror Force
+9357 Divine Relic Mjollnir
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+9329 Thor, Lord of the Aesir
+9329 Thor, Lord of the Aesir
+9329 Thor, Lord of the Aesir
+
+[side]  # 0 cards

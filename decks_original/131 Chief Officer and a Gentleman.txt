@@ -1,0 +1,63 @@
+# RCP131 - Chief Officer and a Gentleman
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+8089 Tragoedia
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+5833 Chaos Sorcerer
+5833 Chaos Sorcerer
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7597 Celestia, Lightsworn Angel
+7574 Honest
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7797 Ehren, Lightsworn Monk
+8709 Genex Ally Birdman
+8709 Genex Ally Birdman
+7594 Lumina, Lightsworn Summoner
+7849 Plaguespreader Zombie
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+5236 Foolish Burial
+4842 Monster Reborn
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+7868 Charge of the Light Brigade
+7570 Allure of Darkness
+9008 Solemn Warning
+9008 Solemn Warning
+4861 Solemn Judgment
+4887 Mirror Force
+8223 Trap Stun
+8223 Trap Stun
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+8417 Ally of Justice Decisive Armor
+8732 Trishula, Dragon of the Ice Barrier
+8261 Locomotion R-Genex
+7698 Colossal Fighter
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Uruquizas
+7552 Ally of Justice Catastor
+9612 Steelswarm Roach
+9601 Gem-Knight Pearl
+9575 Number 39: Utopia
+9603 Vylon Disigma
+9660 Leviaair the Sea Dragon
+9576 Gachi Gachi Gantetsu
+
+[side]  # 0 cards

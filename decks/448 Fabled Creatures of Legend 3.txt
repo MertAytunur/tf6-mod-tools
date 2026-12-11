@@ -1,0 +1,63 @@
+# RCP448 - Fabled Creatures of Legend 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7574 Honest
+7574 Honest
+7574 Honest
+8093 Fabled Grimro
+8093 Fabled Grimro
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7797 Ehren, Lightsworn Monk
+7178 Necro Gardna
+8095 Fabled Kushano
+8095 Fabled Kushano
+8095 Fabled Kushano
+7594 Lumina, Lightsworn Summoner
+7594 Lumina, Lightsworn Summoner
+7594 Lumina, Lightsworn Summoner
+8234 Fabled Krus
+8234 Fabled Krus
+8234 Fabled Krus
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+8556 The Fabled Cerburrel
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+8554 The Fabled Chawa
+8554 The Fabled Chawa
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6511 Pot of Avarice
+6511 Pot of Avarice
+7868 Charge of the Light Brigade
+7868 Charge of the Light Brigade
+5217 Lightning Vortex
+4887 Mirror Force
+6217 Divine Wrath
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+8258 Fabled Leviathan
+8732 Trishula, Dragon of the Ice Barrier
+7549 Mist Wurm
+7698 Colossal Fighter
+8974 Scrap Dragon
+7864 Avenging Knight Parshath
+8117 Fabled Valkyrus
+8333 Ancient Sacred Wyvern
+9202 Scrap Archfiend
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice Catastor
+7552 Ally of Justice Catastor
+8415 Fabled Ragin
+8575 The Fabled Unicore
+
+[side]  # 0 cards
